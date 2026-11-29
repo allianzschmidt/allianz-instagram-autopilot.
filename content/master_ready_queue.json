@@ -86,7 +86,10 @@
           "width": 941,
           "height": 1672
         }
-      ]
+      ],
+      "buffer_id": "6b0c5fcc29c771e720c122f0",
+      "buffer_status": "scheduled",
+      "booked_at": "2026-11-29T17:24:28.828895+00:00"
     },
     {
       "due_at": "2026-11-30T07:30:00.000Z",
