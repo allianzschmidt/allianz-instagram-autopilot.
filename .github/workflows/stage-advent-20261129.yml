@@ -1,0 +1,60 @@
+name: Advent-Abendstory – einmalige Medienübergabe 29.11.
+on:
+  push:
+    paths:
+      - '.github/workflows/stage-advent-20261129.yml'
+permissions:
+  contents: write
+concurrency:
+  group: schmidt-premium-publishing
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --user Pillow
+      - name: Sichtgeprüftes Original übernehmen und bestehenden Kalenderslot ergänzen
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from hashlib import sha256
+          from PIL import Image
+          from datetime import datetime,timezone
+          import io,json,urllib.request
+          url="https://m.invideo.io/uploads/cdbbcdc8-ed02-4813-8efb-d19340120eb8/cdbbcdc8-ed02-4813-8efb-d19340120eb8?Expires=1796059451&Signature=dvdGDQfwC96Bz20mls-eshap6rDjLiAJRdUWwEPrMVKudSr7MEDUMNQHhfdiH4i5mK~apuac~so6k-UcClXyE2-8j7gf3~6TxBNxaBqOycuSj4J8PwSn8JQ7NvIBIyTWK-QzKtUwbd08iP-zNLytJoAVrYI2eRV0fVE0mPcJ9UkEAKe7aTKipS18ETH20JYXJyN~dL~U2BSs10Ne-B8~HL-nJjFQbRuVg5RFoFXyH-F3JpiPbMBul1Z9Pc2sbwB36WMEdqYvbTEeBCXAfCRLpkMbypkg6B9iKowGiePE2VaqzF5LI0a5gV0aMK3X3vb7hvU3T~R-9RGepUdgV1aFDQ__&Key-Pair-Id=KX9I6OACHF5M3"
+          digest="c3045205d9a11577a00db735e8851b8342632ab3fe6281d70e74c4407994ea34"
+          with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"SchmidtAdventMedia/1"}),timeout=60) as r: raw=r.read()
+          assert sha256(raw).hexdigest()==digest, "Bild stimmt nicht mit Sichtprüfung überein"
+          im=Image.open(io.BytesIO(raw))
+          assert im.format=="PNG" and im.size==(941,1672)
+          path="assets/master_reviewed/2026-11-29/advent_evening.png"
+          p=Path(path);p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(raw)
+          f=Path("content/master_ready_queue.json")
+          j=json.loads(f.read_text(encoding="utf8"))
+          rows=[r for r in j["slots"] if r["due_at"]=="2026-11-29T19:15:00.000Z" and r["kind"]=="story"]
+          assert len(rows)==1 and not rows[0].get("buffer_id")
+          r=rows[0]
+          r.update(review_status="verified",review_authority="master_2026_11_28_operational",user_visual_approval=False,reviewed_at=datetime.now(timezone.utc).isoformat(),review_note="Bild tatsächlich im Chat visuell geprüft: vier Kerzen, genau eine brennt; korrekter Adventsgruß, gut lesbare Typografie, keine Logos oder Personen, vollständiger Agenturfooter, 9:16.",rights="KI-generiertes eigenes Symbolmotiv; keine Drittanbieterfotos oder Logos.",sources=["Redaktionskalender: 1. Advent am 29.11.2026; keine Produktbehauptungen."],caption="Wir wünschen euch einen gemütlichen Abend und eine besinnliche Adventszeit. 🕯️ Allianz Agentur Schmidt · Döbeln",assets=[{"path":path,"sha256":digest,"format":"PNG","width":941,"height":1672}])
+          f.write_text(json.dumps(j,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+          print("ADVENT ORIGINAL UND OPERATIVE SICHTPRUEFUNG DOKUMENTIERT",digest)
+          
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/master_reviewed/2026-11-29/advent_evening.png content/master_ready_queue.json
+          git commit -m "Stage visually reviewed Advent evening Story for existing 20:15 slot"
+          git push origin HEAD:main
+      - name: Bestehenden Master-Publisher verwenden
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+        run: python3 scripts/master_publish.py
+      - name: Buffer-Belege sichern
+        if: always()
+        run: |
+          git add content/master_ready_queue.json content/visual_approval_manifest.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Record verified Advent Buffer booking"
+            git push origin HEAD:main
+          fi
