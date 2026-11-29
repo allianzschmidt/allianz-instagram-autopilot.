@@ -67,9 +67,26 @@
       "label": "STORY 1. Advent Abend",
       "kind": "story",
       "expected_assets": 1,
-      "caption": "",
-      "review_status": "pending",
-      "brief": "Erster Advent: ruhige Winterabend-Szene, Dank und gute Wünsche ohne Werbung; eigenständiges Motiv."
+      "caption": "Wir wünschen euch einen gemütlichen Abend und eine besinnliche Adventszeit. 🕯️ Allianz Agentur Schmidt · Döbeln",
+      "review_status": "verified",
+      "brief": "Erster Advent: ruhige Winterabend-Szene, Dank und gute Wünsche ohne Werbung; eigenständiges Motiv.",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-11-29T17:24:25.191174+00:00",
+      "review_note": "Bild tatsächlich im Chat visuell geprüft: vier Kerzen, genau eine brennt; korrekter Adventsgruß, gut lesbare Typografie, keine Logos oder Personen, vollständiger Agenturfooter, 9:16.",
+      "rights": "KI-generiertes eigenes Symbolmotiv; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "Redaktionskalender: 1. Advent am 29.11.2026; keine Produktbehauptungen."
+      ],
+      "assets": [
+        {
+          "path": "assets/master_reviewed/2026-11-29/advent_evening.png",
+          "sha256": "c3045205d9a11577a00db735e8851b8342632ab3fe6281d70e74c4407994ea34",
+          "format": "PNG",
+          "width": 941,
+          "height": 1672
+        }
+      ]
     },
     {
       "due_at": "2026-11-30T07:30:00.000Z",
