@@ -3,6 +3,8 @@ import argparse
 import json
 import os
 import sys
+import time
+from email.utils import parsedate_to_datetime
 import urllib.error
 import urllib.request
 from collections import Counter
@@ -29,11 +31,31 @@ def query(gql):
         headers={"Authorization": "Bearer " + key, "Content-Type": "application/json",
                  "User-Agent": "AllianzDoebelnAutopilot/1.0"}
     )
-    try:
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            result = json.load(resp)
-    except urllib.error.HTTPError as exc:
-        raise RuntimeError("Buffer HTTP-Fehler " + str(exc.code)) from exc
+    # Rate limits on READS: respect Retry-After and use bounded backoff.
+    # Mutations are NEVER automatically replayed: a lost response may conceal a successful post.
+    read_only = gql.lstrip().startswith("query ")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as resp:
+                result = json.load(resp)
+            break
+        except urllib.error.HTTPError as exc:
+            if exc.code != 429:
+                raise RuntimeError("Buffer HTTP-Fehler " + str(exc.code)) from exc
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
+            delay = 30 * (2 ** attempt)
+            if retry_after:
+                try:
+                    delay = max(1, int(retry_after))
+                except ValueError:
+                    try:
+                        delay = max(1, int((parsedate_to_datetime(retry_after) - datetime.now(timezone.utc)).total_seconds()) + 1)
+                    except (ValueError, TypeError, OverflowError):
+                        pass
+            if not read_only or attempt == 2 or delay > 120:
+                raise RuntimeError("Buffer HTTP 429: Zugriffslimit; Retry-After=" + str(retry_after) + "; keine automatische Wiederholung einer Mutation. Vor neuer Buchung Queue prüfen.") from exc
+            print("Buffer HTTP 429 bei Lesezugriff: begrenzter Wiederholungsversuch nach", delay, "Sekunden.", flush=True)
+            time.sleep(delay)
     if result.get("errors"):
         raise RuntimeError("Buffer GraphQL: " + str(result["errors"])[:700])
     return result.get("data", {})
