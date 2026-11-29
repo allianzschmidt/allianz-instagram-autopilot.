@@ -96,9 +96,26 @@
       "label": "STORY Familienvorsorge Morgen",
       "kind": "story",
       "expected_assets": 1,
-      "caption": "",
-      "review_status": "pending",
-      "brief": "Familienvorsorge: fiktiv 2.400 € monatliche Fixkosten; welche Rücklagen sind tatsächlich verfügbar?"
+      "caption": "Fiktives Beispiel: 2.400 € monatliche Fixkosten. Wie lange reichen deine Rücklagen bei einem Einkommensausfall? Allianz Agentur Schmidt · Döbeln",
+      "review_status": "verified",
+      "brief": "Familienvorsorge: fiktiv 2.400 € monatliche Fixkosten; welche Rücklagen sind tatsächlich verfügbar?",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-11-29T17:29:57.864286+00:00",
+      "review_note": "Gerendertes Original visuell im Chat geprüft: lesbare Hierarchie, korrekte Zahl und ausdrücklicher Hinweis fiktives Rechenbeispiel, keine Leistungsbehauptung, keine Logos oder Personen, vollständiger Agenturfooter, 9:16.",
+      "rights": "Eigenes KI-Symbolmotiv, keine Drittanbieterfotos.",
+      "sources": [
+        "Bestehendes redaktionelles Briefing: frei gewähltes fiktives Beispiel, keine Statistik oder Tarifbehauptung."
+      ],
+      "assets": [
+        {
+          "path": "assets/master_reviewed/2026-11-30/family_morning.png",
+          "sha256": "1ce84bb91ac79137c2ff4fd84eb14bdbbce1017f8f23b81c9049f72c04929d4b",
+          "format": "PNG",
+          "width": 941,
+          "height": 1672
+        }
+      ]
     },
     {
       "due_at": "2026-11-30T17:30:00.000Z",
