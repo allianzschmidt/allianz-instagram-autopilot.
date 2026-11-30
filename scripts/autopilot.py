@@ -15,7 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 HANDLE = "allianzschmidtdoebeln"
 API = "https://api.buffer.com"
 
+# Server-provided Retry-After from 30 Nov 2026 11:18 UTC, plus one minute safety margin.
+# This is a conservative lower bound, not a promise that the rolling quota has reset.
+BUFFER_NOT_BEFORE = datetime.fromisoformat("2026-12-03T21:54:25.245+00:00")
+
 def query(gql):
+    if datetime.now(timezone.utc) < BUFFER_NOT_BEFORE:
+        raise RuntimeError("BUFFER API TEMPORARILY BLOCKED: documented HTTP 429; no network request until " + BUFFER_NOT_BEFORE.isoformat() + ". Prepare media offline; check via official web UI if needed.")
     key = os.getenv("BUFFER_API_KEY", "").strip()
     if not key:
         raise RuntimeError("BUFFER_API_KEY fehlt: GitHub Actions Secret hinterlegen.")
