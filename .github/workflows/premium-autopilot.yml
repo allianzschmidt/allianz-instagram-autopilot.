@@ -1,13 +1,7 @@
 name: Premium Instagram – geprüfter Medienvorrat und Buffer-Nachfüllung
 on:
-  push:
-    paths:
-      - '.github/workflows/premium-autopilot.yml'
-      - 'scripts/master_publish.py'
-      - 'content/master_ready_queue.json'
-      - 'assets/master_reviewed/**'
   schedule:
-    - cron: '05 4,8,12,16 * * *'
+    - cron: '05 5,15 * * *'
   workflow_dispatch:
 permissions:
   contents: write
