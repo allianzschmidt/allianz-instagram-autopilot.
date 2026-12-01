@@ -233,6 +233,51 @@
       "caption": "",
       "review_status": "pending",
       "brief": "Rechtsschutz: Bausteine Privat/Beruf/Verkehr/Wohnen, keine pauschale Kostenübernahme."
+    },
+    {
+      "due_at": "2026-12-05T07:30:00.000Z",
+      "label": "STORY Adventszeit Morgen",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Was gehört für dich unbedingt zur Adventszeit? Allianz Agentur Schmidt · Döbeln",
+      "review_status": "pending",
+      "brief": "Was gehört für dich unbedingt zur Adventszeit? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+    },
+    {
+      "due_at": "2026-12-05T19:15:00.000Z",
+      "label": "STORY Adventszeit Abend",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Ein kleiner Gruß aus Döbeln – genießt das Adventswochenende. Allianz Agentur Schmidt · Döbeln",
+      "review_status": "pending",
+      "brief": "Ein kleiner Gruß aus Döbeln – genießt das Adventswochenende. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+    },
+    {
+      "due_at": "2026-12-06T07:30:00.000Z",
+      "label": "STORY Nikolaus & 2. Advent Morgen",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Nikolaustag und zweiter Advent fallen 2026 zusammen. Was steht heute bei euch an? Allianz Agentur Schmidt · Döbeln",
+      "review_status": "pending",
+      "brief": "Nikolaustag und zweiter Advent fallen 2026 zusammen. Was steht heute bei euch an? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+    },
+    {
+      "due_at": "2026-12-06T10:00:00.000Z",
+      "label": "NIKOLAUS · 2. ADVENT [nikolaus_2026]",
+      "kind": "post",
+      "expected_assets": 1,
+      "caption": "🎅🕯️ Nikolaustag und zweiter Advent an einem Tag!\n\nWir wünschen allen aus Döbeln und Umgebung einen entspannten Adventssonntag – mit schönen kleinen Überraschungen und Zeit füreinander.\n\nEure Allianz Agentur Schmidt. 💙\n\n#Nikolaus #ZweiterAdvent #Döbeln #Mittelsachsen",
+      "review_status": "pending",
+      "brief": "SCHÖNEN NIKOLAUSTAG – Und einen gemütlichen zweiten Advent für euch und eure Familien. Nicht werblich; eigenständiges Symbolmotiv."
+    },
+    {
+      "due_at": "2026-12-06T19:15:00.000Z",
+      "label": "STORY Nikolaus & 2. Advent Abend",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Einen schönen Nikolaustag und zweiten Advent wünscht die Allianz Agentur Schmidt. Allianz Agentur Schmidt · Döbeln",
+      "review_status": "pending",
+      "brief": "Einen schönen Nikolaustag und zweiten Advent wünscht die Allianz Agentur Schmidt. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
     }
   ]
 }
