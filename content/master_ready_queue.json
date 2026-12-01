@@ -159,8 +159,27 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
-      "review_status": "pending",
-      "brief": "Hausrat oder Gebäude: lose Möbel versus fest verbaute Gebäudeteile; Vertragsdefinition beachten."
+      "review_status": "verified",
+      "brief": "Hausrat oder Gebäude: lose Möbel versus fest verbaute Gebäudeteile; Vertragsdefinition beachten.",
+      "provider": "supermetrics",
+      "scheduled_id": 49952,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-01T20:43:11Z",
+      "review_note": "Neu erzeugtes Einzelmotiv im Chat visuell geprüft: korrektes Hausrat/Gebäude-Beispiel, keine Deckungszusage, keine Personen oder Logos, vollständiger Footer; Original 941x1672 PNG, SHA256 lokal berechnet. InVideo-Originalübertragung bestätigt, Supermetrics-URL validiert. Remote-Bytehash nicht unabhängig verifiziert; Buffer-Publisher darf diesen Slot nicht buchen.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos/Personen",
+      "sources": [
+        "Allgemeine Abgrenzung beweglicher Hausrat und fest verbaute Gebäudeteile; Vertragsbedingungen ausdrücklich maßgeblich; keine konkreten Tarifaussagen."
+      ],
+      "external_asset": {
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-56.1",
+        "sha256": "c592dd4c8bac715c9b23cb2fd84911eeee481a44ea3d62246bd29fb23447d991",
+        "width": 941,
+        "height": 1672,
+        "format": "PNG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-02T17:30:00.000Z",
