@@ -274,27 +274,65 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
-      "review_status": "pending",
+      "review_status": "verified",
       "brief": "Kerze vergessen – zahlt die Versicherung? Eine unbeaufsichtigte Kerze kann grob fahrlässig sein; mögliche Leistungskürzungen hängen vom Einzelfall und Vertrag ab. Echte Symbolfotografie, kein erfundenes Agenturgebäude.",
       "sources": [
         "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
-        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/",
+        "https://www.gesetze-im-internet.de/vvg_2008/__81.html",
+        "https://www.feuerwehrverband.de/feuerwehrverband-gibt-sieben-tipps-fuer-sichere-adventszeit/"
       ],
-      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert.",
+      "provider": "supermetrics",
+      "scheduled_id": 52964,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-03T07:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-02T21:37:00Z",
+      "review_note": "Neu erzeugtes Einzelmotiv im Chat visuell geprüft: lesbare Texte, korrekter Footer, keine fremden Personen oder Logos, Symbolmotiv (nicht echtes Agenturfoto). Lokale SHA256 und Abmessungen geprüft; InVideo-Übertragung und Supermetrics-Validierung bestätigt. Remote-Bytehash nicht unabhängig verifiziert. Keine parallele Buffer-Buchung.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-61.1",
+        "sha256": "3ba025dc0b939396ed700980febad944b883abc95d1c00ef29af4a56b22397f9",
+        "width": 941,
+        "height": 1672,
+        "format": "PNG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-03T11:30:00.000Z",
       "label": "ADVENT [grobe_fahrlaessigkeit]",
       "kind": "post",
       "expected_assets": 1,
-      "caption": "Eine vergessene Kerze kann einen erheblichen Brandschaden verursachen. Je nach Umständen kann grobe Fahrlässigkeit vorliegen. Ob und in welchem Umfang eine Versicherung die Leistung kürzen darf, hängt vom Einzelfall und den vereinbarten Bedingungen ab. Ein Verzicht auf den Einwand grober Fahrlässigkeit kann einen wichtigen Unterschied machen. Prüfe deinen Vertrag. Allianz Agentur Schmidt · Döbeln. #Adventszeit #Versicherungswissen #Hausrat #Döbeln",
-      "review_status": "pending",
+      "caption": "Eine vergessene Kerze kann einen erheblichen Brandschaden verursachen. 🕯️\n\nJe nach Umständen kann grobe Fahrlässigkeit vorliegen. Nach § 81 Abs. 2 VVG kann der Versicherer seine Leistung entsprechend der Schwere des Verschuldens kürzen. Einige Tarife sehen einen Verzicht auf diese Kürzung vor. Entscheidend sind der konkrete Schadenfall und die vereinbarten Versicherungsbedingungen.\n\nWie ist dein Zuhause abgesichert? Gerne schauen wir gemeinsam in deinen Vertrag.\n\nAllianz Agentur Schmidt · Döbeln\n#Adventszeit #Versicherungswissen #Hausrat #Wohngebäude #Döbeln",
+      "review_status": "verified",
       "brief": "Fiktives Beispiel vergessene Kerze, Brand; grobe Fahrlässigkeit und mögliche Leistungskürzung erklären, tarifabhängiger Verzicht auf Kürzung, keine pauschale Zusage. Symbolmotiv einer Kerze, keine Personen oder Logos.",
       "sources": [
         "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
-        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/",
+        "https://www.gesetze-im-internet.de/vvg_2008/__81.html",
+        "https://www.feuerwehrverband.de/feuerwehrverband-gibt-sieben-tipps-fuer-sichere-adventszeit/"
       ],
-      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert.",
+      "provider": "supermetrics",
+      "scheduled_id": 52965,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-03T11:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-02T21:37:00Z",
+      "review_note": "Neu erzeugtes Einzelmotiv im Chat visuell geprüft: lesbare Texte, korrekter Footer, keine fremden Personen oder Logos, Symbolmotiv (nicht echtes Agenturfoto). Lokale SHA256 und Abmessungen geprüft; InVideo-Übertragung und Supermetrics-Validierung bestätigt. Remote-Bytehash nicht unabhängig verifiziert. Keine parallele Buffer-Buchung.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-62.1",
+        "sha256": "6e202021547009dc7ae3fba77bbf433777edc1437740d9839825b1311fff8353",
+        "width": 1122,
+        "height": 1402,
+        "format": "PNG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-03T19:15:00.000Z",
@@ -302,13 +340,32 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
-      "review_status": "pending",
+      "review_status": "verified",
       "brief": "Drei Tipps: Kerzen nie unbeaufsichtigt lassen, Abstand zu brennbaren Materialien halten, Kerzen vor dem Verlassen des Raumes löschen. Werbefreies saisonales Symbolmotiv.",
       "sources": [
         "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
-        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/",
+        "https://www.gesetze-im-internet.de/vvg_2008/__81.html",
+        "https://www.feuerwehrverband.de/feuerwehrverband-gibt-sieben-tipps-fuer-sichere-adventszeit/"
       ],
-      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert.",
+      "provider": "supermetrics",
+      "scheduled_id": 52967,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-03T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-02T21:37:00Z",
+      "review_note": "Neu erzeugtes Einzelmotiv im Chat visuell geprüft: lesbare Texte, korrekter Footer, keine fremden Personen oder Logos, Symbolmotiv (nicht echtes Agenturfoto). Lokale SHA256 und Abmessungen geprüft; InVideo-Übertragung und Supermetrics-Validierung bestätigt. Remote-Bytehash nicht unabhängig verifiziert. Keine parallele Buffer-Buchung.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-63.1",
+        "sha256": "dc169ffc94ec079267bc5ca9a7f43dbaa72c27e8154d0e640bda221b7d4f4e96",
+        "width": 941,
+        "height": 1672,
+        "format": "PNG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-04T07:30:00.000Z",
