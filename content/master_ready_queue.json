@@ -163,7 +163,7 @@
       "brief": "Hausrat oder Gebäude: lose Möbel versus fest verbaute Gebäudeteile; Vertragsdefinition beachten.",
       "provider": "supermetrics",
       "scheduled_id": 49952,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-01T20:43:11Z",
@@ -179,7 +179,10 @@
         "height": 1672,
         "format": "PNG"
       },
-      "assets": []
+      "assets": [],
+      "published_at": "2026-12-02T07:31:50Z",
+      "instagram_media_id": "17917879893282003",
+      "instagram_permalink": "https://www.instagram.com/stories/allianzschmidtdoebeln/4043113440649995673"
     },
     {
       "due_at": "2026-12-02T17:30:00.000Z",
@@ -187,8 +190,46 @@
       "kind": "post",
       "expected_assets": 5,
       "caption": "Hausrat und Wohngebäude werden oft verwechselt. 🏠 Vereinfacht: Das Gebäude und seine festen Bestandteile sind etwas anderes als die beweglichen Sachen im Haushalt. Entscheidend sind immer die Vertragsbedingungen. 📍 Allianz Agentur Schmidt · Döbeln. #Hausrat #Wohngebäude #Döbeln",
-      "review_status": "pending",
-      "brief": "Fünf Slides: konkretes fiktives Rohrbruchbeispiel, Gebäude/Wand/Boden und Möbel getrennt, Ursache und Vertragsbedingungen."
+      "review_status": "verified",
+      "brief": "Fünf Slides: konkretes fiktives Rohrbruchbeispiel, Gebäude/Wand/Boden und Möbel getrennt, Ursache und Vertragsbedingungen.",
+      "provider": "supermetrics",
+      "scheduled_id": 52342,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-02T18:40:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-02T18:16:40Z",
+      "review_note": "Neu erzeugte Einzelbilder im Chat sichtbar geprüft, korrekte Texte, vollständiger Footer, keine Personen oder Logos, fiktives Beispiel und Vertragsvorbehalt. Lokale SHA256 berechnet, InVideo-Übertragung und Supermetrics-Erreichbarkeit geprüft, Remote-Bytehash nicht unabhängig verifiziert. Kein Buffer-Doppelposting.",
+      "rights": "KI-eigene Symbolmotive ohne Fremdlogos oder Personen",
+      "sources": [
+        "Allgemeine Abgrenzung beweglicher Hausrat und fest verbaute Gebäudeteile; Beträge ausdrücklich fiktiv, keine Tarifzusage."
+      ],
+      "external_assets": [
+        {
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-57.1",
+          "sha256": "7281c62b7f280927becce623392e0b1dba0944de70d4dcd4ccd05224322e9bbd",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        },
+        {
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-58.1",
+          "sha256": "2389f3654d2ba0c4797d43f55df432d6540477357e2c59b739434e34cb53ea29",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        },
+        {
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-59.1",
+          "sha256": "d38e0752f843ddef65cfb77943f3d19517c7b42d05dead3aea43ee3bf8b90001",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        }
+      ],
+      "assets": [],
+      "production_deviation": "Ursprünglicher Slot 18:30 verpasst; am selben Tag neu gebucht 19:40; drei statt fünf Slides, vollständiges Fallbeispiel.",
+      "actual_assets": 3
     },
     {
       "due_at": "2026-12-02T19:15:00.000Z",
@@ -196,8 +237,30 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
-      "review_status": "pending",
-      "brief": "Hausrat oder Gebäude: fiktives Leitungswasserbeispiel, getrennt beschädigte Möbel und Gebäudeteile; keine automatische Deckungszusage."
+      "review_status": "verified",
+      "brief": "Hausrat oder Gebäude: fiktives Leitungswasserbeispiel, getrennt beschädigte Möbel und Gebäudeteile; keine automatische Deckungszusage.",
+      "provider": "supermetrics",
+      "scheduled_id": 52345,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-02T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-02T18:16:40Z",
+      "review_note": "Neu erzeugte Einzelbilder im Chat sichtbar geprüft, korrekte Texte, vollständiger Footer, keine Personen oder Logos, fiktives Beispiel und Vertragsvorbehalt. Lokale SHA256 berechnet, InVideo-Übertragung und Supermetrics-Erreichbarkeit geprüft, Remote-Bytehash nicht unabhängig verifiziert. Kein Buffer-Doppelposting.",
+      "rights": "KI-eigene Symbolmotive ohne Fremdlogos oder Personen",
+      "sources": [
+        "Allgemeine Abgrenzung beweglicher Hausrat und fest verbaute Gebäudeteile; Beträge ausdrücklich fiktiv, keine Tarifzusage."
+      ],
+      "external_assets": [
+        {
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-60.1",
+          "sha256": "033c8a2e4fe84cd619f3925e369375eedc30a45967458ca60167e51e57b7cb68",
+          "width": 941,
+          "height": 1672,
+          "format": "PNG"
+        }
+      ],
+      "assets": []
     },
     {
       "due_at": "2026-12-03T07:30:00.000Z",
