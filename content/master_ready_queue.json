@@ -194,7 +194,7 @@
       "brief": "Fünf Slides: konkretes fiktives Rohrbruchbeispiel, Gebäude/Wand/Boden und Möbel getrennt, Ursache und Vertragsbedingungen.",
       "provider": "supermetrics",
       "scheduled_id": 52342,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "actual_scheduled_at": "2026-12-02T18:40:00Z",
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
@@ -229,7 +229,10 @@
       ],
       "assets": [],
       "production_deviation": "Ursprünglicher Slot 18:30 verpasst; am selben Tag neu gebucht 19:40; drei statt fünf Slides, vollständiges Fallbeispiel.",
-      "actual_assets": 3
+      "actual_assets": 3,
+      "published_at": "2026-12-02T19:02:20Z",
+      "instagram_media_id": "18085697888359763",
+      "instagram_permalink": "https://www.instagram.com/p/DgdQlWgjPI4/"
     },
     {
       "due_at": "2026-12-02T19:15:00.000Z",
@@ -241,7 +244,7 @@
       "brief": "Hausrat oder Gebäude: fiktives Leitungswasserbeispiel, getrennt beschädigte Möbel und Gebäudeteile; keine automatische Deckungszusage.",
       "provider": "supermetrics",
       "scheduled_id": 52345,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "actual_scheduled_at": "2026-12-02T19:15:00Z",
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
@@ -260,7 +263,10 @@
           "format": "PNG"
         }
       ],
-      "assets": []
+      "assets": [],
+      "published_at": "2026-12-02T19:36:03Z",
+      "instagram_media_id": "18117776897027300",
+      "instagram_permalink": "https://www.instagram.com/stories/allianzschmidtdoebeln/4043477942151174879"
     },
     {
       "due_at": "2026-12-03T07:30:00.000Z",
