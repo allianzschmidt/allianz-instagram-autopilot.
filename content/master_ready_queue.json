@@ -270,30 +270,45 @@
     },
     {
       "due_at": "2026-12-03T07:30:00.000Z",
-      "label": "STORY Beratung Döbeln Morgen",
+      "label": "STORY Advent – vergessene Kerze",
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
       "review_status": "pending",
-      "brief": "Beratung Döbeln: drei hilfreiche Unterlagen für den Termin; keine sensiblen Daten in Story/DM."
+      "brief": "Kerze vergessen – zahlt die Versicherung? Eine unbeaufsichtigte Kerze kann grob fahrlässig sein; mögliche Leistungskürzungen hängen vom Einzelfall und Vertrag ab. Echte Symbolfotografie, kein erfundenes Agenturgebäude.",
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+      ],
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
     },
     {
       "due_at": "2026-12-03T11:30:00.000Z",
-      "label": "PERSÖNLICHE BERATUNG [beratung_doebeln]",
+      "label": "ADVENT [grobe_fahrlaessigkeit]",
       "kind": "post",
       "expected_assets": 1,
-      "caption": "Versicherungen sollten verständlich sein – nicht kompliziert. 💙 In der Allianz Agentur Schmidt in Döbeln sprechen wir über deine Wünsche, deine Situation und passende Möglichkeiten. Keine pauschalen Lösungen. 💬 Schreib uns für einen Gesprächstermin. #Döbeln #Versicherungsberatung #AgenturSchmidt",
+      "caption": "Eine vergessene Kerze kann einen erheblichen Brandschaden verursachen. Je nach Umständen kann grobe Fahrlässigkeit vorliegen. Ob und in welchem Umfang eine Versicherung die Leistung kürzen darf, hängt vom Einzelfall und den vereinbarten Bedingungen ab. Ein Verzicht auf den Einwand grober Fahrlässigkeit kann einen wichtigen Unterschied machen. Prüfe deinen Vertrag. Allianz Agentur Schmidt · Döbeln. #Adventszeit #Versicherungswissen #Hausrat #Döbeln",
       "review_status": "pending",
-      "brief": "Persönlicher Beratungsablauf, konkrete Vorbereitung und klare Einladung; kein fremdes Portrait."
+      "brief": "Fiktives Beispiel vergessene Kerze, Brand; grobe Fahrlässigkeit und mögliche Leistungskürzung erklären, tarifabhängiger Verzicht auf Kürzung, keine pauschale Zusage. Symbolmotiv einer Kerze, keine Personen oder Logos.",
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+      ],
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
     },
     {
       "due_at": "2026-12-03T19:15:00.000Z",
-      "label": "STORY Beratung Döbeln Abend",
+      "label": "STORY Advent – Brandschutz",
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
       "review_status": "pending",
-      "brief": "Beratung: konkret erklären, wie ein Beratungstermin abläuft, keine erfundenen Leistungen oder Öffnungszeiten."
+      "brief": "Drei Tipps: Kerzen nie unbeaufsichtigt lassen, Abstand zu brennbaren Materialien halten, Kerzen vor dem Verlassen des Raumes löschen. Werbefreies saisonales Symbolmotiv.",
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/wohngebaeudeversicherung/feuerversicherung/",
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/grobe-fahrlaessigkeit/"
+      ],
+      "editorial_change": "02.12.: Nutzer lehnt unrealistische Beratungsdarstellung ab; saisonales Wissensmotiv statt erfundener Agenturszenen. Uhrzeiten unverändert."
     },
     {
       "due_at": "2026-12-04T07:30:00.000Z",
