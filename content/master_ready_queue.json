@@ -391,8 +391,28 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "",
-      "review_status": "pending",
-      "brief": "Rechtsschutz: Bausteine Privat/Beruf/Verkehr/Wohnen, keine pauschale Kostenübernahme."
+      "review_status": "verified",
+      "brief": "Rechtsschutz: Bausteine Privat/Beruf/Verkehr/Wohnen, keine pauschale Kostenübernahme.",
+      "provider": "supermetrics",
+      "scheduled_id": 60008,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-04T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "d685ab613e3639761e6b3276a9305db3a8be186e895e334cbaff243878077362",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": [],
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/rechtsschutzversicherung/"
+      ]
     },
     {
       "due_at": "2026-12-05T07:30:00.000Z",
@@ -400,8 +420,25 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "Was gehört für dich unbedingt zur Adventszeit? Allianz Agentur Schmidt · Döbeln",
-      "review_status": "pending",
-      "brief": "Was gehört für dich unbedingt zur Adventszeit? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+      "review_status": "verified",
+      "brief": "Was gehört für dich unbedingt zur Adventszeit? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos.",
+      "provider": "supermetrics",
+      "scheduled_id": 60009,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-05T07:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "fffbe2c56cf803dff436d51e58d607ddb9723e066a20fd6ef11b50734218c19e",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-05T19:15:00.000Z",
@@ -409,8 +446,25 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "Ein kleiner Gruß aus Döbeln – genießt das Adventswochenende. Allianz Agentur Schmidt · Döbeln",
-      "review_status": "pending",
-      "brief": "Ein kleiner Gruß aus Döbeln – genießt das Adventswochenende. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+      "review_status": "verified",
+      "brief": "Ein kleiner Gruß aus Döbeln – genießt das Adventswochenende. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos.",
+      "provider": "supermetrics",
+      "scheduled_id": 60010,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-05T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "d7e65b6ab39dd0821d6559bdf7e95cd5ada0556d3a23b64bd6e4f097818f3dcc",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-06T07:30:00.000Z",
@@ -418,17 +472,54 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "Nikolaustag und zweiter Advent fallen 2026 zusammen. Was steht heute bei euch an? Allianz Agentur Schmidt · Döbeln",
-      "review_status": "pending",
-      "brief": "Nikolaustag und zweiter Advent fallen 2026 zusammen. Was steht heute bei euch an? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+      "review_status": "verified",
+      "brief": "Nikolaustag und zweiter Advent fallen 2026 zusammen. Was steht heute bei euch an? Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos.",
+      "provider": "supermetrics",
+      "scheduled_id": 60012,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-06T07:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "3ed8318f3ef1af5b32cdb90fefab4bc7268e864d3c1555a6b06b5923c720916a",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
     },
     {
       "due_at": "2026-12-06T10:00:00.000Z",
       "label": "NIKOLAUS · 2. ADVENT [nikolaus_2026]",
       "kind": "post",
       "expected_assets": 1,
-      "caption": "🎅🕯️ Nikolaustag und zweiter Advent an einem Tag!\n\nWir wünschen allen aus Döbeln und Umgebung einen entspannten Adventssonntag – mit schönen kleinen Überraschungen und Zeit füreinander.\n\nEure Allianz Agentur Schmidt. 💙\n\n#Nikolaus #ZweiterAdvent #Döbeln #Mittelsachsen",
-      "review_status": "pending",
-      "brief": "SCHÖNEN NIKOLAUSTAG – Und einen gemütlichen zweiten Advent für euch und eure Familien. Nicht werblich; eigenständiges Symbolmotiv."
+      "caption": "Schönen Nikolaustag und einen gemütlichen zweiten Advent euch allen in Döbeln und Umgebung! 🕯️\n\nEin Tipp für Familien: Im Stadtmuseum und in der Kleinen Galerie am Obermarkt 1 wartet heute beim Besuch der Weihnachtsausstellung eine süße Überraschung auf Kinder. Die Infos stehen im Veranstaltungskalender der Stadt Döbeln.\n\nEure Allianz Agentur Schmidt 💙\n\n#Döbeln #Nikolaus #ZweiterAdvent #Mittelsachsen",
+      "review_status": "verified",
+      "brief": "SCHÖNEN NIKOLAUSTAG – Und einen gemütlichen zweiten Advent für euch und eure Familien. Nicht werblich; eigenständiges Symbolmotiv.",
+      "provider": "supermetrics",
+      "scheduled_id": 60011,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-06T10:00:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "2677d58e16723daeff182c11ee0ae919d2b383c984d269c468a972815f28f435",
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "assets": [],
+      "sources": [
+        "https://doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4246/-/sonderoeffnungszeit-des-stadtmuseums-der-kleinen-galerie-suesse-ueberraschung-fuer-alle-kleinen-besucher"
+      ]
     },
     {
       "due_at": "2026-12-06T19:15:00.000Z",
@@ -436,8 +527,25 @@
       "kind": "story",
       "expected_assets": 1,
       "caption": "Einen schönen Nikolaustag und zweiten Advent wünscht die Allianz Agentur Schmidt. Allianz Agentur Schmidt · Döbeln",
-      "review_status": "pending",
-      "brief": "Einen schönen Nikolaustag und zweiten Advent wünscht die Allianz Agentur Schmidt. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos."
+      "review_status": "verified",
+      "brief": "Einen schönen Nikolaustag und zweiten Advent wünscht die Allianz Agentur Schmidt. Nicht werblich; eigenständiges Symbolmotiv ohne Personen oder Logos.",
+      "provider": "supermetrics",
+      "scheduled_id": 60013,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-06T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T18:09:57Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Bildabmessungen und lokaler SHA256 geprüft. Veröffentlichungstermin unabhängig in Supermetrics bestätigt. Kein Parallelauftrag über Buffer.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "84a957dd8b44ca38fe8ec07e726a112f47d1be66c7a70cfd18851133beb0bca3",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
     }
   ]
 }
