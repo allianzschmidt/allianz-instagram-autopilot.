@@ -374,7 +374,8 @@
       "expected_assets": 1,
       "caption": "",
       "review_status": "pending",
-      "brief": "Rechtsschutz: Beispiel Konflikt bereits vor Vertragsbeginn; Wartezeiten und Versicherungsfall prüfen."
+      "brief": "Rechtsschutz: Beispiel Konflikt bereits vor Vertragsbeginn; Wartezeiten und Versicherungsfall prüfen.",
+      "audit_note": "04.12.2026 20:59 MEZ: Termin verstrichen, keine Supermetrics-Buchung gefunden; andere Anbieter nicht verifiziert, keine Rückdatierung."
     },
     {
       "due_at": "2026-12-04T17:30:00.000Z",
@@ -383,7 +384,8 @@
       "expected_assets": 5,
       "caption": "Rechtsschutz ist nicht automatisch Schutz für jeden Rechtsstreit. ⚖️ Welche Bereiche versichert sind, ob Wartezeiten gelten und welche Ausschlüsse bestehen, steht in den Bedingungen. 📍 Allianz Agentur Schmidt · Döbeln. 💬 Gerne schauen wir uns deinen Bedarf an. #Rechtsschutz #Versicherungswissen #Döbeln",
       "review_status": "pending",
-      "brief": "Fünf Slides: konkretes fiktives Streitbeispiel, versicherter Rechtsbereich, Wartezeit, Ausschlüsse und Selbstbeteiligung."
+      "brief": "Fünf Slides: konkretes fiktives Streitbeispiel, versicherter Rechtsbereich, Wartezeit, Ausschlüsse und Selbstbeteiligung.",
+      "audit_note": "04.12.2026 20:59 MEZ: Termin verstrichen, keine Supermetrics-Buchung gefunden; andere Anbieter nicht verifiziert, keine Rückdatierung."
     },
     {
       "due_at": "2026-12-04T19:15:00.000Z",
@@ -395,7 +397,7 @@
       "brief": "Rechtsschutz: Bausteine Privat/Beruf/Verkehr/Wohnen, keine pauschale Kostenübernahme.",
       "provider": "supermetrics",
       "scheduled_id": 60008,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "actual_scheduled_at": "2026-12-04T19:15:00Z",
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
@@ -412,7 +414,10 @@
       "assets": [],
       "sources": [
         "https://www.allianz.de/recht-und-eigentum/rechtsschutzversicherung/"
-      ]
+      ],
+      "published_at": "2026-12-04T19:38:35Z",
+      "instagram_media_id": "18585331111075520",
+      "instagram_permalink": "https://www.instagram.com/stories/allianzschmidtdoebeln/4044928765787919958"
     },
     {
       "due_at": "2026-12-05T07:30:00.000Z",
