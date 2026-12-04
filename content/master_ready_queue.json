@@ -551,6 +551,66 @@
         "format": "JPEG"
       },
       "assets": []
+    },
+    {
+      "due_at": "2026-12-07T07:30:00Z",
+      "label": "STORY Winterverkehr: Freie Sicht vor der Fahrt",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Freie Sicht vor der Fahrt. Scheiben vor dem Losfahren vollständig von Eis befreien. Allianz Agentur Schmidt · Döbeln",
+      "brief": "Winterverkehr: Freie Sicht vor der Fahrt",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T20:55:35Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Motiv, Footer, Logo- und Personenfreiheit geprüft; lokaler SHA256 und 941×1672 PNG geprüft. Story-Footer liegt relativ tief; mögliche Instagram-UI-Überdeckung. InVideo-Import bestätigt, Supermetrics-HTTPS-Medienprüfung und Buchungsstatus bestätigt. Remote-Bytehash nicht unabhängig verifiziert; temporäre InVideo-Download-URL, dauerhafte Speicherung bei Supermetrics nicht bestätigt. Keine Buchung im bisherigen redaktionellen Kalender, keine Supermetrics-Dublette; fremde Planer nicht live einsehbar.",
+      "rights": "Originäres KI-Symbolbild, keine Fremdlogos oder Personen, keine externen Fotos",
+      "sources": [
+        "Eigenes KI-Symbolbild, 04.12.2026; allgemeine Wintervorsorge ohne Tarif- oder Leistungsversprechen"
+      ],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-64.1",
+        "sha256": "94275c37ca78be5523c087d9d5bbf9ed23d7b65207b442ab51adcdd062364550",
+        "width": 941,
+        "height": 1672,
+        "format": "PNG"
+      },
+      "assets": [],
+      "provider": "supermetrics",
+      "scheduled_id": 60400,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-07T07:30:00Z"
+    },
+    {
+      "due_at": "2026-12-07T19:15:00Z",
+      "label": "STORY Winterverkehr: Bereit für den nächsten Frost?",
+      "kind": "story",
+      "expected_assets": 1,
+      "caption": "Bereit für den nächsten Frost? Eiskratzer, Frostschutz und Winterreifen. Allianz Agentur Schmidt · Döbeln",
+      "brief": "Winterverkehr: Bereit für den nächsten Frost?",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-04T20:55:35Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Motiv, Footer, Logo- und Personenfreiheit geprüft; lokaler SHA256 und 941×1672 PNG geprüft. Story-Footer liegt relativ tief; mögliche Instagram-UI-Überdeckung. InVideo-Import bestätigt, Supermetrics-HTTPS-Medienprüfung und Buchungsstatus bestätigt. Remote-Bytehash nicht unabhängig verifiziert; temporäre InVideo-Download-URL, dauerhafte Speicherung bei Supermetrics nicht bestätigt. Keine Buchung im bisherigen redaktionellen Kalender, keine Supermetrics-Dublette; fremde Planer nicht live einsehbar.",
+      "rights": "Originäres KI-Symbolbild, keine Fremdlogos oder Personen, keine externen Fotos",
+      "sources": [
+        "Eigenes KI-Symbolbild, 04.12.2026; allgemeine Wintervorsorge ohne Tarif- oder Leistungsversprechen"
+      ],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-65.1",
+        "sha256": "940b000cde68b71bfc1a410e3bdb270b8d04dbead5805d5b5d3f94c3f046b3eb",
+        "width": 941,
+        "height": 1672,
+        "format": "PNG"
+      },
+      "assets": [],
+      "provider": "supermetrics",
+      "scheduled_id": 60401,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-07T19:15:00Z"
     }
   ]
 }
