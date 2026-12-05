@@ -583,6 +583,73 @@
       "actual_scheduled_at": "2026-12-07T07:30:00Z"
     },
     {
+      "due_at": "2026-12-07T17:30:00Z",
+      "label": "Winterverkehr: sicher durch den Winter",
+      "kind": "post",
+      "expected_assets": 5,
+      "actual_assets": 5,
+      "brief": "Winterverkehr: sicher durch den Winter",
+      "caption": "Winterverkehr: Freie Sicht, passende Reifen, angepasste Geschwindigkeit und ausreichend Abstand machen einen Unterschied. Prüfe vor dem Start auch Eiskratzer, Schneebesen und Frostschutz. Gute Fahrt!\n\nAllianz Agentur Schmidt · Döbeln\n#Winterverkehr #SicherUnterwegs #Döbeln #Mittelsachsen",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.adac.de/rund-ums-fahrzeug/reparatur-pflege-wartung/pflege/eiskratzen/",
+        "https://www.adac.de/verkehr/verkehrssicherheit/wetter/fahren-im-winter/",
+        "https://www.adac.de/verkehr/verkehrssicherheit/wetter/winterreifenpflicht-deutschland/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62242,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-07T17:30:00Z",
+      "assets": [],
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-66.1",
+          "sha256": "2f4fec7563a26087ff3e6cd8bd5091be92434c3155c9304f29a08722fd4f815a",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-68.1",
+          "sha256": "016c8adc9c498991f6434c02f997a8b17a04771653b4d2aef438140f27c9f141",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-69.1",
+          "sha256": "22c2250d89454835ca655efbb322895bee46ea22065e663498b9e9a1c30ff672",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-70.1",
+          "sha256": "19e40eb56227c3b733ec635809e95688b34445cd8769a782f3b8f61b4718b75d",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-67.1",
+          "sha256": "7061c7580476574c3daffbbd125a42be05ff31da0527f085befffae6fad67619",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        }
+      ]
+    },
+    {
       "due_at": "2026-12-07T19:15:00Z",
       "label": "STORY Winterverkehr: Bereit für den nächsten Frost?",
       "kind": "story",
@@ -611,6 +678,418 @@
       "scheduled_id": 60401,
       "supermetrics_status": "scheduled",
       "actual_scheduled_at": "2026-12-07T19:15:00Z"
+    },
+    {
+      "due_at": "2026-12-08T07:30:00Z",
+      "label": "bKV – Mehr als nur Gehalt?",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "bKV – Mehr als nur Gehalt?",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/business/betriebliche-krankenversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62240,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-08T07:30:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-71.1",
+        "sha256": "9ea7da2280c6ea4c14c61f05cf6a167d65650a7a08f36237e8cdda03de13aa89",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-08T19:15:00Z",
+      "label": "bKV – Ein Budget für Gesundheit",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "bKV – Ein Budget für Gesundheit",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/business/betriebliche-krankenversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62243,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-08T19:15:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-72.1",
+        "sha256": "ecc33033c2d28da61dccb4aab0a6131e455871b6f4017daacc4c07cd49f7f0a1",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-09T07:30:00Z",
+      "label": "Betriebsunterbrechung – Kosten laufen weiter",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "Betriebsunterbrechung – Kosten laufen weiter",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/business/betriebsunterbrechungsversicherung/",
+        "https://www.allianz.de/business/ertragsausfallversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62244,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-09T07:30:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-73.1",
+        "sha256": "1591a93faae41da0a00d5993800663ced483f993178af47cbe4628c3092d9d38",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-09T17:30:00Z",
+      "label": "Betriebsunterbrechung – fiktives Kostenbeispiel",
+      "kind": "post",
+      "expected_assets": 5,
+      "actual_assets": 5,
+      "brief": "Betriebsunterbrechung – fiktives Kostenbeispiel",
+      "caption": "Der Betrieb steht. Die Kosten laufen weiter. Fiktives Beispiel: 18.000 € fortlaufende Kosten pro Monat ergeben bei zwei Monaten Stillstand 36.000 € – ohne entgangenen Betriebsgewinn. Eine Betriebsunterbrechungsversicherung kann bei einem versicherten Ereignis fortlaufende Kosten und entgangenen Gewinn absichern. Entscheidend sind versicherte Gefahren, Haftzeit, Versicherungssumme und Bedingungen. Lass uns prüfen, wie dein Betrieb aufgestellt ist.\n\nAllianz Agentur Schmidt · Döbeln\n#Gewerbeversicherung #Betriebsunterbrechung #Döbeln #Unternehmer",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/business/betriebsunterbrechungsversicherung/",
+        "https://www.allianz.de/business/ertragsausfallversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62247,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-09T17:30:00Z",
+      "assets": [],
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-74.1",
+          "sha256": "ddd4806b8700b8f213d405580c1dd453b67d25b9b60876ca4304bdba1129e989",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-75.1",
+          "sha256": "9e43074c32d1c53fd63325a310bdfcdf83dd52a9c3ef2a063bb8783e98f58cd9",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-76.1",
+          "sha256": "5eb1c8cf6560df75e8ef2e3478274650a24473bfe7720acce93d1a3651c16096",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-77.1",
+          "sha256": "65658b3398fb01b471d942b4672c3ce6ee46eccd118f3e485a8336ead993b10e",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-78.1",
+          "sha256": "5929ee30b6508da4e97d7a52e534cfd713af32ea7f964ccb87caae5f8d08e23a",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        }
+      ]
+    },
+    {
+      "due_at": "2026-12-09T19:15:00Z",
+      "label": "Betriebsunterbrechung – 36.000 € Fixkosten, fiktiv",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "Betriebsunterbrechung – 36.000 € Fixkosten, fiktiv",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/business/betriebsunterbrechungsversicherung/",
+        "https://www.allianz.de/business/ertragsausfallversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62245,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-09T19:15:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-79.1",
+        "sha256": "9965dd4fa6507f960209a40df14921e64c28ce4ad54191ca41fd3ae68a6bc01a",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-10T07:30:00Z",
+      "label": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62250,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-10T07:30:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-80.1",
+        "sha256": "b82b7223236204dfb99be559b0dc3ebab4ef84078cf414eb5a42872627af0624",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-10T11:30:00Z",
+      "label": "Zahnzusatz – wer zahlt was?",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "Zahnzusatz – wer zahlt was?",
+      "caption": "2.800 € Zahnersatz – wer übernimmt welchen Anteil? Fiktives Rechenbeispiel: 700 € Kassenleistung, 2.100 € verbleibender Eigenanteil vor einer Zusatzversicherung. Eine Zahnzusatzversicherung kann je nach Tarif und Voraussetzungen einen Teil oder die gesamten erstattungsfähigen Restkosten übernehmen. Achte auf Berechnungsgrundlage, Zahnstaffeln, Erstattungsgrenzen und bereits angeratene Behandlungen. Das Beispiel ist keine Leistungszusage.\n\nAllianz Agentur Schmidt · Döbeln\n#Zahnzusatz #Zahnersatz #Versicherungswissen #Döbeln",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62248,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-10T11:30:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-81.1",
+        "sha256": "a0b0b833faad88888e8115e103a2ef24976517a802f958d026398d80185b22fc",
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-10T19:15:00Z",
+      "label": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62249,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-10T19:15:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-82.1",
+        "sha256": "8b565f640a5aafac003769a2473162a2f94e86a8911ce968538e9386c820acac",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-11T07:30:00Z",
+      "label": "BU – Was wäre ohne dein Gehalt?",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "BU – Was wäre ohne dein Gehalt?",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62253,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-11T07:30:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-83.1",
+        "sha256": "992e895906e2ebb86b4c082e41673322968e57481673ba57682c92f8923e2acf",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
+    },
+    {
+      "due_at": "2026-12-11T17:30:00Z",
+      "label": "BU – fiktive Einkommenslücke",
+      "kind": "post",
+      "expected_assets": 5,
+      "actual_assets": 5,
+      "brief": "BU – fiktive Einkommenslücke",
+      "caption": "Dein Einkommen finanziert deinen Alltag. Fiktives Beispiel: 2.600 € netto, 1.900 € monatlicher Finanzbedarf und 800 € anderweitig verfügbare Einkünfte ergeben 1.100 € monatlich offene Lücke. Die Zahlen sind keine Aussage über gesetzliche Ansprüche. Eine BU kann bei erfüllten Vertragsvoraussetzungen eine vereinbarte Rente leisten. Höhe, Laufzeit und Bedingungen individuell prüfen.\n\nAllianz Agentur Schmidt · Döbeln\n#Berufsunfähigkeit #Arbeitskraftabsicherung #Döbeln #Vorsorge",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62254,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-11T17:30:00Z",
+      "assets": [],
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-84.1",
+          "sha256": "f94dea3c49314f5ce4be42ccfe6466227012337a9a6b335e6ecac440fcaecdc5",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-85.1",
+          "sha256": "b205ace6e959520ebcf68f29d24cb8518f6f7451bf59f4eda1c0815f27c01545",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-86.1",
+          "sha256": "bf62856ed899e7da76fcc5334c4921873f9a8fcd07dfed1e17f46dc6c508ba58",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-87.1",
+          "sha256": "d34432e50e6eb5ebe39d992ab2acfff8ba08537ee8ca505cf3736904e788c378",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-88.1",
+          "sha256": "b968371d5cd86589784f66f9712da1e1dbb67e0c394681c45fd11ccdcd248a54",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        }
+      ]
+    },
+    {
+      "due_at": "2026-12-11T19:15:00Z",
+      "label": "BU – 1.100 € offene Lücke, fiktiv",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "brief": "BU – 1.100 € offene Lücke, fiktiv",
+      "caption": "",
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-05",
+      "review_note": "Neu komponierte redaktionelle JPEGs: Tages-Kontaktbögen mit allen gerenderten Einzelmotiven visuell geprüft; lokale SHA256 und Formate dokumentiert. Keine Allianz-Logos, keine Personen, fiktive Zahlen. Themenbilder teilweise innerhalb eines Karussells wiederverwendet. InVideo-Uploads mit completed bestätigt. Direkte Bild-URLs bei Supermetrics validiert, anschließende Buchung und Live-Warteschlange 05.12. 16:21 MEZ bestätigt. Remote-Bytehash nicht unabhängig verifiziert; tatsächliche Speicherung der Medien in Supermetrics über die Ablaufzeit der signierten InVideo-Links hinaus nicht bestätigt. Vor Veröffentlichung prüfen, bei Fehlschlag erst Duplikate ausschließen; neue direkte URL aus InVideo abrufen, niemals doppelt buchen.",
+      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "sources": [
+        "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
+      ],
+      "provider": "supermetrics",
+      "scheduled_id": 62252,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-11T19:15:00Z",
+      "assets": [],
+      "external_asset": {
+        "host": "InVideo",
+        "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-89.1",
+        "sha256": "1c28ac8e4e217cef3d6b7ede66aa326de4e92a45cf458058988235fa4386cd06",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      }
     }
   ]
 }
