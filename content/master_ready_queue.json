@@ -1090,6 +1090,150 @@
         "height": 1920,
         "format": "JPEG"
       }
+    },
+    {
+      "due_at": "2026-12-12T07:30:00.000Z",
+      "label": "STORY Wichtelrallye in Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "caption": "",
+      "brief": "Wichtelrallye in Döbeln · Heute ab 14 Uhr · Obermarkt\nKostenlosen Wichtelpass in der Döbeln-Information holen.",
+      "review_status": "verified",
+      "provider": "supermetrics",
+      "scheduled_id": 65865,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-12T07:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-06T18:10:59Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Upload und Buchung über Supermetrics separat verifiziert.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "sources": [
+        "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article"
+      ],
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "299e6eb41ad97a294dd63cde04058a6bd56eabbb1859f276a69406d3e7cd1644",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
+    },
+    {
+      "due_at": "2026-12-12T19:15:00.000Z",
+      "label": "STORY Feierabend im Advent",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "caption": "",
+      "brief": "Feierabend im Advent · Macht euch einen gemütlichen Abend.",
+      "review_status": "verified",
+      "provider": "supermetrics",
+      "scheduled_id": 65869,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-12T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-06T18:10:59Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Upload und Buchung über Supermetrics separat verifiziert.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "sources": [],
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "2c21fb06827412a2dd53d2368a853c7aa3af7244f31e038a554397acffa3a82c",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
+    },
+    {
+      "due_at": "2026-12-13T07:30:00.000Z",
+      "label": "STORY Sonntag auf dem Weihnachtsmarkt",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "caption": "",
+      "brief": "Sonntag auf dem Weihnachtsmarkt · Wichtelrallye ab 14 Uhr · Obermarkt",
+      "review_status": "verified",
+      "provider": "supermetrics",
+      "scheduled_id": 65868,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-13T07:30:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-06T18:10:59Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Upload und Buchung über Supermetrics separat verifiziert.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "sources": [
+        "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article"
+      ],
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "c6a015235ec8eaac1050cab79a379d19fdbcf1f11c5b59afdfc0560ab823311b",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
+    },
+    {
+      "due_at": "2026-12-13T10:00:00.000Z",
+      "label": "POST Einen schönen dritten Advent!",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "caption": "Einen schönen dritten Advent, Döbeln! 🕯️ Ob ihr heute auf dem Weihnachtsmarkt unterwegs seid oder es euch zu Hause gemütlich macht: Wir wünschen euch einen entspannten Sonntag.\n\nEure Allianz Agentur Schmidt 💙\n\n#Döbeln #DritterAdvent #Mittelsachsen",
+      "brief": "Einen schönen dritten Advent! · Grüße aus Döbeln",
+      "review_status": "verified",
+      "provider": "supermetrics",
+      "scheduled_id": 65867,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-13T10:00:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-06T18:10:59Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Upload und Buchung über Supermetrics separat verifiziert.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "sources": [],
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "a617d96a5c51b0d0ca029cc85660627b43b24a437346ae0afa80594d111eb6b7",
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "assets": []
+    },
+    {
+      "due_at": "2026-12-13T19:15:00.000Z",
+      "label": "STORY Zeit zum Durchatmen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "caption": "",
+      "brief": "Zeit zum Durchatmen · Kommt gut in die neue Woche.",
+      "review_status": "verified",
+      "provider": "supermetrics",
+      "scheduled_id": 65866,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-13T19:15:00Z",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-06T18:10:59Z",
+      "review_note": "Neu erzeugtes Einzelmotiv visuell auf Text, Agenturzeile, Zuschnitt und Personen- sowie Logofreiheit geprüft. Upload und Buchung über Supermetrics separat verifiziert.",
+      "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
+      "sources": [],
+      "external_asset": {
+        "host": "Supermetrics",
+        "sha256": "d98c62933f66ce1e70946306397c812fefdee43e46783417dc28ffd8375f9faf",
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "assets": []
     }
   ]
 }
