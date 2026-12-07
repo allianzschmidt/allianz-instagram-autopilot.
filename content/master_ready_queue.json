@@ -1261,6 +1261,608 @@
         "format": "JPEG"
       },
       "assets": []
+    },
+    {
+      "due_at": "2026-12-14T07:30:00.000Z",
+      "label": "Reisecheck",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.auswaertiges-amt.de/de/609556-609556"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "14-0830-reisecheck.jpg",
+            "sha256": "507602b74070a6779d549ccef7c98ba1682b4565ab2c678a4a1a31c500a655fc"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "provider": "supermetrics",
+      "scheduled_id": 69939,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-14T07:30:00.000Z",
+      "caption": ""
+    },
+    {
+      "due_at": "2026-12-14T19:15:00.000Z",
+      "label": "Unterlagen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "14-2015-unterlagen.jpg",
+            "sha256": "be480a1ded53fa8c3e40d5f91b192e3dad6d9342df2f71c9dec86b9a7f829c02"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "provider": "supermetrics",
+      "scheduled_id": 69940,
+      "supermetrics_status": "scheduled",
+      "actual_scheduled_at": "2026-12-14T19:15:00.000Z",
+      "caption": ""
+    },
+    {
+      "due_at": "2026-12-15T07:30:00.000Z",
+      "label": "Fahrrad abschließen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.polizei-beratung.de/aktuelles/detailansicht/sichere-fahrradschloesser-finden/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "15-0830-fahrrad.jpg",
+            "sha256": "47b64beef0405d8a30ccf16b4f51047db4c3b6d4f69344da0b906c8d92ad2a14"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-15T19:15:00.000Z",
+      "label": "Rahmennummer",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.polizei-beratung.de/aktuelles/detailansicht/so-schuetzen-sie-ihr-rad-vor-diebstahl/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "15-2015-rahmennummer.jpg",
+            "sha256": "0170953d4b1d4643e38d25821d1cfdef3d9b6882188896d334ca7203aa8a186f"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-16T07:30:00.000Z",
+      "label": "Paket-SMS",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "16-0830-paket.jpg",
+            "sha256": "b73dfa96cc30cfcb31fa54382695dd1eea1e1e37fe3b9f9c493ae6f5350a5bd1"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-16T17:30:00.000Z",
+      "label": "Paket-SMS oder Betrugsversuch?",
+      "kind": "carousel",
+      "expected_assets": 5,
+      "actual_assets": 5,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "16-1830-01.jpg",
+            "sha256": "0a06e388628bc8da45b0ce72029e1be880e7d444ba637efd79a2dd03783b0f3a"
+          },
+          {
+            "filename": "16-1830-02.jpg",
+            "sha256": "6402bb28068dded7738ba340b80620a756dafc0aab346b36e27982a2345eaea3"
+          },
+          {
+            "filename": "16-1830-03.jpg",
+            "sha256": "51f99dcec5325e770664a5b215e2ceb8023eef9a43cb32021a2922883fbcbe81"
+          },
+          {
+            "filename": "16-1830-04.jpg",
+            "sha256": "e9055670a16d7d9f5ba5cd117e67a50f685c2cf1485a7df64d70365defde8401"
+          },
+          {
+            "filename": "16-1830-05.jpg",
+            "sha256": "4f8c13d21994b727e9bcff0afc84633aacf271e1eed31208e50a669c975ed97d"
+          }
+        ],
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-16T19:15:00.000Z",
+      "label": "Rauchmelder",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.feuerwehrverband.de/am-rauchmeldertag-den-kleinen-lebensretter-pruefen/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "16-2015-rauchmelder.jpg",
+            "sha256": "7a7d11de0cca70d4cf33340a81cf17aa8dc53e50b8e19122aec4a724207d02b3"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-17T07:30:00.000Z",
+      "label": "Kerzen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.feuerwehrverband.de/sieben-tipps-der-feuerwehr-zur-sicherheit-in-der-adventszeit/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "17-0830-kerzen.jpg",
+            "sha256": "b448335f1878e3f47ebb303ae82ffaee3651069239f5b745ec8ef9bcdf629af3"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-17T11:30:00.000Z",
+      "label": "Notfallkontakte",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "17-1230-vorsorge.jpg",
+            "sha256": "0002c65d9bda8d980a380873c2f1693d0cc4116254b49255f686076af3fd8b87"
+          }
+        ],
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-17T19:15:00.000Z",
+      "label": "Zweiter Anmeldefaktor",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/zweifaktorauthentisierung-so-schuetzen-sie-ihre-accounts-85173"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "17-2015-konten.jpg",
+            "sha256": "b28da4f834c629512eca66e47d245505a44c0dd1336dedc659a7a19422453270"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-18T07:30:00.000Z",
+      "label": "Gassirunde",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "18-0830-haustiere.jpg",
+            "sha256": "c2e07ab22032a8f921f11fc14dd536dd639bf44a1780b0e5394213821a87d3ca"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-18T17:30:00.000Z",
+      "label": "Einen Schaden dokumentieren",
+      "kind": "carousel",
+      "expected_assets": 5,
+      "actual_assets": 5,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.allianz.de/service/schaden-melden/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "18-1830-01.jpg",
+            "sha256": "d628eb62bbff28c55562e4e6ded4e5e1c08dae35f3c063c3126c82a06bedee51"
+          },
+          {
+            "filename": "18-1830-02.jpg",
+            "sha256": "4469d8c361cde2a2f2d4e4c120ad1084c415927e121984ec858f203ec53b9daa"
+          },
+          {
+            "filename": "18-1830-03.jpg",
+            "sha256": "e3843bf2eadce3b23c3548f8d63788197bf7df10b868fbeb300aa35842996b95"
+          },
+          {
+            "filename": "18-1830-04.jpg",
+            "sha256": "369fd6ac8f80ba79f83555679f3f7e79236fbdcec738c2a998fc8ef6f21b94c4"
+          },
+          {
+            "filename": "18-1830-05.jpg",
+            "sha256": "4d4dc93f8b206c06c0fc63810fbdb8dcb0304b14ed3026dba4af8ac797bf7d8a"
+          }
+        ],
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-18T19:15:00.000Z",
+      "label": "Winterspaziergang",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "18-2015-lichter.jpg",
+            "sha256": "0d2d932d50805001e10762fada3ce9ffba5b1690dfc6d223a15afa68de65a2b0"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-19T07:30:00.000Z",
+      "label": "Winterdorf",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://stadtwerke-doebeln.de/eisbahn-kommt-zurueck/"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "19-0830-winterdorf.jpg",
+            "sha256": "fcf7119c6335f712009a5f622b4d56301966d7ad408c9167f6ab1cbd05bc35fc"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-19T19:15:00.000Z",
+      "label": "Winterabend",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "19-2015-feierabend.jpg",
+            "sha256": "1a2296528c49851b8f929d97d4bbed89feba0152c283f2f5b3fff1f57f46f338"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-20T07:30:00.000Z",
+      "label": "Adventmorgen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "20-0830-adventmorgen.jpg",
+            "sha256": "bb3611cdbd0b04c7679e54b020e79dbba454085d0121fdab1e9ca9957bf9cd25"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-20T10:00:00.000Z",
+      "label": "Vierter Advent",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [
+        "https://www.timeanddate.de/feiertage/deutschland/vierter-advent"
+      ],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "20-1100-advent.jpg",
+            "sha256": "f72cc2a86c5e0f7f77734458c229ce6f7ff1916b38c74e437d726ac97d053ebe"
+          }
+        ],
+        "width": 1080,
+        "height": 1350,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
+    },
+    {
+      "due_at": "2026-12-20T19:15:00.000Z",
+      "label": "Wochenstart",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "blocked",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-07T18:12:58Z",
+      "review_note": "Neu erstellte JPEGs visuell auf Text, Format, Reihenfolge, Ränder, Agenturzeile und Personen-/Logofreiheit geprüft.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "sources": [],
+      "staged_package": {
+        "name": "Allianz-Instagram-14-bis-20-Dezember.zip",
+        "library_file_id": "libfile_c05980f1d2108191a68ad2552d739a10",
+        "caption_file": "REDAKTIONSPLAN.md",
+        "images": [
+          {
+            "filename": "20-2015-wochenstart.jpg",
+            "sha256": "9e8cb59018dd3790df5bd9b8e888c28bbccfc055226982b4e22742d89c03d665"
+          }
+        ],
+        "width": 1080,
+        "height": 1920,
+        "format": "JPEG"
+      },
+      "block_reason": "Medien bereit, aber kostenlose Publisher-Berechtigung ab 15.12. noch nicht verifiziert. Nicht gebucht. Vor Buchung alle erreichbaren Warteschlangen abgleichen und erst dann einmalig buchen."
     }
   ]
 }
