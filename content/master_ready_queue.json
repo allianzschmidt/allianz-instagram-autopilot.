@@ -590,7 +590,7 @@
       "actual_assets": 5,
       "brief": "Winterverkehr: sicher durch den Winter",
       "caption": "Winterverkehr: Freie Sicht, passende Reifen, angepasste Geschwindigkeit und ausreichend Abstand machen einen Unterschied. Prüfe vor dem Start auch Eiskratzer, Schneebesen und Frostschutz. Gute Fahrt!\n\nAllianz Agentur Schmidt · Döbeln\n#Winterverkehr #SicherUnterwegs #Döbeln #Mittelsachsen",
-      "review_status": "verified",
+      "review_status": "rejected_by_user",
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-05",
@@ -603,7 +603,7 @@
       ],
       "provider": "supermetrics",
       "scheduled_id": 62242,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "actual_scheduled_at": "2026-12-07T17:30:00Z",
       "assets": [],
       "external_assets": [
@@ -647,7 +647,12 @@
           "height": 1350,
           "format": "JPEG"
         }
-      ]
+      ],
+      "published_at": "2026-12-07T17:33:51Z",
+      "media_id": "18495011812129597",
+      "permalink": "https://www.instagram.com/p/Dgp-basjJQ2/",
+      "must_never_republish": true,
+      "rejection_note": "07.12.2026 18:57 MEZ: Nutzer lehnt Gestaltung ausdrücklich als altes schlechtes Design ab. Bisherige operative Sichtprüfung war nicht ausreichend. Veröffentlichte Instagram-Medien können per vorhandenem Supermetrics-Connector nicht gelöscht werden."
     },
     {
       "due_at": "2026-12-07T19:15:00Z",
@@ -708,7 +713,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-08T19:15:00Z",
@@ -739,7 +746,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-09T07:30:00Z",
@@ -771,7 +780,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-09T17:30:00Z",
@@ -837,7 +848,9 @@
           "height": 1350,
           "format": "JPEG"
         }
-      ]
+      ],
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-09T19:15:00Z",
@@ -869,7 +882,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-10T07:30:00Z",
@@ -900,7 +915,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-10T11:30:00Z",
@@ -931,7 +948,9 @@
         "width": 1080,
         "height": 1350,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-10T19:15:00Z",
@@ -962,7 +981,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-11T07:30:00Z",
@@ -993,7 +1014,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-11T17:30:00Z",
@@ -1058,7 +1081,9 @@
           "height": 1350,
           "format": "JPEG"
         }
-      ]
+      ],
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-11T19:15:00Z",
@@ -1089,7 +1114,9 @@
         "width": 1080,
         "height": 1920,
         "format": "JPEG"
-      }
+      },
+      "design_recheck_required": true,
+      "design_recheck_reason": "Gleicher Produktionslauf wie abgelehnter Winterverkehrsbeitrag 62242; Einzelmotive mit freigegebenen Referenzen vergleichen, keine Wiederbuchung ohne neue Prüfung."
     },
     {
       "due_at": "2026-12-12T07:30:00.000Z",
