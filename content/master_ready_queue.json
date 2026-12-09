@@ -1712,381 +1712,442 @@
     },
     {
       "due_at": "2026-12-15T07:30:00.000Z",
-      "label": "Fahrrad abschließen",
+      "label": "RisikoLebensversicherung – 220.000 € Restschuld",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.polizei-beratung.de/aktuelles/detailansicht/sichere-fahrradschloesser-finden/"
+        "privat sach alle.pdf – Bauen und Wohnen, Planungs- und Finanzierungsphase, Risikolebensversicherung"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "15-0830-fahrrad.jpg",
-            "sha256": "16142521161f7d5a75b1cd4d1ff56d707a4c7d6fd7fd48ba0de71b2c8fa212d4"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Beispiel: Ein Paar finanziert ein Eigenheim. Beim Tod eines Partners bleiben 220.000 € Restschuld. Eine vereinbarte Todesfallleistung kann die Hinterbliebenen finanziell entlasten. Höhe und Laufzeit am Bedarf ausrichten.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Fahrrad abschließen",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "15-0830-fahrrad.jpg",
+              "sha256": "16142521161f7d5a75b1cd4d1ff56d707a4c7d6fd7fd48ba0de71b2c8fa212d4"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-15T19:15:00.000Z",
-      "label": "Rahmennummer",
+      "label": "Kinder-Vorsorge – 21.600 € bis zum 18. Geburtstag",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.polizei-beratung.de/aktuelles/detailansicht/so-schuetzen-sie-ihr-rad-vor-diebstahl/"
+        "Rechenbeispiel 100 × 12 × 18; privat leben alle.pdf – PrivatRente, flexible Beitragszahlung"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "15-2015-rahmennummer.jpg",
-            "sha256": "7d81ed61e122edbe1175d8cbd61c7201a222174837e6f7737b6d8f7761ae6777"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Rechenbeispiel: 100 € monatlich über 18 Jahre ergeben 21.600 € Einzahlungen, ohne Rendite, Kosten oder Steuern. Anlageform, Garantien und Flexibilität getrennt erklären.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Rahmennummer",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "15-2015-rahmennummer.jpg",
+              "sha256": "7d81ed61e122edbe1175d8cbd61c7201a222174837e6f7737b6d8f7761ae6777"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-16T07:30:00.000Z",
-      "label": "Paket-SMS",
+      "label": "Pflege zuhause – 3.553 € monatliche Gesamtkosten",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
+        "privat kranken alle.pdf – PflegetagegeldBest und PflegeBahr im Überblick, Beispiel 2"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "16-0830-pakete.jpg",
-            "sha256": "5931a56cb131a7483da8ddaec3330f5703a435a3a75693a73bf7d89372ceb5e2"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Beispiel aus Allianz-Unterlagen: Pflegegrad 3, mehrmals täglich ambulanter Pflegedienst. 3.553 € Gesamtkosten monatlich, nicht Eigenanteil. Gesetzliche Leistungen und private Ergänzung individuell prüfen.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Paket-SMS",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "16-0830-pakete.jpg",
+              "sha256": "5931a56cb131a7483da8ddaec3330f5703a435a3a75693a73bf7d89372ceb5e2"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-16T17:30:00.000Z",
-      "label": "Paket-SMS oder Betrugsversuch?",
+      "label": "CyberSchutz – 32.300 € Schaden in einer Schreinerei",
       "kind": "carousel",
       "expected_assets": 5,
-      "actual_assets": 5,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
+        "firmen sach alle.pdf – CyberSchutz im Überblick, Datenverschlüsselung"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "16-1830-paket-01.jpg",
-            "sha256": "e5b5fee681ef721dda4c8e0bcc75af03fec872421f39e93375ed511e6f3d59db"
-          },
-          {
-            "file_name": "16-1830-paket-02.jpg",
-            "sha256": "0654778dd823a0ef667b96a73b96badccec3e985c463de522706f7785856fc52"
-          },
-          {
-            "file_name": "16-1830-paket-03.jpg",
-            "sha256": "2729e9a7052db6cf2c6d9e1a7d74620e69308a0690a683474a390a6cbb8196c9"
-          },
-          {
-            "file_name": "16-1830-paket-04.jpg",
-            "sha256": "c73a0d254ddd840b9275c294d9727a8cffac839c17b7aee7a67c3a0ec9f09751"
-          },
-          {
-            "file_name": "16-1830-paket-05.jpg",
-            "sha256": "4188c4ec3f4fdff5c752882b9cad256644492cc3492389f021f50cabd99d4d91"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": "„Dein Paket wartet. Bitte sofort zahlen.“ Gerade im Dezember passt so eine SMS leicht zu einer Bestellung, die man erwartet. Tippe trotzdem nicht auf den Link. Öffne die App oder Website des Paketdienstes selbst und prüfe dort die Sendung. Das gilt auch bei angeblichen Nachzahlungen.\n\n#Döbeln #Mittelsachsen #SicherOnline"
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Allianz-Beispiel: Verschlüsselte Systeme legen Maschinen teilweise lahm. 11.500 € Datenrettung, 6.500 € Systemwiederherstellung, 14.300 € Betriebsunterbrechung. Gesamtschaden 32.300 €. Deckung, Selbstbehalt und Voraussetzungen prüfen. Karussell: Fall / Daten / Systeme / Stillstand / Schutz.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Paket-SMS oder Betrugsversuch?",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "16-1830-paket-01.jpg",
+              "sha256": "e5b5fee681ef721dda4c8e0bcc75af03fec872421f39e93375ed511e6f3d59db"
+            },
+            {
+              "file_name": "16-1830-paket-02.jpg",
+              "sha256": "0654778dd823a0ef667b96a73b96badccec3e985c463de522706f7785856fc52"
+            },
+            {
+              "file_name": "16-1830-paket-03.jpg",
+              "sha256": "2729e9a7052db6cf2c6d9e1a7d74620e69308a0690a683474a390a6cbb8196c9"
+            },
+            {
+              "file_name": "16-1830-paket-04.jpg",
+              "sha256": "c73a0d254ddd840b9275c294d9727a8cffac839c17b7aee7a67c3a0ec9f09751"
+            },
+            {
+              "file_name": "16-1830-paket-05.jpg",
+              "sha256": "4188c4ec3f4fdff5c752882b9cad256644492cc3492389f021f50cabd99d4d91"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-16T19:15:00.000Z",
-      "label": "Rauchmelder",
+      "label": "Privathaftpflicht – 1.800 € Schaden am fremden Laptop",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.feuerwehrverband.de/am-rauchmeldertag-den-kleinen-lebensretter-pruefen/"
+        "privat sach alle.pdf – Privat-Haftpflichtversicherung im Überblick; Betrag fiktiv"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "16-2015-rauchmelder.jpg",
-            "sha256": "8bf288ac0538b6b5ab43dbfdbe137859face20d342b545a4adbfecabce2c45bb"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Beispiel: Beim Besuch kippt ein Getränk über den Laptop des Gastgebers. Schaden 1.800 €. Privathaftpflicht prüft gesetzliche Haftung, berechtigte Ansprüche und wehrt unberechtigte ab; Zeitwert und Vertrag beachten.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Rauchmelder",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "16-2015-rauchmelder.jpg",
+              "sha256": "8bf288ac0538b6b5ab43dbfdbe137859face20d342b545a4adbfecabce2c45bb"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-17T07:30:00.000Z",
-      "label": "Kerzen",
+      "label": "Unfallversicherung – 30.000 € bei 30 % Invalidität",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.feuerwehrverband.de/sieben-tipps-der-feuerwehr-zur-sicherheit-in-der-adventszeit/"
+        "privat sach alle.pdf – Unfallversicherung, Invaliditätsleistung und Progression"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "17-0830-kerzen.jpg",
-            "sha256": "e44b2c47cbbdefd5d171d411fcb0cb4d2f6bb3f89dfba170d8a21f794d6c7e5b"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Rechenbeispiel: 100.000 € Grundsumme × 30 % Invalidität = 30.000 € ohne Progression. Dauerhafte Beeinträchtigung nach versichertem Unfall; Gliedertaxe, Fristen und Progression beachten.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Kerzen",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "17-0830-kerzen.jpg",
+              "sha256": "e44b2c47cbbdefd5d171d411fcb0cb4d2f6bb3f89dfba170d8a21f794d6c7e5b"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-17T11:30:00.000Z",
-      "label": "Notfallkontakte",
+      "label": "Altersvorsorge – 600 € Rentenlücke monatlich",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
-      "sources": [],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
+      "sources": [
+        "privat leben alle.pdf – PrivatRente, individuelle Gestaltungsmöglichkeiten; Zahlen fiktiv"
+      ],
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "17-1230-vorsorge.jpg",
-            "sha256": "0ec9384801103ec464807a1e570d349c17b4bf21c31cdf68c885d81f01e83072"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": "Ein kleiner Check vor den Feiertagen: Speichere die wichtigsten Nummern so ab, dass du sie auch ohne langes Suchen findest. Zum Beispiel deinen Notfallkontakt, die Nummer für Pannenhilfe und die Nummer deines Versicherers. Prüfe, ob sie noch aktuell sind.\n\n#Döbeln #Mittelsachsen #Alltagstipp"
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Beispiel: 2.100 € gewünschtes Monatsbudget, 1.500 € angenommene verfügbare Rente: 600 € fehlen monatlich bzw. 7.200 € jährlich. Kaufkraft, Steuern, Kosten und persönliche Renteninformation berücksichtigen. Private Rente als mögliche Ergänzung.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Notfallkontakte",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "17-1230-vorsorge.jpg",
+              "sha256": "0ec9384801103ec464807a1e570d349c17b4bf21c31cdf68c885d81f01e83072"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-17T19:15:00.000Z",
-      "label": "Zweiter Anmeldefaktor",
+      "label": "Rechtsschutz – Kündigung nach 34 Jahren",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/zweifaktorauthentisierung-so-schuetzen-sie-ihre-accounts-85173"
+        "privat sach alle.pdf – Rechtsschutzversicherung im Überblick, Beruf: Kündigung"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "17-2015-konten.jpg",
-            "sha256": "18f4bbfec28dafd25712fbc591273a2a89ec87ead18c53f53742add9c0567a0c"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Allianz-Beispiel: Ein Mechaniker verliert nach 34 Jahren seinen Arbeitsplatz. Berufsrechtsschutz kann bei versichertem Streit Anwalts- und Gerichtskosten übernehmen. Wartezeit und Versicherungsfall beachten; keine rückwirkende Deckung.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Zweiter Anmeldefaktor",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "17-2015-konten.jpg",
+              "sha256": "18f4bbfec28dafd25712fbc591273a2a89ec87ead18c53f53742add9c0567a0c"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-18T07:30:00.000Z",
-      "label": "Gassirunde",
+      "label": "Photovoltaik – 12.000 € Schaden am Speicher",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
-      "sources": [],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
+      "sources": [
+        "firmen sach alle.pdf – Photovoltaik-Versicherung im Überblick, Kurzschluss durch Blitz am Energiespeicher"
+      ],
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "18-0830-haustiere.jpg",
-            "sha256": "b2d6f6dba501f9de2034f2665831278f4dbefc1d0998f62728a82ee86f1a6531"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Allianz-Beispiel: Nach Gewitter fallen Energiespeicher und Wechselrichter aus. 12.000 € Sachschaden und 700 € Ertragsausfall/Mehrkosten zusammen. Prüfen, ob Speicher, Wechselrichter und Ertragsausfall versichert sind.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Gassirunde",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "18-0830-haustiere.jpg",
+              "sha256": "b2d6f6dba501f9de2034f2665831278f4dbefc1d0998f62728a82ee86f1a6531"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-18T17:30:00.000Z",
-      "label": "Einen Schaden dokumentieren",
+      "label": "Familienabsicherung – 220.000 € Restschuld und laufende Kosten",
       "kind": "carousel",
       "expected_assets": 5,
-      "actual_assets": 5,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
       "sources": [
-        "https://www.allianz.de/service/schaden-melden/"
+        "privat sach alle.pdf – Bauen und Wohnen, Risikolebensversicherung; Zahlen fiktiv"
       ],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "18-1830-schaden-01.jpg",
-            "sha256": "7d11eba1aacb760943b4d976e41210d40aeff22299f044f58cdffbc3d376dafa"
-          },
-          {
-            "file_name": "18-1830-schaden-02.jpg",
-            "sha256": "90d32014a63e3fd9ba8d981f36876c0eda4f061055a656b8ced959fdf1526305"
-          },
-          {
-            "file_name": "18-1830-schaden-03.jpg",
-            "sha256": "0295b14e0e14bd75b95f776c42a905205b31791a042ae6ca5ca54f070c1e63bf"
-          },
-          {
-            "file_name": "18-1830-schaden-04.jpg",
-            "sha256": "d78b6adeab67f56e98aa381a3b49a2d01ccef1774d46f6c6d8f4edd55d964962"
-          },
-          {
-            "file_name": "18-1830-schaden-05.jpg",
-            "sha256": "f4eb0285090d8aa5bc0aab7a857d216d7321735f8947d963d65cc467ef699bcc"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": "Wenn etwas passiert ist, geht Sicherheit vor. Wenn die Situation sicher ist: Mach ein Übersichtsbild und Detailfotos, notiere Zeit, Ort und Ablauf und sammle vorhandene Belege. Melde den Schaden zeitnah über den offiziellen Kontaktweg. Persönliche Unterlagen bitte nicht per Instagram-Nachricht senden.\n\n#Döbeln #Mittelsachsen #VersicherungEinfachErklärt"
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Fallbeispiel: Eigenheim, Kinder, ausstehendes Darlehen von 220.000 €. Nach Tod eines Elternteils fallen Einkommen und Betreuungskapazität weg. Karussell: Ausgangslage / Restschuld / Familienbedarf / Todesfallleistung / Laufzeit und Bezugsrecht. Keine pauschale Bedarfssumme.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Einen Schaden dokumentieren",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "18-1830-schaden-01.jpg",
+              "sha256": "7d11eba1aacb760943b4d976e41210d40aeff22299f044f58cdffbc3d376dafa"
+            },
+            {
+              "file_name": "18-1830-schaden-02.jpg",
+              "sha256": "90d32014a63e3fd9ba8d981f36876c0eda4f061055a656b8ced959fdf1526305"
+            },
+            {
+              "file_name": "18-1830-schaden-03.jpg",
+              "sha256": "0295b14e0e14bd75b95f776c42a905205b31791a042ae6ca5ca54f070c1e63bf"
+            },
+            {
+              "file_name": "18-1830-schaden-04.jpg",
+              "sha256": "d78b6adeab67f56e98aa381a3b49a2d01ccef1774d46f6c6d8f4edd55d964962"
+            },
+            {
+              "file_name": "18-1830-schaden-05.jpg",
+              "sha256": "f4eb0285090d8aa5bc0aab7a857d216d7321735f8947d963d65cc467ef699bcc"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-18T19:15:00.000Z",
-      "label": "Winterspaziergang",
+      "label": "Wertsachen – 45.000 € Schaden am Gemälde",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
-      "sources": [],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
+      "sources": [
+        "privat sach alle.pdf – Allianz ArtPrivat im Überblick, zerstörtes Kunstwerk"
+      ],
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "18-2015-lichter.jpg",
-            "sha256": "efed05010e1f0fcd78409a926a31208ea7e7dfbec47cde1cee9a9963f02946f9"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Allianz-Beispiel: Rotwein beschädigt ein ungeschütztes Gemälde irreparabel. ArtPrivat kann solche Missgeschicke im vereinbarten Allgefahrenschutz abdecken. Normale Hausratdeckung und Ausschlüsse unterscheiden.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Winterspaziergang",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "18-2015-lichter.jpg",
+              "sha256": "efed05010e1f0fcd78409a926a31208ea7e7dfbec47cde1cee9a9963f02946f9"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     },
     {
       "due_at": "2026-12-19T07:30:00.000Z",
@@ -2214,33 +2275,40 @@
     },
     {
       "due_at": "2026-12-20T19:15:00.000Z",
-      "label": "Wochenstart",
+      "label": "Vorsorge zum Jahreswechsel – 100 € monatlich",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
-      "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
-      "sources": [],
-      "block_reason": "Fotomotiv liegt fertig vor. Ab 15.12. fehlt bestätigter kostenloser Veröffentlichungszugang.",
+      "reviewed_at": null,
+      "review_note": "Neuer Themenauftrag, noch keine Einzelbildprüfung. Fotostil ohne Tabellen; Story 9:16, Feed 4:5.",
+      "rights": null,
+      "sources": [
+        "privat leben alle.pdf – PrivatRente, flexible Beitragszahlung; Betrag fiktiv"
+      ],
+      "block_reason": "Neue Medien im bestätigten Fotostil erforderlich; kostenloser Veröffentlichungszugang ab 15.12. nicht bestätigt. Alte Medien gesperrt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "20-2015-wochenstart.jpg",
-            "sha256": "d8f8b699782314d13751e946af5b4db6821e34186e34a7911315cdabf4ff3cac"
-          }
-        ],
-        "provider_uploaded_and_readback_match": false
-      },
-      "caption": ""
+      "design_recheck_required": true,
+      "prepared_media": null,
+      "caption": "Fiktives Rechenbeispiel: 100 € im Monat sind 1.200 € im Jahr an Einzahlungen. Prüfe ob Sparrate, Laufzeit und Absicherung zur Lebenssituation passen. Keine Rendite- oder Leistungszusage.\n\n#Döbeln #Mittelsachsen #Versicherung",
+      "superseded_content": {
+        "label": "Wochenstart",
+        "prepared_media": {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "20-2015-wochenstart.jpg",
+              "sha256": "d8f8b699782314d13751e946af5b4db6821e34186e34a7911315cdabf4ff3cac"
+            }
+          ],
+          "provider_uploaded_and_readback_match": false
+        },
+        "reason": "Nutzerkorrektur: fachlich zu einfach; nicht wieder buchen"
+      }
     }
   ]
 }
