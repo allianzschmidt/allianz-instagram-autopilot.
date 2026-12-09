@@ -979,18 +979,18 @@
       "actual_assets": 1,
       "brief": "Zahnzusatz – wer zahlt was?",
       "caption": "2.800 € Zahnersatz – wer übernimmt welchen Anteil? Fiktives Rechenbeispiel: 700 € Kassenleistung, 2.100 € verbleibender Eigenanteil vor einer Zusatzversicherung. Eine Zahnzusatzversicherung kann je nach Tarif und Voraussetzungen einen Teil oder die gesamten erstattungsfähigen Restkosten übernehmen. Achte auf Berechnungsgrundlage, Zahnstaffeln, Erstattungsgrenzen und bereits angeratene Behandlungen. Das Beispiel ist keine Leistungszusage.\n\nAllianz Agentur Schmidt · Döbeln\n#Zahnzusatz #Zahnersatz #Versicherungswissen #Döbeln",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu im Chat erzeugte und einzeln sichtbare Originalmotive: Vergleich mit Nutzerbild 09.12. (Winterauto und Advent, Navy, Serifenschrift, Gold, Fototiefe, Footer), keine Personen/Logos, fiktive Zahlen korrekt; lokale PNG-SHA256 geprüft. InVideo-Original per Datei-ID importiert, Sequenzen zurückgelesen, HTTPS-Medien validiert und Supermetrics-Buchung separat bestätigt. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig verifiziert.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79549,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "superseded_booking_ids": [
@@ -1010,7 +1010,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": true
-      }
+      },
+      "actual_scheduled_at": "2026-12-10T11:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-91.1",
+          "sha256": "cf344823bbd3f24f94bae1b464efafa2953b8917ead2e90591d10a8c252e65db",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-10T19:15:00Z",
@@ -1117,21 +1129,21 @@
       "label": "BU – fiktive Einkommenslücke",
       "kind": "post",
       "expected_assets": 5,
-      "actual_assets": 5,
+      "actual_assets": 4,
       "brief": "BU – fiktive Einkommenslücke",
       "caption": "Dein Einkommen finanziert deinen Alltag. Fiktives Beispiel: 2.600 € netto, 1.900 € monatlicher Finanzbedarf und 800 € anderweitig verfügbare Einkünfte ergeben 1.100 € monatlich offene Lücke. Die Zahlen sind keine Aussage über gesetzliche Ansprüche. Eine BU kann bei erfüllten Vertragsvoraussetzungen eine vereinbarte Rente leisten. Höhe, Laufzeit und Bedingungen individuell prüfen.\n\nAllianz Agentur Schmidt · Döbeln\n#Berufsunfähigkeit #Arbeitskraftabsicherung #Döbeln #Vorsorge",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu im Chat erzeugte und einzeln sichtbare Originalmotive: Vergleich mit Nutzerbild 09.12. (Winterauto und Advent, Navy, Serifenschrift, Gold, Fototiefe, Footer), keine Personen/Logos, fiktive Zahlen korrekt; lokale PNG-SHA256 geprüft. InVideo-Original per Datei-ID importiert, Sequenzen zurückgelesen, HTTPS-Medien validiert und Supermetrics-Buchung separat bestätigt. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig verifiziert.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79550,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "superseded_booking_ids": [
@@ -1167,7 +1179,44 @@
           }
         ],
         "provider_uploaded_and_readback_match": true
-      }
+      },
+      "actual_scheduled_at": "2026-12-11T17:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-92.1",
+          "sha256": "4716a41978e48c7fe5ea02e2b307bb7f2a0acde8595a5490bc4d6c1ef8887392",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-94.1",
+          "sha256": "f245275c637f977fd404d50c535782eb397aef816c8f09eacf3dd2bc08773758",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-95.1",
+          "sha256": "cdf8688d6c2c645a572e334ad50997ea485ef0eefba1a4c85837f33cce0f61f6",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        },
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-96.1",
+          "sha256": "6236fa75764b2c7c8c9c0b7435ef975b49f1d26b1204cd9d6f04359e93c0e0b1",
+          "width": 1122,
+          "height": 1402,
+          "format": "PNG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
+      "production_deviation": "Vier statt fünf Folien, eine redundante Rechenfolie ausgelassen; Inhalt erhalten."
     },
     {
       "due_at": "2026-12-11T19:15:00Z",
