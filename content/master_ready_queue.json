@@ -940,24 +940,24 @@
       "label": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "brief": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
       "caption": "",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79724,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
-      "previous_scheduled_id": 62250,
+      "design_recheck_required": true,
+      "previous_scheduled_id": 79724,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
         "reason": "Vorsorgliche Sperre: gleiche Ersatzproduktionsserie wie abgelehnte Story; Design nicht erneut belegt.",
@@ -972,16 +972,7 @@
       ],
       "last_cancelled_provider_booking": 74604,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "10-0830-zahn.jpg",
-            "sha256": "c87c618fb3f099ee604e4706d2904df464b19a26252d274a2cb2a1f1909f02cf"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-10T07:30:00Z",
       "external_assets": [
         {
@@ -994,9 +985,24 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79562
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "10-0830-zahn.jpg",
+              "sha256": "c87c618fb3f099ee604e4706d2904df464b19a26252d274a2cb2a1f1909f02cf"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79724,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
       ]
     },
     {
@@ -1004,39 +1010,30 @@
       "label": "Zahnzusatz – wer zahlt was?",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "brief": "Zahnzusatz – wer zahlt was?",
       "caption": "2.800 € Zahnersatz – wer übernimmt welchen Anteil? Fiktives Rechenbeispiel: 700 € Kassenleistung, 2.100 € verbleibender Eigenanteil vor einer Zusatzversicherung. Eine Zahnzusatzversicherung kann je nach Tarif und Voraussetzungen einen Teil oder die gesamten erstattungsfähigen Restkosten übernehmen. Achte auf Berechnungsgrundlage, Zahnstaffeln, Erstattungsgrenzen und bereits angeratene Behandlungen. Das Beispiel ist keine Leistungszusage.\n\nAllianz Agentur Schmidt · Döbeln\n#Zahnzusatz #Zahnersatz #Versicherungswissen #Döbeln",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79725,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
+      "design_recheck_required": true,
       "superseded_booking_ids": [
         62248,
         74597
       ],
       "last_cancelled_provider_booking": 74597,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "10-1230-zahnzusatz.jpg",
-            "sha256": "ebefdbcacef9c222e43f984a9bb1048f158c14ff8a14b8266cf1014a603fa7a0"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-10T11:30:00Z",
       "external_assets": [
         {
@@ -1049,34 +1046,50 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79549
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "10-1230-zahnzusatz.jpg",
+              "sha256": "ebefdbcacef9c222e43f984a9bb1048f158c14ff8a14b8266cf1014a603fa7a0"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79725,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79725
     },
     {
       "due_at": "2026-12-10T19:15:00Z",
       "label": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "brief": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
       "caption": "",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79726,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
-      "previous_scheduled_id": 62249,
+      "design_recheck_required": true,
+      "previous_scheduled_id": 79726,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
         "reason": "Vorsorgliche Sperre: gleiche Ersatzproduktionsserie wie abgelehnte Story; Design nicht erneut belegt.",
@@ -1091,16 +1104,7 @@
       ],
       "last_cancelled_provider_booking": 74615,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "10-2015-zahn.jpg",
-            "sha256": "0a148116b8a27823d13a4f4bdc4dcc71470ac028a04f4e1cddceaa320a776d3c"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-10T19:15:00Z",
       "external_assets": [
         {
@@ -1113,9 +1117,24 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79566
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "10-2015-zahn.jpg",
+              "sha256": "0a148116b8a27823d13a4f4bdc4dcc71470ac028a04f4e1cddceaa320a776d3c"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79726,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
       ]
     },
     {
@@ -1123,24 +1142,24 @@
       "label": "BU – Was wäre ohne dein Gehalt?",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "brief": "BU – Was wäre ohne dein Gehalt?",
       "caption": "",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79727,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
-      "previous_scheduled_id": 62253,
+      "design_recheck_required": true,
+      "previous_scheduled_id": 79727,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
         "reason": "Vorsorgliche Sperre: gleiche Ersatzproduktionsserie wie abgelehnte Story; Design nicht erneut belegt.",
@@ -1155,16 +1174,7 @@
       ],
       "last_cancelled_provider_booking": 74593,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "11-0830-bu.jpg",
-            "sha256": "78799b267eb95c84086d2dd2ffa1ee6c16664329a88bd932343670e296728d0c"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-11T07:30:00Z",
       "external_assets": [
         {
@@ -1177,9 +1187,24 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79567
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "11-0830-bu.jpg",
+              "sha256": "78799b267eb95c84086d2dd2ffa1ee6c16664329a88bd932343670e296728d0c"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79727,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
       ]
     },
     {
@@ -1187,55 +1212,30 @@
       "label": "BU – fiktive Einkommenslücke",
       "kind": "post",
       "expected_assets": 5,
-      "actual_assets": 5,
+      "actual_assets": 0,
       "brief": "BU – fiktive Einkommenslücke",
       "caption": "Dein Einkommen finanziert deinen Alltag. Fiktives Beispiel: 2.600 € netto, 1.900 € monatlicher Finanzbedarf und 800 € anderweitig verfügbare Einkünfte ergeben 1.100 € monatlich offene Lücke. Die Zahlen sind keine Aussage über gesetzliche Ansprüche. Eine BU kann bei erfüllten Vertragsvoraussetzungen eine vereinbarte Rente leisten. Höhe, Laufzeit und Bedingungen individuell prüfen.\n\nAllianz Agentur Schmidt · Döbeln\n#Berufsunfähigkeit #Arbeitskraftabsicherung #Döbeln #Vorsorge",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79736,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
+      "design_recheck_required": true,
       "superseded_booking_ids": [
         62254,
         74609
       ],
       "last_cancelled_provider_booking": 74609,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "11-1830-bu-01.jpg",
-            "sha256": "6951c18afacffcf516274413706615f5cbc895297f301f2f2400f6e6d96d65ea"
-          },
-          {
-            "file_name": "11-1830-bu-02.jpg",
-            "sha256": "4d972f2d552867c803cc1858042886bf5b9d34bed8de39c6ca570bc8e0302e73"
-          },
-          {
-            "file_name": "11-1830-bu-03.jpg",
-            "sha256": "c41e471d6026e8669e38d03a06ef7cbf0fdbed986eac06b468fc12b36c12e551"
-          },
-          {
-            "file_name": "11-1830-bu-04.jpg",
-            "sha256": "1427348047b9107e95bc08b368d9abbed01103503804eab1acaaf8d2dc9be761"
-          },
-          {
-            "file_name": "11-1830-bu-05.jpg",
-            "sha256": "8242f99d7dd0c75c2ac7a02a2675e2b5edfa04c90395cb89b13c1d82f856a5b0"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-11T17:30:00Z",
       "external_assets": [
         {
@@ -1273,34 +1273,66 @@
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
       "production_deviation": "Vier statt fünf Folien, eine redundante Rechenfolie ausgelassen; Inhalt erhalten.",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79550
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "11-1830-bu-01.jpg",
+              "sha256": "6951c18afacffcf516274413706615f5cbc895297f301f2f2400f6e6d96d65ea"
+            },
+            {
+              "file_name": "11-1830-bu-02.jpg",
+              "sha256": "4d972f2d552867c803cc1858042886bf5b9d34bed8de39c6ca570bc8e0302e73"
+            },
+            {
+              "file_name": "11-1830-bu-03.jpg",
+              "sha256": "c41e471d6026e8669e38d03a06ef7cbf0fdbed986eac06b468fc12b36c12e551"
+            },
+            {
+              "file_name": "11-1830-bu-04.jpg",
+              "sha256": "1427348047b9107e95bc08b368d9abbed01103503804eab1acaaf8d2dc9be761"
+            },
+            {
+              "file_name": "11-1830-bu-05.jpg",
+              "sha256": "8242f99d7dd0c75c2ac7a02a2675e2b5edfa04c90395cb89b13c1d82f856a5b0"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79736,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79736
     },
     {
       "due_at": "2026-12-11T19:15:00Z",
       "label": "BU – 1.100 € offene Lücke, fiktiv",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "brief": "BU – 1.100 € offene Lücke, fiktiv",
       "caption": "",
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79737,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "assets": [],
-      "design_recheck_required": false,
-      "previous_scheduled_id": 62252,
+      "design_recheck_required": true,
+      "previous_scheduled_id": 79737,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
         "reason": "Vorsorgliche Sperre: gleiche Ersatzproduktionsserie wie abgelehnte Story; Design nicht erneut belegt.",
@@ -1315,16 +1347,7 @@
       ],
       "last_cancelled_provider_booking": 74603,
       "superseded_external_media_present": true,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "11-2015-bu.jpg",
-            "sha256": "77a9e746f92f5973be4716ee755bc1ee6df8be26bd13532871c1145b067c5cfd"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-11T19:15:00Z",
       "external_assets": [
         {
@@ -1337,9 +1360,24 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79571
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "11-2015-bu.jpg",
+              "sha256": "77a9e746f92f5973be4716ee755bc1ee6df8be26bd13532871c1145b067c5cfd"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79737,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
       ]
     },
     {
@@ -1347,17 +1385,17 @@
       "label": "STORY Wichtelrallye in Döbeln",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "caption": "",
       "brief": "Wichtelrallye in Döbeln · Heute ab 14 Uhr · Obermarkt\nKostenlosen Wichtelpass in der Döbeln-Information holen.",
-      "review_status": "verified",
+      "review_status": "blocked",
       "provider": "supermetrics",
-      "scheduled_id": 79738,
-      "supermetrics_status": "scheduled",
-      "review_authority": "master_V4_20261209_operational",
+      "scheduled_id": null,
+      "supermetrics_status": null,
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article",
@@ -1369,17 +1407,8 @@
       ],
       "last_cancelled_provider_booking": 65865,
       "superseded_external_media_present": true,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "12-0830-wichtel.jpg",
-            "sha256": "9c7fe36004555a4fde1d26192830bd99167f1e4e3fa727ce8fd66045c3ca327a"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-12T07:30:00Z",
       "external_assets": [
         {
@@ -1392,27 +1421,43 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79572
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "12-0830-wichtel.jpg",
+              "sha256": "9c7fe36004555a4fde1d26192830bd99167f1e4e3fa727ce8fd66045c3ca327a"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79738,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79738
     },
     {
       "due_at": "2026-12-12T19:15:00.000Z",
       "label": "STORY Feierabend im Advent",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "caption": "",
       "brief": "Feierabend im Advent · Macht euch einen gemütlichen Abend.",
-      "review_status": "verified",
+      "review_status": "blocked",
       "provider": "supermetrics",
-      "scheduled_id": 79739,
-      "supermetrics_status": "scheduled",
-      "review_authority": "master_V4_20261209_operational",
+      "scheduled_id": null,
+      "supermetrics_status": null,
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1421,17 +1466,8 @@
       ],
       "last_cancelled_provider_booking": 65869,
       "superseded_external_media_present": true,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "12-2015-advent.jpg",
-            "sha256": "1a334700e5f5873568ccb4d7ba4f33e34cd4833c34e9ac82cc12a5f875c92051"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-12T19:15:00Z",
       "external_assets": [
         {
@@ -1444,27 +1480,43 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79573
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "12-2015-advent.jpg",
+              "sha256": "1a334700e5f5873568ccb4d7ba4f33e34cd4833c34e9ac82cc12a5f875c92051"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79739,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79739
     },
     {
       "due_at": "2026-12-13T07:30:00.000Z",
       "label": "STORY Sonntag auf dem Weihnachtsmarkt",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "caption": "",
       "brief": "Sonntag auf dem Weihnachtsmarkt · Wichtelrallye ab 14 Uhr · Obermarkt",
-      "review_status": "verified",
+      "review_status": "blocked",
       "provider": "supermetrics",
-      "scheduled_id": 79740,
-      "supermetrics_status": "scheduled",
-      "review_authority": "master_V4_20261209_operational",
+      "scheduled_id": null,
+      "supermetrics_status": null,
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article",
@@ -1476,17 +1528,8 @@
       ],
       "last_cancelled_provider_booking": 65868,
       "superseded_external_media_present": true,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "13-0830-wichtel.jpg",
-            "sha256": "0c5b93fb6fa110b3822178ca570e3d83ec5054ae10cbcd5216011f1c8b384a12"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-13T07:30:00Z",
       "external_assets": [
         {
@@ -1499,27 +1542,43 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79574
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "13-0830-wichtel.jpg",
+              "sha256": "0c5b93fb6fa110b3822178ca570e3d83ec5054ae10cbcd5216011f1c8b384a12"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79740,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79740
     },
     {
       "due_at": "2026-12-13T10:00:00.000Z",
       "label": "POST Einen schönen dritten Advent!",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "caption": "Einen schönen dritten Advent, Döbeln! 🕯️ Ob ihr heute auf dem Weihnachtsmarkt unterwegs seid oder es euch zu Hause gemütlich macht: Wir wünschen euch einen entspannten Sonntag.\n\nEure Allianz Agentur Schmidt 💙\n\n#Döbeln #DritterAdvent #Mittelsachsen",
       "brief": "Einen schönen dritten Advent! · Grüße aus Döbeln",
-      "review_status": "verified",
+      "review_status": "blocked",
       "provider": "supermetrics",
-      "scheduled_id": 79741,
-      "supermetrics_status": "scheduled",
-      "review_authority": "master_V4_20261209_operational",
+      "scheduled_id": null,
+      "supermetrics_status": null,
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1528,17 +1587,8 @@
       ],
       "last_cancelled_provider_booking": 65867,
       "superseded_external_media_present": true,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "13-1100-advent.jpg",
-            "sha256": "6e19dcc6b7021d330367f5d477320863d65cef2605d345632653a0288b8388b2"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-13T10:00:00Z",
       "external_assets": [
         {
@@ -1551,27 +1601,43 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79575
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "13-1100-advent.jpg",
+              "sha256": "6e19dcc6b7021d330367f5d477320863d65cef2605d345632653a0288b8388b2"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79741,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79741
     },
     {
       "due_at": "2026-12-13T19:15:00.000Z",
       "label": "STORY Zeit zum Durchatmen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "caption": "",
       "brief": "Zeit zum Durchatmen · Kommt gut in die neue Woche.",
-      "review_status": "verified",
+      "review_status": "blocked",
       "provider": "supermetrics",
-      "scheduled_id": 79729,
-      "supermetrics_status": "scheduled",
-      "review_authority": "master_V4_20261209_operational",
+      "scheduled_id": null,
+      "supermetrics_status": null,
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1580,17 +1646,8 @@
       ],
       "last_cancelled_provider_booking": 65866,
       "superseded_external_media_present": true,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "13-2015-advent.jpg",
-            "sha256": "6996af1c19b6384293dd7d801b88ebf848e8c0f5a19fb69888276cc2fc4843be"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-13T19:15:00Z",
       "external_assets": [
         {
@@ -1603,46 +1660,53 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79576
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "13-2015-advent.jpg",
+              "sha256": "6996af1c19b6384293dd7d801b88ebf848e8c0f5a19fb69888276cc2fc4843be"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79729,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79729
     },
     {
       "due_at": "2026-12-14T07:30:00.000Z",
       "label": "Reisecheck",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [
         "https://www.auswaertiges-amt.de/de/609556-609556"
       ],
       "provider": "supermetrics",
-      "scheduled_id": 79730,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "caption": "",
       "superseded_booking_ids": [
         69939
       ],
       "last_cancelled_provider_booking": 69939,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "14-0830-reise.jpg",
-            "sha256": "24c1939c3e90c02c5366bcf74d4941235a62b7bad0bda17e3bbaf3cad27c162f"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-14T07:30:00Z",
       "external_assets": [
         {
@@ -1655,44 +1719,51 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79577
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "14-0830-reise.jpg",
+              "sha256": "24c1939c3e90c02c5366bcf74d4941235a62b7bad0bda17e3bbaf3cad27c162f"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79730,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79730
     },
     {
       "due_at": "2026-12-14T19:15:00.000Z",
       "label": "Unterlagen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 1,
+      "actual_assets": 0,
       "assets": [],
-      "review_status": "verified",
-      "review_authority": "master_V4_20261209_operational",
+      "review_status": "blocked",
+      "review_authority": null,
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Ein Foto pro Motiv ohne Tabellenoptik. Tatsächliche JPEGs einzeln gesichtet und auf Text, Format und Zuordnung geprüft.",
+      "reviewed_at": null,
+      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
       "provider": "supermetrics",
-      "scheduled_id": 79731,
-      "supermetrics_status": "scheduled",
+      "scheduled_id": null,
+      "supermetrics_status": null,
       "caption": "",
       "superseded_booking_ids": [
         69940
       ],
       "last_cancelled_provider_booking": 69940,
-      "design_recheck_required": false,
-      "prepared_media": {
-        "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
-        "jpegs": [
-          {
-            "file_name": "14-2015-unterlagen.jpg",
-            "sha256": "84d99e04d6df5796e97670ffdf86013ea916b236b12363cda13cd4e4609a48f7"
-          }
-        ],
-        "provider_uploaded_and_readback_match": true
-      },
+      "design_recheck_required": true,
+      "prepared_media": null,
       "actual_scheduled_at": "2026-12-14T19:15:00Z",
       "external_assets": [
         {
@@ -1705,10 +1776,26 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": null,
+      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
       "previous_cancelled_scheduled_ids": [
         79578
-      ]
+      ],
+      "rejected_media_history": [
+        {
+          "package_name": "Allianz-Fotostil-10-bis-20-Dezember.zip",
+          "jpegs": [
+            {
+              "file_name": "14-2015-unterlagen.jpg",
+              "sha256": "84d99e04d6df5796e97670ffdf86013ea916b236b12363cda13cd4e4609a48f7"
+            }
+          ],
+          "provider_uploaded_and_readback_match": true,
+          "scheduled_id": 79731,
+          "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
+          "rejected_date": "2026-12-10"
+        }
+      ],
+      "previous_scheduled_id": 79731
     },
     {
       "due_at": "2026-12-15T07:30:00.000Z",
