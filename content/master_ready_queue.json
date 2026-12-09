@@ -940,23 +940,23 @@
       "label": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "brief": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
-      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Vollständiges KI-Einzelbild mit integrierter eleganter Serifentypografie, Navy/Gold, visuell im Chat kontrolliert. Live-Buchung bestätigt. Remote-Bytehash nicht unabhängig verifiziert.",
+      "rights": "Eigene KI-generierte Symbolmotive ohne Fremdlogos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 80426,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "previous_scheduled_id": 79724,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
@@ -972,7 +972,18 @@
       ],
       "last_cancelled_provider_booking": 74604,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Neudesign-10-12-2026",
+        "originals": [
+          {
+            "file_name": "a_polished_high_end_advertisement_poster_in_a_ver.png",
+            "file_id": "file_0000000065fc820ab50975bcf2197799",
+            "sha256": "00c13ebf39ed639b8a10acfc9907c7c6eae09d511f99b1e25e2494c7fe641c40",
+            "sequence_url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-109.1"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "actual_scheduled_at": "2026-12-10T07:30:00Z",
       "external_assets": [
         {
@@ -985,7 +996,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79562
       ],
@@ -1010,30 +1021,41 @@
       "label": "Zahnzusatz – wer zahlt was?",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "brief": "Zahnzusatz – wer zahlt was?",
       "caption": "2.800 € Zahnersatz – wer übernimmt welchen Anteil? Fiktives Rechenbeispiel: 700 € Kassenleistung, 2.100 € verbleibender Eigenanteil vor einer Zusatzversicherung. Eine Zahnzusatzversicherung kann je nach Tarif und Voraussetzungen einen Teil oder die gesamten erstattungsfähigen Restkosten übernehmen. Achte auf Berechnungsgrundlage, Zahnstaffeln, Erstattungsgrenzen und bereits angeratene Behandlungen. Das Beispiel ist keine Leistungszusage.\n\nAllianz Agentur Schmidt · Döbeln\n#Zahnzusatz #Zahnersatz #Versicherungswissen #Döbeln",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
-      "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Vollständiges KI-Einzelbild mit integrierter eleganter Serifentypografie, Navy/Gold, visuell im Chat kontrolliert. Live-Buchung bestätigt. Remote-Bytehash nicht unabhängig verifiziert.",
+      "rights": "Eigene KI-generierte Symbolmotive ohne Fremdlogos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 80427,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "superseded_booking_ids": [
         62248,
         74597
       ],
       "last_cancelled_provider_booking": 74597,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Neudesign-10-12-2026",
+        "originals": [
+          {
+            "file_name": "zahnersatz_wer_zahlt_was.png",
+            "file_id": "file_00000000747c820a82aec24eb72b7f70",
+            "sha256": "afebfeef109869a84c7a40e2e8885df1aabde7495dd2566cfda317c04662108a",
+            "sequence_url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-110.1"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "actual_scheduled_at": "2026-12-10T11:30:00Z",
       "external_assets": [
         {
@@ -1046,7 +1068,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79549
       ],
