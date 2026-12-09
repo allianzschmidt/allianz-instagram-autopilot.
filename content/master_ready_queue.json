@@ -878,19 +878,19 @@
       "actual_assets": 1,
       "brief": "Betriebsunterbrechung – 36.000 € Fixkosten, fiktiv",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/business/betriebsunterbrechungsversicherung/",
         "https://www.allianz.de/business/ertragsausfallversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79561,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 62245,
@@ -908,7 +908,6 @@
       ],
       "last_cancelled_provider_booking": 74529,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -919,7 +918,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-09T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-97.1",
+          "sha256": "3da00d9c1b83c26171d2c6d39ae482c2a35e1c10763a834886e23840a592a43d",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-10T07:30:00Z",
@@ -929,18 +940,18 @@
       "actual_assets": 1,
       "brief": "Zahnzusatz – 2.800 € Zahnersatz, fiktiv",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79562,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 62250,
@@ -958,7 +969,6 @@
       ],
       "last_cancelled_provider_booking": 74604,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -969,7 +979,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-10T07:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-98.1",
+          "sha256": "2434c3e2ed30630f3ceb20359d0d044b63d9a1dad27a3e890c78884c0d0f24d3",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-10T11:30:00Z",
@@ -999,7 +1021,6 @@
       ],
       "last_cancelled_provider_booking": 74597,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1032,18 +1053,18 @@
       "actual_assets": 1,
       "brief": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79566,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 62249,
@@ -1061,7 +1082,6 @@
       ],
       "last_cancelled_provider_booking": 74615,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1072,7 +1092,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-10T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-99.1",
+          "sha256": "c728298991750bc27f94667a4bff6d039228249340fb0590ae816fa015c42d33",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-11T07:30:00Z",
@@ -1082,18 +1114,18 @@
       "actual_assets": 1,
       "brief": "BU – Was wäre ohne dein Gehalt?",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79567,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 62253,
@@ -1111,7 +1143,6 @@
       ],
       "last_cancelled_provider_booking": 74593,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1122,7 +1153,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-11T07:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-100.1",
+          "sha256": "fd8c020fd0fc8889f34b0965a91b0bf0cd5a5c927c4d926a0340ff0902f19c4e",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-11T17:30:00Z",
@@ -1152,7 +1195,6 @@
       ],
       "last_cancelled_provider_booking": 74609,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1226,18 +1268,18 @@
       "actual_assets": 1,
       "brief": "BU – 1.100 € offene Lücke, fiktiv",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79571,
+      "supermetrics_status": "scheduled",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 62252,
@@ -1255,7 +1297,6 @@
       ],
       "last_cancelled_provider_booking": 74603,
       "superseded_external_media_present": true,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1266,7 +1307,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-11T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-101.1",
+          "sha256": "78f206f39121ec2839da5212f7f8419dd594b19bbbf3cfd152b058d07831b159",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-12T07:30:00.000Z",
@@ -1276,14 +1329,14 @@
       "actual_assets": 1,
       "caption": "",
       "brief": "Wichtelrallye in Döbeln · Heute ab 14 Uhr · Obermarkt\nKostenlosen Wichtelpass in der Döbeln-Information holen.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
-      "review_authority": "master_2026_11_28_operational",
+      "scheduled_id": 79572,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article"
@@ -1295,7 +1348,6 @@
       "last_cancelled_provider_booking": 65865,
       "superseded_external_media_present": true,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1306,7 +1358,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-12T07:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-102.1",
+          "sha256": "1cf94b1676c5b718efeb52dfbdcc4f9c174e6606590e8d99f5f6eab4f14335cc",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-12T19:15:00.000Z",
@@ -1316,14 +1380,14 @@
       "actual_assets": 1,
       "caption": "",
       "brief": "Feierabend im Advent · Macht euch einen gemütlichen Abend.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
-      "review_authority": "master_2026_11_28_operational",
+      "scheduled_id": 79573,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1333,7 +1397,6 @@
       "last_cancelled_provider_booking": 65869,
       "superseded_external_media_present": true,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1344,7 +1407,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-12T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-103.1",
+          "sha256": "c2886f501b7b6eb858887e1ce5e4272138c557e8ef79867cf75837a5cd3350db",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-13T07:30:00.000Z",
@@ -1354,14 +1429,14 @@
       "actual_assets": 1,
       "caption": "",
       "brief": "Sonntag auf dem Weihnachtsmarkt · Wichtelrallye ab 14 Uhr · Obermarkt",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
-      "review_authority": "master_2026_11_28_operational",
+      "scheduled_id": 79574,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article"
@@ -1373,7 +1448,6 @@
       "last_cancelled_provider_booking": 65868,
       "superseded_external_media_present": true,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1384,7 +1458,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-13T07:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-104.1",
+          "sha256": "4a93e17c9638eaa22f9ef43d5e9677f3eeba6d191fecf02602016a1d2854a45c",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-13T10:00:00.000Z",
@@ -1394,14 +1480,14 @@
       "actual_assets": 1,
       "caption": "Einen schönen dritten Advent, Döbeln! 🕯️ Ob ihr heute auf dem Weihnachtsmarkt unterwegs seid oder es euch zu Hause gemütlich macht: Wir wünschen euch einen entspannten Sonntag.\n\nEure Allianz Agentur Schmidt 💙\n\n#Döbeln #DritterAdvent #Mittelsachsen",
       "brief": "Einen schönen dritten Advent! · Grüße aus Döbeln",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
-      "review_authority": "master_2026_11_28_operational",
+      "scheduled_id": 79575,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1411,7 +1497,6 @@
       "last_cancelled_provider_booking": 65867,
       "superseded_external_media_present": true,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1422,7 +1507,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-13T10:00:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-108.1",
+          "sha256": "0a455c53417c41488acc4277a3c727793c533ce435dceb08e626500aa5ccb55b",
+          "width": 1080,
+          "height": 1350,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-13T19:15:00.000Z",
@@ -1432,14 +1529,14 @@
       "actual_assets": 1,
       "caption": "",
       "brief": "Zeit zum Durchatmen · Kommt gut in die neue Woche.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
-      "review_authority": "master_2026_11_28_operational",
+      "scheduled_id": 79576,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1449,7 +1546,6 @@
       "last_cancelled_provider_booking": 65866,
       "superseded_external_media_present": true,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1460,7 +1556,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-13T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-105.1",
+          "sha256": "aa6a7101ddf842b2885768493040e4417437e5b353ff3d95ef6bd04424f6b3fb",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-14T07:30:00.000Z",
@@ -1469,25 +1577,24 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [
         "https://www.auswaertiges-amt.de/de/609556-609556"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79577,
+      "supermetrics_status": "scheduled",
       "caption": "",
       "superseded_booking_ids": [
         69939
       ],
       "last_cancelled_provider_booking": 69939,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1498,7 +1605,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-14T07:30:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-106.1",
+          "sha256": "af616d968b9f3ff38d57713dd56c0da04f03f5b51ac58eb78b90f26f15c32772",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-14T19:15:00.000Z",
@@ -1507,23 +1626,22 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_status": "verified",
+      "review_authority": "master_V4_20261209_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-09",
-      "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
+      "review_note": "Neu gestaltetes JPEG aus V4-Paket einzeln geöffnet und visuell gegen Nutzerreferenz 09.12. geprüft: fotorealistische randfüllende Szene, navy/creme/gold, Serifentitel, feine Linien, ggf. Piktogramme, Abschlussstreifen, lesbarer Footer, keine fremden Personen/Logos, fiktive Beispiele gekennzeichnet. Paketprüfsummen lokal verifiziert. Originaldatei aus Einzelbild-Sichtung per Datei-ID nach InVideo importiert; Name, Auflösung und fertige Sequenz zurückgelesen; Supermetrics-Validierung und separater Live-Status erfolgreich. Remote-Bytehash und langfristige Speicherung der signierten URLs nicht unabhängig bestätigt.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": "cancelled",
+      "scheduled_id": 79578,
+      "supermetrics_status": "scheduled",
       "caption": "",
       "superseded_booking_ids": [
         69940
       ],
       "last_cancelled_provider_booking": 69940,
       "design_recheck_required": false,
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
       "prepared_media": {
         "package_name": "Allianz-Neuer-Stil-9-bis-20-Dezember.zip",
         "reference_sha256": "7b4e64e284bf07b9a495cbd8f52983b1efa6ee2da215ae7e3b8f5c4e74f05823",
@@ -1534,7 +1652,19 @@
           }
         ],
         "provider_uploaded_and_readback_match": false
-      }
+      },
+      "actual_scheduled_at": "2026-12-14T19:15:00Z",
+      "external_assets": [
+        {
+          "host": "InVideo",
+          "url": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-107.1",
+          "sha256": "a0982a3e8affcc6b2769913f3ef98e9397df02fc1685c0832a1149c8abd25c8a",
+          "width": 1080,
+          "height": 1920,
+          "format": "JPEG"
+        }
+      ],
+      "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1"
     },
     {
       "due_at": "2026-12-15T07:30:00.000Z",
@@ -1552,7 +1682,7 @@
       "sources": [
         "https://www.polizei-beratung.de/aktuelles/detailansicht/sichere-fahrradschloesser-finden/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1584,7 +1714,7 @@
       "sources": [
         "https://www.polizei-beratung.de/aktuelles/detailansicht/so-schuetzen-sie-ihr-rad-vor-diebstahl/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1616,7 +1746,7 @@
       "sources": [
         "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1648,7 +1778,7 @@
       "sources": [
         "https://www.polizei.sachsen.de/de/gefaelschte-paketbenachrichtigungen-so-schuetzen-sie-sich-vor-der-betrugsmasche-42909.html"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1696,7 +1826,7 @@
       "sources": [
         "https://www.feuerwehrverband.de/am-rauchmeldertag-den-kleinen-lebensretter-pruefen/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1728,7 +1858,7 @@
       "sources": [
         "https://www.feuerwehrverband.de/sieben-tipps-der-feuerwehr-zur-sicherheit-in-der-adventszeit/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1758,7 +1888,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1790,7 +1920,7 @@
       "sources": [
         "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/zweifaktorauthentisierung-so-schuetzen-sie-ihre-accounts-85173"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1820,7 +1950,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1852,7 +1982,7 @@
       "sources": [
         "https://www.allianz.de/service/schaden-melden/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1898,7 +2028,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1930,7 +2060,7 @@
       "sources": [
         "https://stadtwerke-doebeln.de/eisbahn-kommt-zurueck/"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1960,7 +2090,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -1990,7 +2120,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2022,7 +2152,7 @@
       "sources": [
         "https://www.timeanddate.de/feiertage/deutschland/vierter-advent"
       ],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2052,7 +2182,7 @@
       "review_note": "Neu gestaltete finale JPEGs nach Referenz des Nutzers vom 09.12. visuell geprüft. Reichhaltige randfüllende Fotografie, warmer Rand, navy, creme/goldene Serifen, filigrane Ikonografie bei erklärenden Motiven und heller Abschlussstreifen. Keine Wiederverwendung des alten Layouts. Keine behauptete Nutzerfreigabe.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Einmalige Stilrückmeldung zur neuen Vorschau steht aus. Noch nicht gebucht. Ab 15.12. zusätzlich kostenlosen Zugang zuerst bestätigen.",
+      "block_reason": "V4-Neufassung im 42-JPEG-Paket vorhanden, Stilrückmeldung erfolgt. Keine Buchung ab 15.12., da kostenloser Veröffentlichungszugang zum Fälligkeitszeitpunkt nicht bestätigt. Vor Buchung Einzelbild und Übertragung erneut prüfen; keine alte Vorlage reaktivieren.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
