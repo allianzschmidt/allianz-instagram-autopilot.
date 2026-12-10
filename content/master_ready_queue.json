@@ -954,7 +954,7 @@
       ],
       "provider": "supermetrics",
       "scheduled_id": 80426,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "assets": [],
       "design_recheck_required": false,
       "previous_scheduled_id": 79724,
@@ -1014,7 +1014,10 @@
           "rejection_reason": "Nutzerauftrag ausschließlich neues Design ab 10.12.; alte Buchung bestätigt storniert.",
           "rejected_date": "2026-12-10"
         }
-      ]
+      ],
+      "published_at": "2026-12-10T07:31:14Z",
+      "permalink": "https://www.instagram.com/stories/allianzschmidtdoebeln/4048911340558640346",
+      "provider_media_id": "18502767496128252"
     },
     {
       "due_at": "2026-12-10T11:30:00Z",
@@ -1035,7 +1038,7 @@
       ],
       "provider": "supermetrics",
       "scheduled_id": 80427,
-      "supermetrics_status": "scheduled",
+      "supermetrics_status": "published",
       "assets": [],
       "design_recheck_required": false,
       "superseded_booking_ids": [
@@ -1087,30 +1090,33 @@
           "rejected_date": "2026-12-10"
         }
       ],
-      "previous_scheduled_id": 79725
+      "previous_scheduled_id": 79725,
+      "published_at": "2026-12-10T11:32:43Z",
+      "permalink": "https://www.instagram.com/p/DgxDfSpjBgn/",
+      "provider_media_id": "18062869169563512"
     },
     {
       "due_at": "2026-12-10T19:15:00Z",
       "label": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "brief": "Zahnzusatz – Berechnungsgrundlage und Grenzen",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/gesundheit/zahnzusatzversicherung/erstattungsbeispiele/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 84997,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "previous_scheduled_id": 79726,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
@@ -1126,7 +1132,16 @@
       ],
       "last_cancelled_provider_booking": 74615,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "10-zahn.jpg",
+            "sha256": "ad75cac0713b777b4e4ddd5ea485108cb1bc5c350833a90c5e78a557b35060b7"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-10T19:15:00Z",
       "external_assets": [
         {
@@ -1139,7 +1154,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79566
       ],
@@ -1164,23 +1179,23 @@
       "label": "BU – Was wäre ohne dein Gehalt?",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "brief": "BU – Was wäre ohne dein Gehalt?",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 85005,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "previous_scheduled_id": 79727,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
@@ -1196,7 +1211,16 @@
       ],
       "last_cancelled_provider_booking": 74593,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "11-bu-am.jpg",
+            "sha256": "7ae8ba611bd49c7faac3c0e2772fbd2f52fb243fc0c9627ebdd2025c999641ae"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-11T07:30:00Z",
       "external_assets": [
         {
@@ -1209,7 +1233,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79567
       ],
@@ -1767,25 +1791,34 @@
       "label": "Unterlagen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 85006,
+      "supermetrics_status": "scheduled",
       "caption": "",
       "superseded_booking_ids": [
         69940
       ],
       "last_cancelled_provider_booking": 69940,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "14-akten.jpg",
+            "sha256": "3110a8dde9c6ad65aa18c2f65c7405302cb32bf20db8dff8fd18e4b626e29818"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-14T19:15:00Z",
       "external_assets": [
         {
@@ -1798,7 +1831,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79578
       ],
