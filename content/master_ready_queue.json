@@ -1258,30 +1258,55 @@
       "label": "BU – fiktive Einkommenslücke",
       "kind": "post",
       "expected_assets": 5,
-      "actual_assets": 0,
+      "actual_assets": 5,
       "brief": "BU – fiktive Einkommenslücke",
       "caption": "Dein Einkommen finanziert deinen Alltag. Fiktives Beispiel: 2.600 € netto, 1.900 € monatlicher Finanzbedarf und 800 € anderweitig verfügbare Einkünfte ergeben 1.100 € monatlich offene Lücke. Die Zahlen sind keine Aussage über gesetzliche Ansprüche. Eine BU kann bei erfüllten Vertragsvoraussetzungen eine vereinbarte Rente leisten. Höhe, Laufzeit und Bedingungen individuell prüfen.\n\nAllianz Agentur Schmidt · Döbeln\n#Berufsunfähigkeit #Arbeitskraftabsicherung #Döbeln #Vorsorge",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 85046,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "superseded_booking_ids": [
         62254,
         74609
       ],
       "last_cancelled_provider_booking": 74609,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "11-bu-01.jpg",
+            "sha256": "9bc95056a582d7b79778bb642ed4ae42c5313698066826292f88d06db30798e4"
+          },
+          {
+            "file_name": "11-bu-02.jpg",
+            "sha256": "e0a755640066f90b580dff7412363210c7b083a035c449a072e1c5d24f981808"
+          },
+          {
+            "file_name": "11-bu-03.jpg",
+            "sha256": "73df889fb44adb5d50dce65cd067075fd0bae0a1b3ce3992492e549d5724fc9b"
+          },
+          {
+            "file_name": "11-bu-04.jpg",
+            "sha256": "398aa6c6438641af08f584cc7028198329796cebd5e453180cbc4fdcb2c34a54"
+          },
+          {
+            "file_name": "11-bu-05.jpg",
+            "sha256": "ce786b367a4a2e0088e13fb6ad30cc0de141ef2f47806edbc5b742c1df96e25c"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-11T17:30:00Z",
       "external_assets": [
         {
@@ -1319,7 +1344,7 @@
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
       "production_deviation": "Vier statt fünf Folien, eine redundante Rechenfolie ausgelassen; Inhalt erhalten.",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79550
       ],
@@ -1361,23 +1386,23 @@
       "label": "BU – 1.100 € offene Lücke, fiktiv",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "brief": "BU – 1.100 € offene Lücke, fiktiv",
       "caption": "",
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolfotografie und neue redaktionelle Typografie; keine Drittanbieterfotos oder Logos.",
       "sources": [
         "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 85041,
+      "supermetrics_status": "scheduled",
       "assets": [],
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "previous_scheduled_id": 79737,
       "previous_scheduled_status": "cancelled",
       "design_incident_2026_12_09": {
@@ -1393,7 +1418,16 @@
       ],
       "last_cancelled_provider_booking": 74603,
       "superseded_external_media_present": true,
-      "prepared_media": null,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "11-bu-pm.jpg",
+            "sha256": "caec9948e198804e37bbfff7148fe075b5255c458881e8cecbc7f8973edeaad1"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-11T19:15:00Z",
       "external_assets": [
         {
@@ -1406,7 +1440,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79571
       ],
@@ -1431,17 +1465,17 @@
       "label": "STORY Wichtelrallye in Döbeln",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "caption": "",
       "brief": "Wichtelrallye in Döbeln · Heute ab 14 Uhr · Obermarkt\nKostenlosen Wichtelpass in der Döbeln-Information holen.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
-      "review_authority": null,
+      "scheduled_id": 85038,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article",
@@ -1453,8 +1487,17 @@
       ],
       "last_cancelled_provider_booking": 65865,
       "superseded_external_media_present": true,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "12-wichtel.jpg",
+            "sha256": "3bb720dad428b88fe5ab0150f719c1774bde9ba5916e6ddb6c6ea853cbefc454"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-12T07:30:00Z",
       "external_assets": [
         {
@@ -1467,7 +1510,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79572
       ],
@@ -1493,17 +1536,17 @@
       "label": "STORY Feierabend im Advent",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "caption": "",
       "brief": "Feierabend im Advent · Macht euch einen gemütlichen Abend.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
-      "review_authority": null,
+      "scheduled_id": 85020,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1512,8 +1555,17 @@
       ],
       "last_cancelled_provider_booking": 65869,
       "superseded_external_media_present": true,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "12-advent.jpg",
+            "sha256": "60abd1cd0c3181e883890492b8a47b7c282d4db1ddf3b224cf88a5708348c260"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-12T19:15:00Z",
       "external_assets": [
         {
@@ -1526,7 +1578,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79573
       ],
@@ -1552,17 +1604,17 @@
       "label": "STORY Sonntag auf dem Weihnachtsmarkt",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "caption": "",
       "brief": "Sonntag auf dem Weihnachtsmarkt · Wichtelrallye ab 14 Uhr · Obermarkt",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
-      "review_authority": null,
+      "scheduled_id": 85029,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [
         "https://doebeln.de/tourismus-kultur-freizeit/staedtische-feste-maerkte?id=2470&view=article",
@@ -1574,8 +1626,17 @@
       ],
       "last_cancelled_provider_booking": 65868,
       "superseded_external_media_present": true,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "13-markt.jpg",
+            "sha256": "02f71a5cc8a59998b18b792c4035d4fc5a24becf8fc6c36ee3e3dce1ca8de560"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-13T07:30:00Z",
       "external_assets": [
         {
@@ -1588,7 +1649,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79574
       ],
@@ -1614,17 +1675,17 @@
       "label": "POST Einen schönen dritten Advent!",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "caption": "Einen schönen dritten Advent, Döbeln! 🕯️ Ob ihr heute auf dem Weihnachtsmarkt unterwegs seid oder es euch zu Hause gemütlich macht: Wir wünschen euch einen entspannten Sonntag.\n\nEure Allianz Agentur Schmidt 💙\n\n#Döbeln #DritterAdvent #Mittelsachsen",
       "brief": "Einen schönen dritten Advent! · Grüße aus Döbeln",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
-      "review_authority": null,
+      "scheduled_id": 85036,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1633,8 +1694,17 @@
       ],
       "last_cancelled_provider_booking": 65867,
       "superseded_external_media_present": true,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "13-advent.jpg",
+            "sha256": "79c52781faf7ad65336fb0242d0d2f7f0712f2d10c9b95b2167e2153e0aaef12"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-13T10:00:00Z",
       "external_assets": [
         {
@@ -1647,7 +1717,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79575
       ],
@@ -1673,17 +1743,17 @@
       "label": "STORY Zeit zum Durchatmen",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "caption": "",
       "brief": "Zeit zum Durchatmen · Kommt gut in die neue Woche.",
-      "review_status": "blocked",
+      "review_status": "verified",
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
-      "review_authority": null,
+      "scheduled_id": 85043,
+      "supermetrics_status": "scheduled",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "KI-eigenes Symbolmotiv ohne Fremdlogos oder Personen",
       "sources": [],
       "assets": [],
@@ -1692,8 +1762,17 @@
       ],
       "last_cancelled_provider_booking": 65866,
       "superseded_external_media_present": true,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "13-abend.jpg",
+            "sha256": "69bd4ad420efd2588120d9676752ae05a36154209467b860f42f6a9c1836348b"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-13T19:15:00Z",
       "external_assets": [
         {
@@ -1706,7 +1785,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79576
       ],
@@ -1732,27 +1811,36 @@
       "label": "Reisecheck",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
-      "review_authority": null,
+      "review_status": "verified",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Altes Design ausdrücklich abgelehnt; Stornierung bestätigt. Neue Einzelmotive nötig.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [
         "https://www.auswaertiges-amt.de/de/609556-609556"
       ],
       "provider": "supermetrics",
-      "scheduled_id": null,
-      "supermetrics_status": null,
+      "scheduled_id": 85050,
+      "supermetrics_status": "scheduled",
       "caption": "",
       "superseded_booking_ids": [
         69939
       ],
       "last_cancelled_provider_booking": 69939,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Einzeloriginale-Referenztypografie-10-12-2026",
+        "originals": [
+          {
+            "file_name": "14-reise.jpg",
+            "sha256": "08a4e45763ee8179f1ba6926be6cbaf1763e8c336c5a0d8567088f272e36ab2b"
+          }
+        ],
+        "provider_uploaded_and_readback_match": true
+      },
       "actual_scheduled_at": "2026-12-14T07:30:00Z",
       "external_assets": [
         {
@@ -1765,7 +1853,7 @@
         }
       ],
       "reference_asset": "https://invideo.io/@paul-371803/allianz-agentur-schmidt-altersvorsorgedepot-2027-animiertes/notebook/seq-90.1",
-      "block_reason": "Nur neues Design ab 10.12.2026. Keine alten Assets wiederbuchen.",
+      "block_reason": null,
       "previous_cancelled_scheduled_ids": [
         79577
       ],
