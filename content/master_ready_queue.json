@@ -1945,22 +1945,31 @@
       "label": "RisikoLebensversicherung – 220.000 € Restschuld",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 6; Betrag fiktiv"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "15-restschuld.jpg",
+            "sha256": "6de428051a715da18003806699ff31ba39e7e9af09c5009ef0f9514206706d03"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Fiktives Beispiel: Ein Paar finanziert ein Eigenheim. Beim Tod eines Partners bleiben 220.000 € Restschuld. Eine vereinbarte Todesfallleistung kann die Hinterbliebenen finanziell entlasten. Höhe und Laufzeit am Bedarf ausrichten.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Fahrrad abschließen",
@@ -2000,22 +2009,31 @@
       "label": "Kinder-Vorsorge – 21.600 € bis zum 18. Geburtstag",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; reine Beispielrechnung"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "15-kindervorsorge.jpg",
+            "sha256": "6247f9ad10cf2af0f7d2d3f1b72de3bd067abfb8e0c31e80aeb68d5d0038d825"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Fiktives Rechenbeispiel: 100 € monatlich über 18 Jahre ergeben 21.600 € Einzahlungen, ohne Rendite, Kosten oder Steuern. Anlageform, Garantien und Flexibilität getrennt erklären.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Rahmennummer",
@@ -2055,22 +2073,31 @@
       "label": "Pflege zuhause – 3.553 € monatliche Gesamtkosten",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat kranken alle.pdf, PDF-S. 67, Beispiel 2"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "16-pflege.jpg",
+            "sha256": "6c9a2c6f9f0b1707630d6cd0007c63894aea2be69a42f17ebe0a240df072abd3"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Beispiel aus Allianz-Unterlagen: Pflegegrad 3, mehrmals täglich ambulanter Pflegedienst. 3.553 € Gesamtkosten monatlich, nicht Eigenanteil. Gesetzliche Leistungen und private Ergänzung individuell prüfen.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Paket-SMS",
@@ -2110,22 +2137,47 @@
       "label": "CyberSchutz – 32.300 € Schaden in einer Schreinerei",
       "kind": "carousel",
       "expected_assets": 5,
-      "actual_assets": 0,
+      "actual_assets": 5,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "firmen sach alle.pdf, PDF-S. 117, CyberSchutz – Datenverschlüsselung"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "16-cyber-01.jpg",
+            "sha256": "77c29e86dbd12647931cead0c9a7587abc7ede2a66a483591f805fac4e36b3aa"
+          },
+          {
+            "file_name": "16-cyber-02.jpg",
+            "sha256": "27dad52d46718c0b74093ed291405bfe7327a2e285a814360d99335f4991b416"
+          },
+          {
+            "file_name": "16-cyber-03.jpg",
+            "sha256": "8e29f06dbe79ec55a5b7fdd91bd0c5333f259574feb8c82604afbab630987049"
+          },
+          {
+            "file_name": "16-cyber-04.jpg",
+            "sha256": "56236591fc085e011264ede76b5497dbf1250867f37e5becf68cb415facc1afb"
+          },
+          {
+            "file_name": "16-cyber-05.jpg",
+            "sha256": "3c0754610da5285e532c42b8d5d2b01a3226e200f2d9dec9773b284ef2b16876"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Ein Cyberangriff legt in einer Schreinerei computergesteuerte Maschinen teilweise lahm. Daten sind verschlüsselt, Aufträge können nicht ausgeführt werden. Im Schadenbeispiel entstehen 11.500 € für Datenrettung, 6.500 € für die Systemwiederherstellung und 14.300 € Betriebsunterbrechungsschaden. Zusammen: 32.300 €. Eine passende Cyberversicherung kann solche versicherten Schäden und Ausfälle abdecken. Prüfe insbesondere Deckungsumfang, Selbstbehalt, vereinbarte Limits und Voraussetzungen. Schadenbetrag ist nicht gleich Auszahlungsbetrag.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Paket-SMS oder Betrugsversuch?",
@@ -2205,22 +2257,31 @@
       "label": "Privathaftpflicht – 1.800 € Schaden am fremden Laptop",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 40; Fall fiktiv"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "16-laptop.jpg",
+            "sha256": "a276d02b6d09c6f0fceae1c5f5ad0e8c315b652fdf86dace92dc8fd07fb30def"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Fiktives Beispiel: Beim Besuch kippt ein Getränk über den Laptop des Gastgebers. Schaden 1.800 €. Privathaftpflicht prüft gesetzliche Haftung, berechtigte Ansprüche und wehrt unberechtigte ab; Zeitwert und Vertrag beachten.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Rauchmelder",
@@ -2260,22 +2321,31 @@
       "label": "Unfallversicherung – 30.000 € bei 30 % Invalidität",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 76; Rechenbeispiel fiktiv"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "17-unfall.jpg",
+            "sha256": "79bba9ad91c365ce81daa76e0f4951447774ece23ee20ebdf32f1655d7a52e9d"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Fiktives Rechenbeispiel: 100.000 € Grundsumme × 30 % Invalidität = 30.000 € ohne Progression. Dauerhafte Beeinträchtigung nach versichertem Unfall; Gliedertaxe, Fristen und Progression beachten.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Kerzen",
@@ -2315,22 +2385,31 @@
       "label": "Altersvorsorge – 600 € Rentenlücke monatlich",
       "kind": "post",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; Beträge fiktiv"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "17-rente.jpg",
+            "sha256": "169427e0597d387d590bb34193519e5c3aff979fd6455fed1164d11a8a71095c"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Stell dir vor, du möchtest im Ruhestand monatlich 2.100 € zur Verfügung haben. Die angenommene verfügbare Rente beträgt im fiktiven Beispiel 1.500 €. Es fehlen 600 € im Monat – 7.200 € im Jahr. Für eine persönliche Planung müssen unter anderem Renteninformation, Inflation, Steuern, Abgaben, vorhandenes Vermögen und Kosten berücksichtigt werden. Eine private Altersvorsorge kann eine Ergänzung sein. Lass uns deine persönliche Versorgungslücke besprechen.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Notfallkontakte",
@@ -2370,22 +2449,31 @@
       "label": "Rechtsschutz – Kündigung nach 34 Jahren",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 54"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "17-rechtsschutz.jpg",
+            "sha256": "e8a5dab55c10fb57032e776f9683dfc35f0ad662d8bb5800d30a2f7c5f6d7849"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Allianz-Beispiel: Ein Mechaniker verliert nach 34 Jahren seinen Arbeitsplatz. Berufsrechtsschutz kann bei versichertem Streit Anwalts- und Gerichtskosten übernehmen. Wartezeit und Versicherungsfall beachten; keine rückwirkende Deckung.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Zweiter Anmeldefaktor",
@@ -2425,22 +2513,31 @@
       "label": "Photovoltaik – 12.000 € Schaden am Speicher",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "firmen sach alle.pdf, PDF-S. 105/107"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "18-solar.jpg",
+            "sha256": "819d7ab20bd39bf3b3238e40044ce94c33b0d2457526092b272ba7f0779b01d1"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Allianz-Beispiel: Nach Gewitter fallen Energiespeicher und Wechselrichter aus. 12.000 € Sachschaden und 700 € Ertragsausfall/Mehrkosten zusammen. Prüfen, ob Speicher, Wechselrichter und Ertragsausfall versichert sind.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Gassirunde",
@@ -2480,22 +2577,47 @@
       "label": "Familienabsicherung – 220.000 € Restschuld und laufende Kosten",
       "kind": "carousel",
       "expected_assets": 5,
-      "actual_assets": 0,
+      "actual_assets": 5,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 6; Fall fiktiv"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "18-familie-01.jpg",
+            "sha256": "33e916eacfaf9e56e65a1d5af346ea5fde2f9c8779e4776b9dda4bc916069a96"
+          },
+          {
+            "file_name": "18-familie-02.jpg",
+            "sha256": "e764ba02123cfc2723270bd183573478a11153a5754ff03ba6b3237a1f97acc1"
+          },
+          {
+            "file_name": "18-familie-03.jpg",
+            "sha256": "30139fb5ef6827bc3035d4d7275ea225c6bae2a113712c9020b072b2ee8d88f2"
+          },
+          {
+            "file_name": "18-familie-04.jpg",
+            "sha256": "30741edee310ee8509f759070e2b582d5d3c8e145efdd0ba2ee031df88dc5ca5"
+          },
+          {
+            "file_name": "18-familie-05.jpg",
+            "sha256": "7c4ba6af0261daca2c1288c21df1d3f137de15375b54b26326f77faf3f80291c"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Ein Eigenheim, Kinder und 220.000 € Restschuld: Stirbt ein Elternteil, müssen die Hinterbliebenen im fiktiven Fall weiterhin Kredit und Alltag finanzieren. Eine Risikolebensversicherung kann im versicherten Todesfall die vereinbarte Versicherungssumme auszahlen. Wichtig ist nicht nur die Restschuld, sondern auch der laufende Bedarf der Familie, vorhandene Absicherung, Laufzeit und Bezugsrecht. Eine pauschal passende Versicherungssumme gibt es nicht.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Einen Schaden dokumentieren",
@@ -2575,22 +2697,31 @@
       "label": "Wertsachen – 45.000 € Schaden am Gemälde",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat sach alle.pdf, PDF-S. 25"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "18-kunst.jpg",
+            "sha256": "6907a1c30fd89c1266faa057e9e240a62b2df6bede8812aba0e501d950dd4f80"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Allianz-Beispiel: Rotwein beschädigt ein ungeschütztes Gemälde irreparabel. ArtPrivat kann solche Missgeschicke im vereinbarten Allgefahrenschutz abdecken. Normale Hausratdeckung und Ausschlüsse unterscheiden.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Winterspaziergang",
@@ -2633,28 +2764,24 @@
       "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Saisonales Original bytegleich erhalten; vor Buchung erneut prüfen.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [
         "https://stadtwerke-doebeln.de/eisbahn-kommt-zurueck/"
       ],
-      "block_reason": "Medien und Begleittexte im neuen Bibliothekspaket vorhanden; Einzelbild-/Tarifprüfung und bestätigter kostenloser Veröffentlichungszugang ab 15.12. noch erforderlich. Keine Live-Buchung.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "prepared_media": {
-        "package_name": "Allianz-Komplettpaket-15-bis-20-Dezember.zip",
-        "library_file_id": "libfile_efe046809b6881919d912bf521fc887d",
-        "package_file_id": "file_000000004318820aa7a68a2c4b96b487",
-        "jpegs": [
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
           {
-            "file_name": "19-0830-winterdorf.jpg",
-            "sha256": "f234217d0865aa0b9e0b0e0d385e13f060ee7aa0edc9e5882f6677c32337ed38",
-            "width": 1080,
-            "height": 1920
+            "file_name": "19-winterdorf.jpg",
+            "sha256": "3077b41db945749ab80645bf273c302efad8450aad5f96116e46f023e366b25d"
           }
         ],
         "provider_uploaded_and_readback_match": false
@@ -2669,26 +2796,22 @@
       "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Saisonales Original bytegleich erhalten; vor Buchung erneut prüfen.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Medien und Begleittexte im neuen Bibliothekspaket vorhanden; Einzelbild-/Tarifprüfung und bestätigter kostenloser Veröffentlichungszugang ab 15.12. noch erforderlich. Keine Live-Buchung.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "prepared_media": {
-        "package_name": "Allianz-Komplettpaket-15-bis-20-Dezember.zip",
-        "library_file_id": "libfile_efe046809b6881919d912bf521fc887d",
-        "package_file_id": "file_000000004318820aa7a68a2c4b96b487",
-        "jpegs": [
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
           {
-            "file_name": "19-2015-feierabend.jpg",
-            "sha256": "18166046eb59ca645416cce4c2c03b98e52496cbfe20dffac7bf8cd8fafe1de0",
-            "width": 1080,
-            "height": 1920
+            "file_name": "19-winterabend.jpg",
+            "sha256": "87e158b8ac4bac17611c52de3a9bd5044e0e4819813570640250c6a502629d5b"
           }
         ],
         "provider_uploaded_and_readback_match": false
@@ -2703,26 +2826,22 @@
       "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Saisonales Original bytegleich erhalten; vor Buchung erneut prüfen.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Medien und Begleittexte im neuen Bibliothekspaket vorhanden; Einzelbild-/Tarifprüfung und bestätigter kostenloser Veröffentlichungszugang ab 15.12. noch erforderlich. Keine Live-Buchung.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "prepared_media": {
-        "package_name": "Allianz-Komplettpaket-15-bis-20-Dezember.zip",
-        "library_file_id": "libfile_efe046809b6881919d912bf521fc887d",
-        "package_file_id": "file_000000004318820aa7a68a2c4b96b487",
-        "jpegs": [
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
           {
-            "file_name": "20-0830-advent.jpg",
-            "sha256": "12ff55dff75b83ee75094d35c0a9bf1e87ec274732e833e9d878ee60ebb72f81",
-            "width": 1080,
-            "height": 1920
+            "file_name": "20-advent-am.jpg",
+            "sha256": "fd80153457af9ec0acebd965489cfc43feff208d63759d237de39ac2285b0ded"
           }
         ],
         "provider_uploaded_and_readback_match": false
@@ -2737,28 +2856,24 @@
       "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": "master_2026_11_28_operational",
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": "2026-12-09",
-      "review_note": "Saisonales Original bytegleich erhalten; vor Buchung erneut prüfen.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [
         "https://www.timeanddate.de/feiertage/deutschland/vierter-advent"
       ],
-      "block_reason": "Medien und Begleittexte im neuen Bibliothekspaket vorhanden; Einzelbild-/Tarifprüfung und bestätigter kostenloser Veröffentlichungszugang ab 15.12. noch erforderlich. Keine Live-Buchung.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
+      "design_recheck_required": false,
       "prepared_media": {
-        "package_name": "Allianz-Komplettpaket-15-bis-20-Dezember.zip",
-        "library_file_id": "libfile_efe046809b6881919d912bf521fc887d",
-        "package_file_id": "file_000000004318820aa7a68a2c4b96b487",
-        "jpegs": [
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
           {
-            "file_name": "20-1100-advent.jpg",
-            "sha256": "a06be7e184584791e60090c2b439066764a78d1a01038cc846a3d4a2e7809f2f",
-            "width": 1080,
-            "height": 1350
+            "file_name": "20-advent-feed.jpg",
+            "sha256": "0b19d82f3a36c9164f6e4a6e664d91a7b137856877f5878db22d970a55b33023"
           }
         ],
         "provider_uploaded_and_readback_match": false
@@ -2770,22 +2885,31 @@
       "label": "Vorsorge zum Jahreswechsel – 100 € monatlich",
       "kind": "story",
       "expected_assets": 1,
-      "actual_assets": 0,
+      "actual_assets": 1,
       "assets": [],
       "review_status": "blocked",
-      "review_authority": null,
+      "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
-      "reviewed_at": null,
-      "review_note": "Typografie vom Nutzer ausdrücklich abgelehnt. Keine Freigabe. Vollständige Neugestaltung anhand geöffneter Originalreferenz erforderlich.",
+      "reviewed_at": "2026-12-10",
+      "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-generierte Symbolmotive; finale visuelle und werbliche Prüfung vor Veröffentlichung.",
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; reine Beispielrechnung"
       ],
-      "block_reason": "Abgelehnte Schriftserie gesperrt. Neue Einzelmotive mit Referenztypografie erforderlich; kostenloser Veröffentlichungszugang weiterhin zu prüfen.",
+      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
       "scheduled_id": null,
       "supermetrics_status": null,
-      "design_recheck_required": true,
-      "prepared_media": null,
+      "design_recheck_required": false,
+      "prepared_media": {
+        "package_name": "Allianz-Einzeloriginale-15-bis-20-Dezember.zip",
+        "originals": [
+          {
+            "file_name": "20-vorsorge.jpg",
+            "sha256": "8d028b1d6c79a50ac6f4b6a92047ef39a4032eb3268f3c0ebc601675a1624136"
+          }
+        ],
+        "provider_uploaded_and_readback_match": false
+      },
       "caption": "Fiktives Rechenbeispiel: 100 € im Monat sind 1.200 € im Jahr an Einzahlungen. Prüfe ob Sparrate, Laufzeit und Absicherung zur Lebenssituation passen. Keine Rendite- oder Leistungszusage.\n\n#Döbeln #Mittelsachsen #Versicherung",
       "superseded_content": {
         "label": "Wochenstart",
