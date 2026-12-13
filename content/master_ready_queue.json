@@ -1947,7 +1947,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -1956,7 +1956,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 6; Betrag fiktiv"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2002,7 +2002,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f221c485fe0072f211020"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22405764005428a62d3d",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-15T19:15:00.000Z",
@@ -2011,7 +2017,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2020,7 +2026,7 @@
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; reine Beispielrechnung"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2066,7 +2072,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f224427e599f27e683a25"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22a25f81751efe34d6ec",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-16T07:30:00.000Z",
@@ -2075,7 +2087,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2084,7 +2096,7 @@
       "sources": [
         "privat kranken alle.pdf, PDF-S. 67, Beispiel 2"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2130,7 +2142,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f22582fc1563b904afd0c"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22b0409ff957989a1d45",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-16T17:30:00.000Z",
@@ -2139,7 +2157,7 @@
       "expected_assets": 5,
       "actual_assets": 5,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2148,7 +2166,7 @@
       "sources": [
         "firmen sach alle.pdf, PDF-S. 117, CyberSchutz – Datenverschlüsselung"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2250,7 +2268,17 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f223e936793d3fd2a9025",
+        "6b1f22b48181bcd74618f726",
+        "6b1f22412fc1563b904afcf8",
+        "6b1f22622fc1563b904afd10",
+        "6b1f226c936793d3fd2a9052"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22bb409ff957989a20a3",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-16T19:15:00.000Z",
@@ -2259,7 +2287,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2268,7 +2296,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 40; Fall fiktiv"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2314,7 +2342,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f2269199b1d116ca23df5"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f229f409ff957989a17e4",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-17T07:30:00.000Z",
@@ -2323,7 +2357,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2332,7 +2366,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 76; Rechenbeispiel fiktiv"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2378,7 +2412,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f226327e599f27e683a38"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22a8bee0e9daae0abbdd",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-17T11:30:00.000Z",
@@ -2387,7 +2427,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2396,7 +2436,7 @@
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; Beträge fiktiv"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2442,7 +2482,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f226727e599f27e683a3d"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22ab5f81751efe34d7ab",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-17T19:15:00.000Z",
@@ -2451,7 +2497,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2460,7 +2506,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 54"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2506,7 +2552,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f2283936793d3fd2a906c"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22b8bee0e9daae0ac057",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-18T07:30:00.000Z",
@@ -2515,7 +2567,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2524,7 +2576,7 @@
       "sources": [
         "firmen sach alle.pdf, PDF-S. 105/107"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2570,7 +2622,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f22758181bcd74618f700"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22b65764005428a63e66",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-18T17:30:00.000Z",
@@ -2579,7 +2637,7 @@
       "expected_assets": 5,
       "actual_assets": 5,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2588,7 +2646,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 6; Fall fiktiv"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2690,7 +2748,17 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f2279199b1d116ca23e03",
+        "6b1f227d27e599f27e683a4e",
+        "6b1f227327e599f27e683a48",
+        "6b1f2292936793d3fd2a9076",
+        "6b1f228f27e599f27e683a5b"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b1f22a5cc218f1d97d209fc",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-18T19:15:00.000Z",
@@ -2708,7 +2776,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 25"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2754,7 +2822,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f225975ca88f1d01ce41b"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     },
     {
       "due_at": "2026-12-19T07:30:00.000Z",
@@ -2772,7 +2846,7 @@
       "sources": [
         "https://stadtwerke-doebeln.de/eisbahn-kommt-zurueck/"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2786,7 +2860,13 @@
         ],
         "provider_uploaded_and_readback_match": false
       },
-      "caption": ""
+      "caption": "",
+      "buffer_asset_ids": [
+        "6b1f226127e599f27e683a37"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     },
     {
       "due_at": "2026-12-19T19:15:00.000Z",
@@ -2802,7 +2882,7 @@
       "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2816,7 +2896,13 @@
         ],
         "provider_uploaded_and_readback_match": false
       },
-      "caption": ""
+      "caption": "",
+      "buffer_asset_ids": [
+        "6b1f2267199b1d116ca23df3"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     },
     {
       "due_at": "2026-12-20T07:30:00.000Z",
@@ -2832,7 +2918,7 @@
       "review_note": "Einzeloriginale mit integrierter Serifentypografie nach den befürworteten Vorlagen seq-109.1 und seq-110.1 visuell geprüft. Keine alte Serie oder Standard-Textauflage.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdlogos oder Personen.",
       "sources": [],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2846,7 +2932,13 @@
         ],
         "provider_uploaded_and_readback_match": false
       },
-      "caption": ""
+      "caption": "",
+      "buffer_asset_ids": [
+        "6b1f225b485fe0072f21105b"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     },
     {
       "due_at": "2026-12-20T10:00:00.000Z",
@@ -2864,7 +2956,7 @@
       "sources": [
         "https://www.timeanddate.de/feiertage/deutschland/vierter-advent"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2878,7 +2970,13 @@
         ],
         "provider_uploaded_and_readback_match": false
       },
-      "caption": "Einen schönen vierten Advent, Döbeln! Wir wünschen euch einen ruhigen Sonntag und ein paar schöne Stunden vor den Feiertagen. 💙\n\nEure Allianz Agentur Schmidt\n\n#Döbeln #Mittelsachsen #VierterAdvent"
+      "caption": "Einen schönen vierten Advent, Döbeln! Wir wünschen euch einen ruhigen Sonntag und ein paar schöne Stunden vor den Feiertagen. 💙\n\nEure Allianz Agentur Schmidt\n\n#Döbeln #Mittelsachsen #VierterAdvent",
+      "buffer_asset_ids": [
+        "6b1f2263199b1d116ca23df0"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     },
     {
       "due_at": "2026-12-20T19:15:00.000Z",
@@ -2896,7 +2994,7 @@
       "sources": [
         "privat leben alle.pdf, PDF-S. 47; reine Beispielrechnung"
       ],
-      "block_reason": "Bildfertig; ab 15.12. kein kostenloser Veröffentlichungszugang bestätigt.",
+      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2942,7 +3040,13 @@
           "rejection_reason": "Nutzer hat die erneut abweichende Schriftgestaltung ausdrücklich abgelehnt; keine Wiederverwendung oder Wiederbuchung.",
           "rejected_date": "2026-12-09"
         }
-      ]
+      ],
+      "buffer_asset_ids": [
+        "6b1f225f485fe0072f21105d"
+      ],
+      "buffer_status": "assets_ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     }
   ]
 }
