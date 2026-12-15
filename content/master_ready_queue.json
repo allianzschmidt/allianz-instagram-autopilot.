@@ -2767,7 +2767,7 @@
       "expected_assets": 1,
       "actual_assets": 1,
       "assets": [],
-      "review_status": "blocked",
+      "review_status": "scheduled_confirmed",
       "review_authority": "master_2026_12_10_design",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-10",
@@ -2776,7 +2776,7 @@
       "sources": [
         "privat sach alle.pdf, PDF-S. 25"
       ],
-      "block_reason": "Originale in Buffer bereit; weitere Buchung sobald ein Gratis-Slot frei wird.",
+      "block_reason": null,
       "scheduled_id": null,
       "supermetrics_status": null,
       "design_recheck_required": false,
@@ -2826,9 +2826,9 @@
       "buffer_asset_ids": [
         "6b1f225975ca88f1d01ce41b"
       ],
-      "buffer_status": "assets_ready",
-      "buffer_post_id": null,
-      "buffer_scheduling_type": null
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b218162701e6e971eb8d6c2",
+      "buffer_scheduling_type": "automatic"
     },
     {
       "due_at": "2026-12-19T07:30:00.000Z",
