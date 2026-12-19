@@ -3047,6 +3047,39 @@
       "buffer_status": "scheduled",
       "buffer_post_id": "6b24055d695db352ad7f2d1d",
       "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-21T07:30:00.000Z",
+      "label": "Winterzauber in der Ritterstraße",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-19",
+      "review_note": "Rendered original visually compared with seq-109.1 and seq-110.1: legible integrated ivory serif typography, navy/gold single photo, no table or boxes, no people, labeled symbolic imagery, dates and facts verified.",
+      "rights": "Eigenes KI-Symbolmotiv, keine externen Fotos oder Logos",
+      "sources": [
+        "https://www.doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4265/-/winterzauber-in-der-ritterstrasse-doebeln"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "21-winterzauber-ritterstrasse.jpg",
+            "library_file_id": "libfile_346c9b444e74819196cd146f181d6bd7",
+            "sha256": "6a4024044cea90b65c0227af851d31bd57bf53791bc5369ac976cb3e33dba4f2"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b26c0066f3ae5b78ffd4730"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b26c011cdca2b4c2a29c42b",
+      "buffer_scheduling_type": "automatic"
     }
   ]
 }
