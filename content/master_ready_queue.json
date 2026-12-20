@@ -3080,6 +3080,116 @@
       "buffer_status": "scheduled",
       "buffer_post_id": "6b26c011cdca2b4c2a29c42b",
       "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-23T17:30:00.000Z",
+      "label": "Privat-Haftpflicht: Geliehene Bohrmaschine beschädigt",
+      "kind": "carousel",
+      "expected_assets": 3,
+      "actual_assets": 3,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-20",
+      "review_note": "Each original checked against seq-109.1 and seq-110.1: integrated readable ivory serif, full-bleed editorial photography, no tables, logos or people. Checked German text, subject, order, and format. No issuer badge. Official insurance conditions/organizer checked where applicable.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/privat-haftpflichtversicherung/schaeden-an-geliehenen-sachen/",
+        "https://goa-eportale.allianz.de/PHA/--2/PHA--2601Z0.pdf.download.pdf"
+      ],
+      "caption": "Du leihst dir für ein Regal die Bohrmaschine vom Nachbarn. Sie fällt dir herunter, das Gehäuse bricht. Die Werkstatt veranschlagt 120 € für die Reparatur. Fiktives Beispiel.\n\nDie Allianz Privat-Haftpflicht im Tarif Smart kann berechtigte Haftpflichtansprüche bei Schäden an privat geliehenen beweglichen Sachen bis 50.000 € je Versicherungsfall abdecken. Normale Abnutzung, Verschleiß und Schäden durch übermäßige Beanspruchung sind dagegen ausgeschlossen. Ob und in welcher Höhe geleistet wird, richtet sich nach dem konkreten Schaden und deinem Vertrag.\n\nDu willst wissen, was in deinem Vertrag steht? Den Kontakt zur Allianz Agentur Schmidt findest du im Profil.\n\n#Döbeln #Mittelsachsen #Privathaftpflicht",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "23-haftpflicht-01.jpg",
+            "library_file_id": "libfile_450e6c4e8b4c81919735e8d5637b1ac7",
+            "sha256": "a28e23e9b796347ed5b6ee4720cfebed2ae356907c703eed3b7787df6076980a"
+          },
+          {
+            "file_name": "23-haftpflicht-02.jpg",
+            "library_file_id": "libfile_817a0c9e8928819199671d1483129805",
+            "sha256": "2214b804ed481fadc60dfb4e278bf8624712b42c74d78c1993f5a91245683c23"
+          },
+          {
+            "file_name": "23-haftpflicht-03.jpg",
+            "library_file_id": "libfile_58a97722257881918c56929289fdaf95",
+            "sha256": "943d89fc7f5b332b9dce5dbf98609ef898519b32e1b0819fd802fea144858fd0"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b27d0e915ed6f0fc06ccc6c",
+        "6b27d0e6e1125a231dd028ad",
+        "6b27d0ed7d05501a253c4330"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b27d1028853afb10b3165d6",
+      "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-24T07:30:00.000Z",
+      "label": "Weihnachtsgruß an Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-20",
+      "review_note": "Each original checked against seq-109.1 and seq-110.1: integrated readable ivory serif, full-bleed editorial photography, no tables, logos or people. Checked German text, subject, order, and format. No issuer badge. Official insurance conditions/organizer checked where applicable.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "24-heiligabend.jpg",
+            "library_file_id": "libfile_c01514e0b18c8191a3cf736c61f37c6d",
+            "sha256": "c94853526a6aecf2922f956587824cbcd2c774ce07277198bc788a6958d8a1b4"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b27d0d53bc763acbf484537"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b27d104425e7504c4a6a41f",
+      "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-27T07:30:00.000Z",
+      "label": "Winterdorf: Klinge & Co. an der Eisarena",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-20",
+      "review_note": "Each original checked against seq-109.1 and seq-110.1: integrated readable ivory serif, full-bleed editorial photography, no tables, logos or people. Checked German text, subject, order, and format. No issuer badge. Official insurance conditions/organizer checked where applicable.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [
+        "https://stadtwerke-doebeln.de/eisbahn-kommt-zurueck/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "27-eisarena.jpg",
+            "library_file_id": "libfile_88a0fcab3b8481918a7dc1fa97d573b7",
+            "sha256": "c0e2abc5021d2abbcea62e9aac174e74fc328d28057a19a0d98036cf6edf4066"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b27d0db4068b6b35bd3d057"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b27d108c7a6e541bd37b0cd",
+      "buffer_scheduling_type": "automatic"
     }
   ]
 }
