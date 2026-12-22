@@ -63,6 +63,29 @@ def verify(row,manifest,commit):
                 time.sleep(4)
         urls.append(url)
     return urls
+def booking_id(row):
+    native, external = row.get("buffer_id"), row.get("buffer_post_id")
+    if native and external and native != external:
+        raise RuntimeError("Widersprüchliche Buffer-IDs: " + row["label"])
+    return native or external
+
+def matches_receipt(row, post, blocked):
+    """Recognize an existing reviewed booking only. Never authorize a new upload."""
+    pid = row.get("buffer_post_id")
+    if not pid or pid in blocked or pid != post.get("id") or not post.get("dueAt"):
+        return False
+    if row.get("review_status") != "verified" or not all(row.get(k) for k in ("reviewed_at","review_note","rights")):
+        return False
+    if row.get("review_authority") != "master_2026_11_28_operational" and not (
+        row.get("review_authority") == "explicit_user" and row.get("user_visual_approval") is True
+    ):
+        return False
+    ids = row.get("buffer_asset_ids") or []
+    return (bool(ids) and all(ids) and len(ids) == row.get("expected_assets")
+            and ids == [a.get("id") for a in post.get("assets") or []]
+            and (post.get("text") or "") == (row.get("caption") or "")
+            and abs((parse(post["dueAt"]) - parse(row["due_at"])).total_seconds()) <= 120)
+
 def main():
     if os.getenv("GITHUB_REPOSITORY")!=REPO:raise RuntimeError("Falsches Repository")
     plan=json.loads(READY.read_text(encoding="utf8"))
@@ -75,7 +98,13 @@ def main():
     active=sum(p.get("status") in ACTIVE for p in posts)
     blocked=set(manifest.get("rejected_buffer_ids",[]))
     allowed=manifest.get("grandfathered_separately_approved_posts",{})
-    if any(p["id"] in blocked or p["id"] not in allowed for p in posts if p.get("status") in ACTIVE):
+    receipts = {booking_id(r): r for r in plan["slots"] if r.get("buffer_post_id")}
+    def recognized(p):
+        pid = p["id"]
+        if pid in receipts:
+            return matches_receipt(receipts[pid], p, blocked)
+        return pid not in blocked and pid in allowed
+    if any(not recognized(p) for p in posts if p.get("status") in ACTIVE):
         raise RuntimeError("Aktive unbekannte/abgelehnte Queue-Einträge; zuerst aufklären")
     slots=sorted(plan["slots"],key=lambda x:parse(x["due_at"]))
     if len({parse(x["due_at"]) for x in slots})!=len(slots):raise RuntimeError("Doppelte Kalenderslots")
@@ -85,9 +114,9 @@ def main():
         d=parse(row["due_at"])
         if d<=now or d>now+HORIZON:continue
         existing=[p for p in posts if p.get("dueAt") and abs((parse(p["dueAt"])-d).total_seconds())<=120 and p.get("status") in ACTIVE|{"sent","error","failed"}]
-        if row.get("buffer_id"):
-            p=next((p for p in posts if p["id"]==row["buffer_id"]),None)
-            if p and p["id"] in allowed and p["id"] not in blocked and p in existing and p.get("status") in ACTIVE|{"sent"}:
+        if booking_id(row):
+            p=next((p for p in posts if p["id"]==booking_id(row)),None)
+            if p and recognized(p) and p in existing and p.get("status") in ACTIVE|{"sent"}:
                 note("MASTER BEREITS GEBUCHT: "+row["label"]+" "+p["id"]+" "+p["status"]);continue
             errors.append(row["label"]+" vorhandene ID fehlt/fehlerhaft – erst Zustand klären");continue
         if row.get("review_status")!="verified":
