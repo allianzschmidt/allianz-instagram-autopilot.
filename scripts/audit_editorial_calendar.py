@@ -6,6 +6,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from autopilot import get_channel,posts_from_buffer,note
+from master_publish import booking_id, matches_receipt
 from premium_publish import items,PLAN
 from visual_quality_gate import load_manifest
 
@@ -57,7 +58,7 @@ def audit():
         dt=parse(instant)
         events[dt]={"due":dt,"label":label,"caption":None,"expected_id":post_id}
     for dt,row in by_slot.items():
-        events[dt]={"due":dt,"label":row["label"],"caption":row.get("caption"),"expected_id":row.get("buffer_id"),"ready":row}
+        events[dt]={"due":dt,"label":row["label"],"caption":row.get("caption"),"expected_id":booking_id(row),"ready":row}
     old_stop=PLAN.get("premium_visuals_explicitly_reapproved") is not True
     active=[p for p in posts if p.get("status") in ACTIVE]
     note("INSTAGRAM: "+ch["name"]+" UTC: "+now.isoformat()+" | Buffer-Einträge: "+str(len(posts))+" | aktive Queue: "+str(len(active)))
@@ -84,6 +85,7 @@ def audit():
             except ValueError:continue
             if not d or abs((d-dt).total_seconds())>120 or p["id"] in blocked:continue
             if item.get("expected_id") and p["id"]!=item["expected_id"]:continue
+            if row.get("buffer_post_id") and not matches_receipt(row,p,blocked):continue
             if not item.get("expected_id"):
                 if p["id"] not in allowed:continue
                 if not item.get("caption") or p.get("text")!=item["caption"]:continue
