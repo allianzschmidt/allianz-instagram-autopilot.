@@ -3082,6 +3082,37 @@
       "buffer_scheduling_type": "automatic"
     },
     {
+      "due_at": "2026-12-22T19:15:00.000Z",
+      "label": "Altersvorsorge – 10 Jahre später beginnen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Rendered original visually compared with seq-109.1 and seq-110.1: legible integrated ivory/gold serif, full-bleed hourglass editorial photo, no table or boxes, no people, no logos. All example assumptions and no-guarantee caveat visible. Math: effective annual 6%, monthly rate (1.06)^(1/12)-1, 100 EUR deposits at month end, 42 versus 32 years; balances 216885.94 and 112035.54; difference 104850.39, rounded. No product performance promise, excludes return variability, costs and taxes.",
+      "rights": "Eigenes KI-Symbolmotiv, keine externen Fotos oder Logos",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "22-vorsorge-startzeitpunkt.jpg",
+            "library_file_id": "libfile_08d4ca9435b881918c1d500093a9ea66",
+            "sha256": "9e678bee9f591e8f43dc42d7cd2ca7f7a1db8170756324f81809e0865ad90678"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2a685e60c2355c097ed56f"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2a686c25c10d342ee91d5c",
+      "buffer_scheduling_type": "automatic"
+    },
+    {
       "due_at": "2026-12-23T17:30:00.000Z",
       "label": "Privat-Haftpflicht: Geliehene Bohrmaschine beschädigt",
       "kind": "carousel",
