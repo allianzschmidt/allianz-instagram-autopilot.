@@ -89,7 +89,7 @@ def posts_from_buffer(org_id, channel_id, with_metrics=False):
     posts, cursor = [], None
     for _ in range(8):
         after = ",after:" + json.dumps(cursor) if cursor else ""
-        fields = "id text status dueAt" + (" metrics {type name value unit} metricsUpdatedAt" if with_metrics else "")
+        fields = "id text status dueAt assets {id}" + (" metrics {type name value unit} metricsUpdatedAt" if with_metrics else "")
         gql = (
             "query { posts(first:100" + after + ",input:{organizationId:" + json.dumps(org_id)
             + ",filter:{channelIds:[" + json.dumps(channel_id) + "]}})"
