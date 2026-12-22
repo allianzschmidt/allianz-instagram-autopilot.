@@ -3113,6 +3113,41 @@
       "buffer_scheduling_type": "automatic"
     },
     {
+      "due_at": "2026-12-23T07:30:00.000Z",
+      "label": "Kostenlos parken in Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://doebeln.de/aktuell/162-doebelner-weihnachtsmarkt-vom-11-bis-13-dezember-2026"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "23-0830-Parken.jpg",
+            "library_file_id": "libfile_a0180bea70d88191a6fc496b6aedfc53",
+            "sha256": "a074ebad447eab98b239f66465822f3ab2287e6417ff6c81de74ab0e39ab5bf2"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0abd8fc4154ec306d87"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af0cfc966e5f43ce47bf6",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
       "due_at": "2026-12-23T17:30:00.000Z",
       "label": "Privat-Haftpflicht: Geliehene Bohrmaschine beschädigt",
       "kind": "carousel",
@@ -3159,6 +3194,39 @@
       "buffer_scheduling_type": "automatic"
     },
     {
+      "due_at": "2026-12-23T19:15:00.000Z",
+      "label": "Pannennummer vor der Reise",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "23-2015-Reise.jpg",
+            "library_file_id": "libfile_e5aa1491974c819188a8cecd133fe7cb",
+            "sha256": "18524a6ded8af2272b08c6fc0e365199410d81db8123474ef62d0b7726329de0"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0b702337ed9cf169d86"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af0f8a30292cd83250d2c",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
       "due_at": "2026-12-24T07:30:00.000Z",
       "label": "Weihnachtsgruß an Döbeln",
       "kind": "story",
@@ -3188,6 +3256,235 @@
       "buffer_status": "scheduled",
       "buffer_post_id": "6b27d104425e7504c4a6a41f",
       "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-24T11:30:00.000Z",
+      "label": "Heiligabend in Döbeln",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "Wenn der Tisch längst abgeräumt ist und trotzdem alle sitzen bleiben, ist für uns Weihnachten.\n\nWir wünschen euch in Döbeln und Umgebung einen schönen Heiligabend. Und allen, die heute Dienst haben, wünschen wir einen ruhigen Abend und Zeit zum Nachfeiern.\n\nEuer Team der Allianz Agentur Schmidt\n#Döbeln #Heiligabend #Mittelsachsen",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "24-1230-Feed-Heiligabend.jpg",
+            "library_file_id": "libfile_04f367c6deb4819183e4529be7b01cae",
+            "sha256": "b351968ca9bf7ea35744431ee64dc9146813a2ce98e92d8645592de23a8a3e71"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0bed8fc4154ec306d9e"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af0fbe4cc67a486c13aab",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-24T19:15:00.000Z",
+      "label": "Erinnerungsspiel am Familientisch",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "24-2015-Spiel.jpg",
+            "library_file_id": "libfile_8aac8a477978819194f7d453fa03aa18",
+            "sha256": "5827eda910b65aba4283bfd883319bb4d7a20fef859b84f0773b09d9d7e2a0d4"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0baf2d93bcd69018457"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af0fe26d3a0dbe5413c88",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-25T07:30:00.000Z",
+      "label": "Familienrezept für Stollen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "25-0830-Stollen.jpg",
+            "library_file_id": "libfile_fd68ee1395288191b5bfbf3d2371b1bb",
+            "sha256": "365e7ba39bd6d311924ba728d485168323bc636d71f72cacefe97e8b8ef62174"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0cba5ba76874b6a23d4"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af1020e2d6912ecac84df",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-25T17:30:00.000Z",
+      "label": "Familienfoto nachstellen",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "Wer saß damals auf der Sofalehne? Und wer hat genau im falschen Moment geblinzelt?\n\nSucht heute ein altes Weihnachtsfoto heraus und stellt es nach. Gleiche Plätze, gleicher Gesichtsausdruck, ein paar Jahre später. Am schönsten ist der direkte Vergleich. Schickt beide Fotos auch denen, die heute fehlen.\n\nWelches Jahr würdet ihr gern noch einmal nachstellen?\n#Döbeln #Familienzeit #Weihnachten",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "25-1830-Feed-Festtage.jpg",
+            "library_file_id": "libfile_701594451038819188171a8ce3d2ad27",
+            "sha256": "6d7fcf880c03dc47643ce72a3afec27e01c40b69c5148aa4de12fafbaeb94fd0"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0c502337ed9cf169d93"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af104a7f3c1758594cdd7",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-25T19:15:00.000Z",
+      "label": "Seriennummer der Kamera",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Automatische Buchung per get_post mit Bild, Termin, Kanal und Text bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "25-2015-Kamera.jpg",
+            "library_file_id": "libfile_f0db6621663c81919ead027677703e01",
+            "sha256": "0d9dd6dcaac8c2c332d8f6cc8fab5b60c39926bf601e761e474ab81b7cb58cfc"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0c29799ba0187ccee4c"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b2af10826d3a0dbe54140b3",
+      "buffer_verified_at": "2026-12-22",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-26T07:30:00.000Z",
+      "label": "Spaziergang durch Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "26-0830-Spaziergang.jpg",
+            "library_file_id": "libfile_0ff2075683c88191b8b0f832b5bc9081",
+            "sha256": "d56a872b05db9efc6f73b32563a74034bb3bfabccfa83785e27df21b527022a7"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0d99799ba0187ccee69"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-26T19:15:00.000Z",
+      "label": "Fahrradpass anlegen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://www.polizei-beratung.de/fileadmin/Medien/025-FB-Raeder-richtig-sichern.pdf"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "26-2015-Fahrrad.jpg",
+            "library_file_id": "libfile_d2c4ca1fca048191a48fe53a8ad1e433",
+            "sha256": "5d85fbde7fd637e171693b1db1d97d613e36816b1d791eaea31f837be167ce84"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0d6084b6bffa11d5ce3"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
     },
     {
       "due_at": "2026-12-27T07:30:00.000Z",
@@ -3221,6 +3518,234 @@
       "buffer_status": "scheduled",
       "buffer_post_id": "6b27d108c7a6e541bd37b0cd",
       "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-27T10:00:00.000Z",
+      "label": "Wohnzimmer zum Neuwert",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://www.allianz.de/content/dam/onemarketing/azde/azd/pdfs/recht-und-eigentum/hausratversicherung/mietwohnung/hausrat-wertmittlungsbogen.pdf",
+        "https://deutschlands-experten.de/methodik/",
+        "Urkunde-2026-allianz-generalvertretung-ralf-schmidt.pdf (12.12.2026)"
+      ],
+      "caption": "Das Sofa fällt dir sofort ein. Aber was ist mit den Vorhängen, den Büchern und dem Geschirr im Schrank?\n\nEin fiktives Wohnzimmer, gerechnet mit heutigen Neupreisen für gleichwertige Sachen\n• Sofa und Sessel 2.100 €\n• Schränke und Tisch 1.400 €\n• Fernseher und Lautsprecher 1.100 €\n• Teppich, Vorhänge und Lampen 650 €\n• Bücher und Geschirr 450 €\n\nZusammen sind das 5.700 € für einen Raum. Geh bei deiner eigenen Liste auch Schubladen und Schränke durch. Wenn du wissen möchtest, wie die Summe zu deiner Hausratversicherung passt, erreichst du uns über den Kontakt im Profil.\n\nAllianz Generalvertretung Ralf Schmidt · Platz 1 in Döbeln in der Kategorie Versicherungsagentur laut Jahresrangliste 2026 von deutschlands-experten.de, Stand 12.12.2026.\n#Döbeln #Hausrat #Mittelsachsen",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "27-1100-Feed-Hausrat.jpg",
+            "library_file_id": "libfile_2d94782581f88191b5191dc6f8bc98a6",
+            "sha256": "787effe66a95c6c0f7bb1b8ccec0899cb1bf555a56127c60e2beb98906eedda8"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0d2a5ba76874b6a23db"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-27T19:15:00.000Z",
+      "label": "Schlüssel bei der Wohnungsübergabe",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "27-2015-Schluessel.jpg",
+            "library_file_id": "libfile_10ea250b02508191849a1a1e7fe08486",
+            "sha256": "e24c901dadfc9f291b1f723371cb24d425030485320705e96788568c074f4500"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0e439293001c162edde"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-28T07:30:00.000Z",
+      "label": "Schaden unter der Spüle dokumentieren",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "28-0830-Wasser.jpg",
+            "library_file_id": "libfile_fe4a76f35c048191bd84b1ec86359c0e",
+            "sha256": "ef9043d7ff754014bc82693ad5ff4bbaff17249e09ba9c9d46619b89700817fc"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0e139293001c162edd9"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-28T17:30:00.000Z",
+      "label": "Backstube – laufende Kosten bei Stillstand",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://deutschlands-experten.de/methodik/",
+        "Urkunde-2026-allianz-generalvertretung-ralf-schmidt.pdf (12.12.2026)"
+      ],
+      "caption": "Die Backstube bleibt drei Tage zu. Die Miete läuft weiter. Was bedeutet das für den Betrieb?\n\nFiktives Beispiel für einen Monat mit 30 Tagen\n• Miete 1.800 €\n• Laufende Personalkosten 6.000 €\n• Leasing 600 €\n\nDas sind 8.400 € im Monat. Auf drei Kalendertage entfallen rechnerisch 840 €. Das ist nur der Anteil dieser laufenden Kosten. Für den tatsächlichen Ausfallschaden fehlen unter anderem Angaben zum entgangenen Gewinn und zu eingesparten Kosten.\n\nWelche Maschine könnte euren Betrieb lahmlegen? Haltet fest, wie schnell Ersatz verfügbar wäre und welche Ausgaben in dieser Zeit bleiben. Damit lässt sich im Gespräch gezielt prüfen, welche Ausfälle euer Vertrag erfasst.\n\nAllianz Generalvertretung Ralf Schmidt · Platz 1 in Döbeln in der Kategorie Versicherungsagentur laut Jahresrangliste 2026 von deutschlands-experten.de, Stand 12.12.2026.\n#Döbeln #Handwerk #Betriebsunterbrechung",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "28-1830-Feed-Backstube.jpg",
+            "library_file_id": "libfile_f71e082be3d08191a056894b1695a11a",
+            "sha256": "51fc96ffeb009c96336344af3c5d626372aa413d1fa1853e586149472ac0758c"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0dda5ba76874b6a23e8"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-28T19:15:00.000Z",
+      "label": "Unterlagen für eine Vertrauensperson",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "28-2015-Unterlagen.jpg",
+            "library_file_id": "libfile_1bd8a670ec648191b6facdf3370cc079",
+            "sha256": "ff76cafd65a390812a675fcf34e04095d40e367d3e39101033e6c976ead38a6f"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0ef9799ba0187ccee85"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-29T07:30:00.000Z",
+      "label": "Stadtmuseum und Turmaussicht Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://www.doebeln.de/aktuell/geaenderte-oeffnungszeiten-der-stadtverwaltung"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "29-0830-Museum.jpg",
+            "library_file_id": "libfile_d78dd7595e608191922bd091020d0f69",
+            "sha256": "68997492eb1e793714e22f4f4bc1190bf68097a191b0b58f0fbfa5f6a34ed112"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0ec39293001c162ede9"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-29T19:15:00.000Z",
+      "label": "Jahresfahrleistung prüfen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-22",
+      "review_note": "Sichtprüfung am gerenderten Motiv, Text und Footer geprüft. SHA-256 und Buffer-Format abgeglichen. Reserve für chronologisches Nachfüllen bei freier Kapazität. Vor Buchung Termin und Medien-ID in Buffer erneut abgleichen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarischen Ortsaufnahmen.",
+      "sources": [
+        "https://www.allianz.de/service/kilometerstandsmeldung/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "29-2015-Kilometer.jpg",
+            "library_file_id": "libfile_16275c491bec8191bdbf30199b651f19",
+            "sha256": "f8a84632a028db5156490d4dd7e8d569c006a0d0dbfd1563ddaacfc893aff31b"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b2af0e8a5ba76874b6a23f2"
+      ],
+      "buffer_status": "ready",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
     }
   ]
 }
