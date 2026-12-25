@@ -1,0 +1,20 @@
+name: Buchungsbelege prüfen (ohne Veröffentlichung)
+on:
+  push:
+    paths:
+      - 'scripts/master_publish.py'
+      - 'scripts/audit_visual_integrity.py'
+      - 'tests/test_booking_receipts.py'
+      - '.github/workflows/test-booking-receipts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  receipts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests -p test_booking_receipts.py -v
