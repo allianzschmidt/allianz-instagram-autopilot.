@@ -3693,9 +3693,10 @@
       "buffer_asset_ids": [
         "6b2d8ce82b8b9c73faa2fddd"
       ],
-      "buffer_status": "ready",
+      "buffer_status": "scheduled",
       "buffer_scheduling_type": "automatic",
-      "is_ai_generated": true
+      "is_ai_generated": true,
+      "buffer_post_id": "6b2ecc316a8dfd2bf7ea134e"
     },
     {
       "due_at": "2026-12-29T07:30:00.000Z",
@@ -3734,9 +3735,10 @@
       "buffer_asset_ids": [
         "6b2d8ceab82bb738b65ed812"
       ],
-      "buffer_status": "ready",
+      "buffer_status": "scheduled",
       "buffer_scheduling_type": "automatic",
-      "is_ai_generated": true
+      "is_ai_generated": true,
+      "buffer_post_id": "6b2ecc331190b2fe84b9fad6"
     },
     {
       "due_at": "2026-12-29T19:15:00.000Z",
@@ -3775,9 +3777,10 @@
       "buffer_asset_ids": [
         "6b2d8ce38797829508a83b70"
       ],
-      "buffer_status": "ready",
+      "buffer_status": "scheduled",
       "buffer_scheduling_type": "automatic",
-      "is_ai_generated": true
+      "is_ai_generated": true,
+      "buffer_post_id": "6b2ecc369150bd720a61ccb3"
     }
   ]
 }
