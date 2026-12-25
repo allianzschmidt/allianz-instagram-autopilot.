@@ -1,5 +1,6 @@
 """Offline regression checks. No Buffer connection and no publishing."""
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 import sys
 import unittest
@@ -8,7 +9,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import master_publish as publisher
 import audit_visual_integrity as audit
-from audit_editorial_calendar import has_ready_media
+from audit_editorial_calendar import has_ready_media, upcoming_gap
 
 class BookingTests(unittest.TestCase):
     def setUp(self):
@@ -30,6 +31,12 @@ class BookingTests(unittest.TestCase):
             self.assertFalse(valid(dict(self.post, **change)))
         with self.assertRaises(RuntimeError):
             publisher.receipt_index({"slots": [self.row, self.row]})
+
+    def test_missing_day_escalation(self):
+        day = datetime(2026, 12, 30).date()
+        self.assertTrue(upcoming_gap(day, datetime(2026, 12, 28, 7, 29, tzinfo=timezone.utc)))
+        self.assertFalse(upcoming_gap(day, datetime(2026, 12, 28, 7, 30, tzinfo=timezone.utc)))
+        self.assertFalse(upcoming_gap(day, datetime(2026, 12, 30, 8, 0, tzinfo=timezone.utc)))
 
     def test_real_plan(self):
         plan = json.loads(publisher.READY.read_text(encoding="utf8"))

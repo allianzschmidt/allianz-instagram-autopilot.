@@ -41,6 +41,11 @@ def has_ready_media(row,manifest):
         if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest()!=a.get("sha256"):return False
     return True
 
+def upcoming_gap(day, now):
+    # First regular Story is due at 08:30 Berlin time. Keep two full days to react.
+    first = datetime(day.year, day.month, day.day, 8, 30, tzinfo=BERLIN)
+    return first > now + timedelta(hours=48)
+
 def audit():
     now=datetime.now(timezone.utc)
     today=now.astimezone(BERLIN).date()
@@ -74,7 +79,7 @@ def audit():
                 note("VERGANGEN: "+d.astimezone(BERLIN).isoformat()+" | sent | "+p["id"]+" | "+(p.get("text") or "")[:100].replace("\n"," "))
             elif p.get("status") in {"error","failed"}:history["error"]+=1
     note("LETZTE 7 TAGE Buffer: "+str(dict(history))+" (sent ist kein unabhängiger Instagram-Permalink)")
-    errors=[];counts=Counter();covered=set()
+    warnings=[];errors=[];counts=Counter();covered=set()
     for dt,item in sorted(events.items()):
         day=dt.astimezone(BERLIN).date()
         if day<today-timedelta(days=1) or day>=end:continue
@@ -109,11 +114,20 @@ def audit():
     for offset in range(7):
         day=today+timedelta(days=offset)
         if not any(d.astimezone(BERLIN).date()==day for d in events):
-            errors.append(str(day)+" KEIN REDAKTIONSKALENDER")
+            message = str(day)+" KEIN REDAKTIONSKALENDER"
+            if upcoming_gap(day, now):
+                warnings.append(message)
+                print("::warning title=Redaktionsplan ergänzen::"+message)
+                note("**Offener Produktionstag** "+message+" – ab 48 Stunden vor der Morgenstory kritisch.")
+            else:
+                errors.append(message)
         if day not in covered:note("TAG OHNE BESTAETIGTE BUCHUNG: "+str(day))
     note("7-TAGE-STATUS: "+str(dict(counts)))
     if not counts:errors.append("Kein einziger Kalenderslot geprüft")
     for e in errors:note("!!! LIVE-PLAN-LUECKE: "+e)
     if errors:raise SystemExit(1)
+    if warnings:
+        note("**Sieben-Tage-Vorrat unvollständig.** Offene Tage: "+str(len(warnings))+". Alle vorhandenen Termine geprüft.")
+        return
     note("LIVE-KALENDER: alle geprüften Slots sind gebucht/gesendet oder mit geprüftem Medienvorrat abgedeckt.")
 if __name__=="__main__":audit()

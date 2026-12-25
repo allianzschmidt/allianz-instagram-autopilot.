@@ -1,5 +1,11 @@
 name: Live-Kontrolle aller geplanten Instagram-Beiträge
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/audit_editorial_calendar.py'
+      - 'scripts/audit_visual_integrity.py'
+      - 'scripts/master_publish.py'
   schedule:
     - cron: '15 20 * * *'
   workflow_dispatch:
