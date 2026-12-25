@@ -86,6 +86,22 @@ def matches_receipt(row, post, blocked):
             and (post.get("text") or "") == (row.get("caption") or "")
             and abs((parse(post["dueAt"]) - parse(row["due_at"])).total_seconds()) <= 120)
 
+def receipt_index(plan):
+    receipts = {}
+    for row in plan["slots"]:
+        if row.get("buffer_post_id"):
+            pid = booking_id(row)
+            if pid in receipts:
+                raise RuntimeError("Doppelter Buchungsbeleg: " + pid)
+            receipts[pid] = row
+    return receipts
+
+def recognized_post(post, receipts, allowed, blocked):
+    pid = post["id"]
+    if pid in receipts:
+        return matches_receipt(receipts[pid], post, blocked)
+    return pid not in blocked and pid in allowed
+
 def main():
     if os.getenv("GITHUB_REPOSITORY")!=REPO:raise RuntimeError("Falsches Repository")
     plan=json.loads(READY.read_text(encoding="utf8"))
@@ -98,12 +114,9 @@ def main():
     active=sum(p.get("status") in ACTIVE for p in posts)
     blocked=set(manifest.get("rejected_buffer_ids",[]))
     allowed=manifest.get("grandfathered_separately_approved_posts",{})
-    receipts = {booking_id(r): r for r in plan["slots"] if r.get("buffer_post_id")}
+    receipts = receipt_index(plan)
     def recognized(p):
-        pid = p["id"]
-        if pid in receipts:
-            return matches_receipt(receipts[pid], p, blocked)
-        return pid not in blocked and pid in allowed
+        return recognized_post(p, receipts, allowed, blocked)
     if any(not recognized(p) for p in posts if p.get("status") in ACTIVE):
         raise RuntimeError("Aktive unbekannte/abgelehnte Queue-Einträge; zuerst aufklären")
     slots=sorted(plan["slots"],key=lambda x:parse(x["due_at"]))
@@ -128,7 +141,7 @@ def main():
         try:
             urls=verify(row,manifest,commit)
             caption=row["caption"]
-            if not caption:raise RuntimeError("Eindeutiger Begleittext fehlt")
+            if not caption and row["kind"]!="story":raise RuntimeError("Eindeutiger Begleittext fehlt")
             # Re-read before create, do not retry ambiguous POST results.
             latest=posts_from_buffer(org["id"],ch["id"])
             if any(p.get("dueAt") and abs((parse(p["dueAt"])-d).total_seconds())<=120 and p.get("status") in ACTIVE|{"sent","error","failed"} for p in latest):
@@ -144,6 +157,10 @@ def main():
             p=result.get("post") if isinstance(result,dict) else None
             if not p or p.get("status") not in ACTIVE|{"sent"} or not p.get("dueAt") or abs((parse(p["dueAt"])-d).total_seconds())>120 or len(p.get("assets") or [])!=len(urls):
                 raise RuntimeError("Buchung nicht vollständig bestätigt; nicht blind erneut versuchen")
+            receipt = dict(row, buffer_post_id=p["id"], buffer_asset_ids=[a.get("id") for a in p["assets"]])
+            if not matches_receipt(receipt,p,blocked):
+                raise RuntimeError("Buffer-Beleg weicht ab; vor weiterer Buchung prüfen")
+            row.update(receipt)
             row["buffer_id"]=p["id"];row["buffer_status"]=p["status"];row["booked_at"]=datetime.now(timezone.utc).isoformat()
             manifest.setdefault("grandfathered_separately_approved_posts",{})[p["id"]]=row["label"]+" (Master: tatsächlich visuell geprüft)"
             manifest.setdefault("specific_campaign_publication_notes",{})[p["id"]]={"due_at_utc":row["due_at"],"buffer_status":p["status"],"review_authority":row["review_authority"],"user_visual_approval":row.get("user_visual_approval",False),"assets":row["assets"]}
