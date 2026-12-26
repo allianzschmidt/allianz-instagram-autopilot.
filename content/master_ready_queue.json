@@ -3781,6 +3781,113 @@
       "buffer_scheduling_type": "automatic",
       "is_ai_generated": true,
       "buffer_post_id": "6b2ecc369150bd720a61ccb3"
+    },
+    {
+      "due_at": "2026-12-30T07:30:00.000Z",
+      "label": "Bezugsrecht der Lebensversicherung prüfen",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-26",
+      "review_note": "Each original visually inspected against corrected Dec23 Originalstil references; consistent serif typography, navy-gold editorial photo, exact text, no Smart, no boxes/logos/people. Sources checked. For New Year concert, unidentifiable organ pipe close-up labeled Symbolmotiv, event to be rechecked before booking.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [
+        "https://www.allianz.de/vorsorge/risikolebensversicherung/anpassen/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "30-0830-Bezugsrecht.jpg",
+            "library_file_id": "libfile_53012b46dc788191ab2d4380cbc9adc0",
+            "sha256": "0d9881ca8c530bfae92ef5f1ee92cb03f826b737623afbaf61a371b3b7358c5c"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3018577a06cb8c39820524"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b301891b240e18b8715ceb8",
+      "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2026-12-30T17:30:00.000Z",
+      "label": "Silvesterschaden am Auto: Brand oder mutwillige Beschädigung",
+      "kind": "carousel",
+      "expected_assets": 2,
+      "actual_assets": 2,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-26",
+      "review_note": "Each original visually inspected against corrected Dec23 Originalstil references; consistent serif typography, navy-gold editorial photo, exact text, no Smart, no boxes/logos/people. Sources checked. For New Year concert, unidentifiable organ pipe close-up labeled Symbolmotiv, event to be rechecked before booking.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [
+        "https://www.allianz.de/vorsorge/unfallversicherung/silvesterunfall/",
+        "https://www.allianz.de/auto/kfz-versicherung/vandalismus-auto/"
+      ],
+      "caption": "Zwei Autos, zwei Schäden nach Silvester. Der Verursacher ist unbekannt. Fiktive Beispiele:\n\n1. Am ersten Wagen entsteht durch einen Brand ein Reparaturschaden von 1.800 €. Für versicherte Schäden durch Brand oder Explosion kommt die Teilkasko in Betracht.\n2. Beim zweiten Wagen wird der Außenspiegel mutwillig abgetreten. Die Reparatur kostet 450 €. Bei solchen Vandalismusschäden kann die Vollkasko greifen. Selbstbeteiligung und mögliche Rückstufung können dabei entscheidend sein.\n\nDie Beträge sind Beispiele für Reparaturkosten, keine Leistungszusagen. Maßgeblich sind die Schadenursache, die Gesamtumstände und dein Vertrag. Wenn du einen Schaden entdeckst: dokumentiere ihn, informiere bei mutwilliger Beschädigung die Polizei und melde dich bei deiner Versicherung.\n\n#Döbeln #Mittelsachsen #KfzVersicherung #Silvester",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "30-1830-Silvester-Kfz-01.jpg",
+            "library_file_id": "libfile_d730dca32c7881919bf35bb520e9921d",
+            "sha256": "4e6e6c27e914c2ef6b2ae4df9300e4057d32aaf9175d9fe6c9d96dd62d88efa0"
+          },
+          {
+            "file_name": "30-1830-Silvester-Kfz-02.jpg",
+            "library_file_id": "libfile_ac7547b62e24819194090b8a430bc164",
+            "sha256": "4a6d158662a1ef58d0f0c3369564f60960719579c6af9eaa08ada72b3807eb3b"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b30185c1f019993af98059e",
+        "6b30185a1f019993af98059d"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b301898b240e18b8715d1a0",
+      "buffer_scheduling_type": "automatic"
+    },
+    {
+      "due_at": "2027-01-01T07:30:00.000Z",
+      "label": "Orgelkonzert zum Neuen Jahr in Döbeln",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-26",
+      "review_note": "Each original visually inspected against corrected Dec23 Originalstil references; consistent serif typography, navy-gold editorial photo, exact text, no Smart, no boxes/logos/people. Sources checked. For New Year concert, unidentifiable organ pipe close-up labeled Symbolmotiv, event to be rechecked before booking.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
+      "sources": [
+        "https://www.doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4279/-/orgelkonzert-zum-neuen-jahr-in-der-nicolaikirche",
+        "https://kirchgemeinde-doebelner-region.de/Gottesdienst-Kalender%3A%3A55"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "01-0830-Orgelkonzert.jpg",
+            "library_file_id": "libfile_0da38234a8948191b1ff742b22508856",
+            "sha256": "6a1d5f2aebbf9a47b5507557a1d342ff5041661a0804b9cd6340d0a9932773dd"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b301861c070b81a60d49fd1"
+      ],
+      "buffer_status": "ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     }
   ]
 }
