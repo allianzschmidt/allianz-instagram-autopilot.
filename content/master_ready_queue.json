@@ -3856,6 +3856,109 @@
       "buffer_scheduling_type": "automatic"
     },
     {
+      "due_at": "2026-12-30T19:15:00.000Z",
+      "label": "Frostschutz am Außenwasserhahn",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-28",
+      "review_note": "Neu generiert im Originalstil (Referenzen seq-109.1/110.1 und Originalstil 26-2015/27-1100 geöffnet). Endgültiges JPEG persönlich visuell geprüft: Schrift, Orthografie, Sicherheitsränder, fotografisches Motiv, Logo-frei, kein Smart. Quelle redaktionell geprüft. Automatische Buffer-Buchung und Einzelreadback stimmen überein.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.allianz.de/recht-und-eigentum/hausratversicherung/wasserschaden/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "30-2015-Frost.jpg",
+            "library_file_id": "libfile_e8e4c803c988819180f2539f12092df1",
+            "sha256": "c45225ec522520ee845bbf59183724a1dae2637cbfc3b19da444559e9df18177"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3295dbb9f28b2a71438bcb"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b3295f4fc98c371423b57f7",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-31T07:30:00.000Z",
+      "label": "Zählerstand zum Jahresende dokumentieren",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-28",
+      "review_note": "Neu generiert im Originalstil (Referenzen seq-109.1/110.1 und Originalstil 26-2015/27-1100 geöffnet). Endgültiges JPEG persönlich visuell geprüft: Schrift, Orthografie, Sicherheitsränder, fotografisches Motiv, Logo-frei, kein Smart. Quelle redaktionell geprüft. Automatische Buffer-Buchung und Einzelreadback stimmen überein.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://stadtwerke-doebeln.de/kundenportal/",
+        "https://stadtwerke-doebeln.de/zaehlerstand-digital-melden-preise-kassieren/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "31-0830-Zaehlerstand.jpg",
+            "library_file_id": "libfile_df1d7dba3f9c81919686eeb858c7cf9e",
+            "sha256": "b9e332e517561613bceef4ae5cdd44373b8b5b272b297a71883ca18f6187d5be"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3295deb9f28b2a71438bd6"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b3295f9308dc3a0c62fb5bc",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2026-12-31T19:15:00.000Z",
+      "label": "Danke für 2026 – Jahreswechsel",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-28",
+      "review_note": "Neu generiert im Originalstil (Referenzen seq-109.1/110.1 und Originalstil 26-2015/27-1100 geöffnet). Endgültiges JPEG persönlich visuell geprüft: Schrift, Orthografie, Sicherheitsränder, fotografisches Motiv, Logo-frei, kein Smart. Quelle redaktionell geprüft. Automatische Buffer-Buchung und Einzelreadback stimmen überein.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "Deutschsprachiger redaktioneller Jahreswechselgruß der Agentur"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "31-2015-Danke.jpg",
+            "library_file_id": "libfile_d518926d9cb48191a519a7c4f783bc4d",
+            "sha256": "833ff286934159906a7acec7a839be8eb8e36527ea8e0f1defbb4ef92b203a4d"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3295d8366ceb3c11b2c750"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b329601342c77b8813afb2b",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
       "due_at": "2027-01-01T07:30:00.000Z",
       "label": "Orgelkonzert zum Neuen Jahr in Döbeln",
       "kind": "story",
