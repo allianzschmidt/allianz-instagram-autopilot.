@@ -3866,7 +3866,7 @@
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-26",
-      "review_note": "Each original visually inspected against corrected Dec23 Originalstil references; consistent serif typography, navy-gold editorial photo, exact text, no Smart, no boxes/logos/people. Sources checked. For New Year concert, unidentifiable organ pipe close-up labeled Symbolmotiv, event to be rechecked before booking.",
+      "review_note": "Each original visually inspected against corrected Dec23 Originalstil references; consistent serif typography, navy-gold editorial photo, exact text, no Smart, no boxes/logos/people. Sources checked. For New Year concert, unidentifiable organ pipe close-up labeled Symbolmotiv, event to be rechecked before booking. On 2026-12-28 rechecked city and church calendar, booked exact original and verified Buffer readback.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial",
       "sources": [
         "https://www.doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4279/-/orgelkonzert-zum-neuen-jahr-in-der-nicolaikirche",
@@ -3885,9 +3885,10 @@
       "buffer_asset_ids": [
         "6b301861c070b81a60d49fd1"
       ],
-      "buffer_status": "ready",
-      "buffer_post_id": null,
-      "buffer_scheduling_type": null
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b3294849efd29bb47235713",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
     }
   ]
 }
