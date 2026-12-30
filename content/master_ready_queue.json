@@ -3992,6 +3992,212 @@
       "buffer_post_id": "6b3294849efd29bb47235713",
       "buffer_scheduling_type": "automatic",
       "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-01T19:15:00.000Z",
+      "label": "Berufseinstieg und BU-Rente",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Einzelreadback der automatischen Buffer-Buchung bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.allianz.de/vorsorge/berufsunfaehigkeitsversicherung/erhoehungsoptionen-dynamische-anpassung/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "01-2015-BU-Rente.jpg",
+            "library_file_id": "libfile_2729469d145081919ecddcd2d5490585",
+            "sha256": "1e18ef1d80c93baf26eb6a8fabe5d4b28a384177dec7d6cc587df8513588ffc9"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3502119f76bf9ccc532e12"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b35022d897ea29066810053",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-02T07:30:00.000Z",
+      "label": "Neue Samstagszeiten der Döbeln-Information",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Einzelreadback der automatischen Buffer-Buchung bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.doebeln.de/aktuell/geaenderte-oeffnungszeiten-der-stadtverwaltung",
+        "https://doebeln.de/tourismus-kultur-freizeit/doebeln-info"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "02-0830-DoebelnInfo.jpg",
+            "library_file_id": "libfile_cea9c6ffbc3c8191be677eb25b7d9f7a",
+            "sha256": "6b45875fd4fe970789dd24ba0542a30cd895f8997fcb4405035e167317daf245"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b35020e9f76bf9ccc532e0d"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b35022f6fcef7f14cf85cc4",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-02T19:15:00.000Z",
+      "label": "Skiurlaub – Bergung und Krankenrücktransport",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Einzelreadback der automatischen Buffer-Buchung bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.allianz.de/vorsorge/unfallversicherung/skiunfall/",
+        "https://www.allianz.de/reise-und-freizeit/auslandskrankenversicherung/eu-laender/"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "02-2015-Skiurlaub.jpg",
+            "library_file_id": "libfile_65005942a0a4819198d98fe82a7deda0",
+            "sha256": "13630205ca1fadeb1ea61c8da0bb0a04b6008f2b9abdce2417a65c676f919b24"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b35021ad4a4df948b03c472"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b3502316fcef7f14cf861f7",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-03T07:30:00.000Z",
+      "label": "Döbelner Stadtbibliothek – Rückgabebox ab Montag",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Einzelreadback der automatischen Buffer-Buchung bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.doebeln.de/aktuell/geaenderte-oeffnungszeiten-der-stadtverwaltung"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "03-0830-Buecherrueckgabe.jpg",
+            "library_file_id": "libfile_b68328f0d6408191bd3f3476c75b3c17",
+            "sha256": "f82743bd199c557ab25fb2ee062d001b417d66d90dcdffd1b5f60484fc1c5e82"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3502148a0d3d9003de5651"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b350233efeef029ca0cd926",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-03T10:00:00.000Z",
+      "label": "Sport- und Gesundheitsmesse am 9. Januar in Döbeln",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Einzelreadback der automatischen Buffer-Buchung bestätigt.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4288/-/messe-fit-und-gesund-ins-neue-jahr-2027"
+      ],
+      "caption": "Ein sportlicher Start ins neue Jahr in Döbeln: Am Samstag, 9. Januar, findet von 9 bis 12 Uhr die kostenfreie Sport- und Gesundheitsmesse von ML Sports und dem Physiotherapie & Rehazentrum statt. Die Stadtsporthalle am Lessing-Gymnasium (Straße des Friedens 9) wird zum Treffpunkt für Reha- und Gesundheitssport, Yoga, Fitness und Bewegungsangebote für Kinder. Für aktive Kursangebote und größere Gruppen bitte beim Veranstalter anmelden. Mehr Infos im Veranstaltungskalender der Stadt Döbeln. Wir wünschen allen viel Freude beim Entdecken! #Döbeln #Mittelsachsen #Sport #Gesundheit",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "03-1100-Feed-Sportmesse.jpg",
+            "library_file_id": "libfile_d49a722bc0388191bd96ba0cbc9c1515",
+            "sha256": "b78de1d6bbc31e9d75f657048fbc23661c1404640bf83189833ce8ad5f33c302"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b3502188a0d3d9003de565d"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b350236066df54c827ff6e6",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
+      "due_at": "2027-01-03T19:15:00.000Z",
+      "label": "Digitale Konten – Zwei-Faktor-Anmeldung",
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-30",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Geprüfte Reserve; noch nicht gebucht, freie Kapazität nach Liveabgleich nutzen.",
+      "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
+      "sources": [
+        "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Leitfaden-Kandidierende.pdf?__blob=publicationFile&v=7#page=14"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "03-2015-Konten.jpg",
+            "library_file_id": "libfile_8652475a48688191a96480c22f746afd",
+            "sha256": "46ad844c2920ca48720cd561b409a5ddfa7b12bee92bd0eb937aee528a40289e"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b35020c2a84d7a2711f102f"
+      ],
+      "buffer_status": "ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null,
+      "is_ai_generated": true
     }
   ]
 }
