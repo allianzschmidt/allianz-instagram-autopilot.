@@ -4230,6 +4230,77 @@
       "buffer_post_id": "6b36bf732d966fc1e36443cc",
       "buffer_scheduling_type": "automatic",
       "is_ai_generated": true
+    },
+    {
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-31",
+      "review_note": "Neu erzeugt mit Bildgenerator, tatsächliche Referenzen seq-109.1/110.1 sowie korrigierte Originalstil-Dateien vor Erstellung einzeln geöffnet. Finales JPEG nach Formatkonversion einzeln visuell geprüft: natürliche Fotografie bis zum Rand, große integrierte Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte, Footer, kein Logo, keine Personen, kein Smart. Quelle und Rechte geprüft. Automatische Buchung 31.12.2026 nach getrenntem Liveabgleich, unabhängiger Einzelreadback stimmt in Kanal, Zeit, Typ, Modus und Asset-ID überein.",
+      "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
+      "buffer_status": "scheduled",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true,
+      "due_at": "2027-01-04T17:30:00.000Z",
+      "label": "Zahnersatz ab 2027 – gesetzlicher Festzuschuss sinkt",
+      "kind": "post",
+      "sources": [
+        "https://www.g-ba.de/presse/pressemitteilungen-meldungen/1369/",
+        "https://www.g-ba.de/downloads/40-268-13265/2026-12-17_FZ-RL_Anpassung-Betraege_01-01-2027_TrG.pdf",
+        "https://recht.bund.de/bgbl/1/2026/228/VO.html"
+      ],
+      "caption": "Zum Jahreswechsel ändert sich der gesetzliche Festzuschuss für Zahnersatz: Ohne Bonus sinkt der Anteil an dem für die Regelversorgung festgesetzten Betrag von 60 auf 50 Prozent. Mit fünf Jahren nachgewiesener Vorsorge sind es 60 Prozent, mit zehn Jahren 65 Prozent. Das sind keine Prozentsätze der gesamten Zahnarztrechnung. Für vor dem 1. Januar 2027 bewilligte Festzuschüsse gilt weiterhin die bisherige Regelung; die Härtefallregelung bleibt bestehen. Tipp: Vorsorgebesuche im Bonusheft dokumentieren und den Heil- und Kostenplan vor Beginn mit der Krankenkasse besprechen. Quelle: Gemeinsamer Bundesausschuss, Meldung vom 18.12.2026; GKV-Beitragssatzstabilisierungsgesetz, BGBl. 2026 I Nr. 228. #Zahnersatz #Versicherungswissen #Döbeln",
+      "buffer_post_id": "6b36c0685871fb99d511fd0b",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "04-1830-Zahnersatz.jpg",
+            "library_file_id": "libfile_463d1a493658819191fbef1e0213bdac",
+            "sha256": "ac8115a688bdb32c967353a136edff9825e35fb15e4b36e2937adc4ec16799a4"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b36c03cea387a25d39da34b"
+      ]
+    },
+    {
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-31",
+      "review_note": "Neu erzeugt mit Bildgenerator, tatsächliche Referenzen seq-109.1/110.1 sowie korrigierte Originalstil-Dateien vor Erstellung einzeln geöffnet. Finales JPEG nach Formatkonversion einzeln visuell geprüft: natürliche Fotografie bis zum Rand, große integrierte Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte, Footer, kein Logo, keine Personen, kein Smart. Quelle und Rechte geprüft. Automatische Buchung 31.12.2026 nach getrenntem Liveabgleich, unabhängiger Einzelreadback stimmt in Kanal, Zeit, Typ, Modus und Asset-ID überein.",
+      "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
+      "buffer_status": "scheduled",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true,
+      "due_at": "2027-01-04T19:15:00.000Z",
+      "label": "Kleine Galerie Döbeln – Junge Kunst von hier",
+      "kind": "story",
+      "sources": [
+        "https://www.doebeln.de/component/jevents/eventdetail/4141/-/stadtmuseum-kleine-galerie-ausstellung-junge-kunst-von-hier?Itemid=101",
+        "https://www.doebeln.de/museum-kleine-galerie"
+      ],
+      "caption": "",
+      "buffer_post_id": "6b36c06ae2ea5b48367fb7b8",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "04-2015-Junge-Kunst.jpg",
+            "library_file_id": "libfile_0d66b0123d6c8191bf9adbd0f8ef89ce",
+            "sha256": "8c4425959f4a5ca9c2bcdbfa569a216493c341da3c784827c9af35819667d6dc"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b36c01e72f9a1108dffffda"
+      ]
     }
   ]
 }
