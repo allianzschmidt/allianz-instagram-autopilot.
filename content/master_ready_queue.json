@@ -3925,6 +3925,38 @@
       "is_ai_generated": true
     },
     {
+      "due_at": "2026-12-31T17:30:00.000Z",
+      "label": "Silvester – persönlicher Jahreswechselgruß 2027",
+      "kind": "post",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-31",
+      "review_note": "Zusatztermin auf Nutzerwunsch. JPEG auf Text, Format, Design und Ränder geprüft. Buffer-Einzelabruf bestätigt Feed, Zeit, Motiv und Text.",
+      "rights": "Eigenes KI-Symbolmotiv mit Wunderkerze, keine Ortsaufnahme.",
+      "sources": [],
+      "caption": "Döbeln, kommt gut ins neue Jahr! ✨\n\nManche von euch kennen wir schon seit vielen Jahren, andere haben wir 2026 zum ersten Mal bei uns in der Agentur begrüßt. Danke, dass ihr uns erzählt, was euch beschäftigt, was ihr vorhabt und wo ihr Unterstützung braucht.\n\nFür 2027 wünschen wir euch Gesundheit, Zeit mit euren Lieblingsmenschen und viele gute Nachrichten. Auf ein Wiedersehen im neuen Jahr!\n\nRalf Schmidt und das Team der Allianz Agentur Schmidt in Döbeln\n\n#Döbeln #Mittelsachsen #Silvester #GutenRutsch",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "31-1830-Silvester-2026.jpg",
+            "library_file_id": "libfile_749272fa795c8191b341f10ad830f72b",
+            "sha256": "6e274d3e96a2a822fffb2abce7afdcca74c9eb14a5aa822c5b37324e8148c1ad"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b364c0eb7bc0dfc3107428a"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b364c21066df54c820eda69",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true
+    },
+    {
       "due_at": "2026-12-31T19:15:00.000Z",
       "label": "Danke für 2026 – Jahreswechsel",
       "kind": "story",
