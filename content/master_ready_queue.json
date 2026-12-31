@@ -4208,7 +4208,7 @@
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-30",
-      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Geprüfte Reserve; noch nicht gebucht, freie Kapazität nach Liveabgleich nutzen.",
+      "review_note": "Neu erzeugt und mit seq-109.1/110.1 sowie korrigiertem 26-2015/27-1100 Originalstil visuell verglichen. Alle finalen JPEGs einzeln geöffnet: Text, Rechtschreibung, große Serifentypo, Vollfoto, Gold/Creme, Sicherheitsränder (Stories nach Korrektur), keine Logos, Personen oder Smart. Lokale Symbolmotive beschriftet, Quellen geprüft. Geprüfte Reserve; noch nicht gebucht, freie Kapazität nach Liveabgleich nutzen. Am 31.12.2026 21:47 CET automatisch gebucht und mit separatem Buffer-Readback von Kanal, Zeit, Storytyp, automatischem Modus, Asset-ID und Format bestätigt.",
       "rights": "Eigene KI-Symbolmotive ohne Fremdmaterial, keine dokumentarische Ortsaufnahme.",
       "sources": [
         "https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/Broschueren/Leitfaden-Kandidierende.pdf?__blob=publicationFile&v=7#page=14"
@@ -4226,9 +4226,9 @@
       "buffer_asset_ids": [
         "6b35020c2a84d7a2711f102f"
       ],
-      "buffer_status": "ready",
-      "buffer_post_id": null,
-      "buffer_scheduling_type": null,
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b36bf732d966fc1e36443cc",
+      "buffer_scheduling_type": "automatic",
       "is_ai_generated": true
     }
   ]
