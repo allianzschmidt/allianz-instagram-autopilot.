@@ -4239,6 +4239,42 @@
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2026-12-31",
+      "review_note": "Neu erzeugt mit Bildgenerator, tatsächliche Referenzen seq-109.1/110.1 sowie korrigierte Originalstil-Dateien vor Erstellung einzeln geöffnet. Finales JPEG nach Formatkonversion einzeln visuell geprüft: natürliche Fotografie bis zum Rand, große integrierte Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte, Footer, kein Logo, keine Personen, kein Smart. Quelle und Rechte geprüft. Automatische Buchung 31.12.2026 nach getrenntem Liveabgleich, unabhängiger Einzelreadback stimmt in Kanal, Zeit, Typ, Modus und Asset-ID überein. Ursprungsmotiv wegen zu tiefer Fußzeile neu generiert, endgültige Fassung mit Sicherheitsrand von rund 17 % unter der Fußzeile einzeln geprüft.",
+      "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
+      "buffer_status": "scheduled",
+      "buffer_scheduling_type": "automatic",
+      "is_ai_generated": true,
+      "due_at": "2027-01-04T07:30:00.000Z",
+      "label": "Glätte auf dem Arbeitsweg – gesetzlicher Wegeunfallschutz",
+      "kind": "story",
+      "sources": [
+        "https://aug.dguv.de/recht/ist-der-arbeitsweg-bei-schnee-oder-glaette-versichert/",
+        "https://www.dguv.de/de/versicherung/wegeunfaelle/index.jsp",
+        "https://publikationen.dguv.de/widgets/pdf/download/article/2942%2A1911.2022#page=103"
+      ],
+      "caption": "",
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "04-0830-Arbeitsweg.jpg",
+            "library_file_id": "libfile_18baa8a13e488191921fcdc0d819cb4e",
+            "sha256": "f20fbbd435153a1a0f3ede6710bbd9066e090629cfb017ca2c11bd0af22b931d"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b36c090d4a4df948b0710aa"
+      ],
+      "buffer_post_id": "6b36c09957624d7ef76516a6"
+    },
+    {
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2026-12-31",
       "review_note": "Neu erzeugt mit Bildgenerator, tatsächliche Referenzen seq-109.1/110.1 sowie korrigierte Originalstil-Dateien vor Erstellung einzeln geöffnet. Finales JPEG nach Formatkonversion einzeln visuell geprüft: natürliche Fotografie bis zum Rand, große integrierte Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte, Footer, kein Logo, keine Personen, kein Smart. Quelle und Rechte geprüft. Automatische Buchung 31.12.2026 nach getrenntem Liveabgleich, unabhängiger Einzelreadback stimmt in Kanal, Zeit, Typ, Modus und Asset-ID überein.",
       "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
       "buffer_status": "scheduled",
