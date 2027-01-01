@@ -4337,6 +4337,40 @@
       "buffer_asset_ids": [
         "6b36c01e72f9a1108dffffda"
       ]
+    },
+    {
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2027-01-01",
+      "review_note": "Neu erzeugt mit Bildgenerator, Referenzen seq-109.1/110.1 sowie korrigierter Originalstil vor Gestaltung einzeln geöffnet. Finales JPEG nach Bildkorrektur und Formatkonversion einzeln visuell geprüft: randfüllendes Foto, große Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte, Footer, kein Logo, keine Personen, kein Smart. Quellen geprüft. Automatische Buchung nach getrenntem Liveabgleich; unabhängiger Einzelreadback stimmt exakt in Kanal, Zeit, Typ, Modus und Asset-ID überein.",
+      "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
+      "caption": "",
+      "is_ai_generated": true,
+      "due_at": "2027-01-05T07:30:00.000Z",
+      "label": "Weihnachtsbaum entsorgen – drei Döbelner Sammelplätze",
+      "sources": [
+        "https://www.doebeln.de/aktuell/weihnachtsbaumentsorgung-2026"
+      ],
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "05-0830-Weihnachtsbaum.jpg",
+            "library_file_id": "libfile_66b76697845c8191bedce48832168822",
+            "sha256": "767fb7707cd59edce8d6aa165b0039f69de4a363bd489da559a2a77a5801823c"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b37663e4d8747557a1b5e02"
+      ],
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b37664c4ded4d9c91d7db20",
+      "buffer_scheduling_type": "automatic"
     }
   ]
 }
