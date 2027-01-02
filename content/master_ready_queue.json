@@ -4416,7 +4416,7 @@
       "review_authority": "master_2026_11_28_operational",
       "user_visual_approval": false,
       "reviewed_at": "2027-01-02",
-      "review_note": "Neu erzeugtes, inhaltlich unabhängiges Gewerbemotiv als Ersatz für den freien Termin. Referenzen seq-109.1/110.1 sowie Originalstil vor Gestaltung einzeln angesehen. Finale JPEG-Fassung nach Korrektur der Sicherheitsränder einzeln visuell geprüft: randfüllendes Foto, große Serifentypografie Gold/Creme, Lichtlinie, lesbare exakte Schrift, Footer, kein Logo, keine Personen, kein Smart. Fiktives Beispiel ohne Leistungszusage. Fachlicher Quellennachweis zu Neuwertprüfung einschließlich Waren und Vorräten. Abgelehnte Werbung für den Brambor-Fahrdienst gesperrt und nicht ersetzt durch eine ähnliche Werbung.",
+      "review_note": "Neu erzeugtes, inhaltlich unabhängiges Gewerbemotiv als Ersatz für den freien Termin. Referenzen seq-109.1/110.1 sowie Originalstil vor Gestaltung einzeln angesehen. Finale JPEG-Fassung nach Korrektur der Sicherheitsränder einzeln visuell geprüft: randfüllendes Foto, große Serifentypografie Gold/Creme, Lichtlinie, lesbare exakte Schrift, Footer, kein Logo, keine Personen, kein Smart. Fiktives Beispiel ohne Leistungszusage. Fachlicher Quellennachweis zu Neuwertprüfung einschließlich Waren und Vorräten. Abgelehnte Werbung für den Brambor-Fahrdienst gesperrt und nicht ersetzt durch eine ähnliche Werbung. Am 02.01.2027 16:20 CET automatisch gebucht; Einzelreadback stimmt exakt in Kanal, Zeit, Typ, Modus, Asset-ID und Format.",
       "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
       "caption": "",
       "is_ai_generated": true,
@@ -4437,9 +4437,9 @@
       "buffer_asset_ids": [
         "6b3915805f09f26543ed81c5"
       ],
-      "buffer_status": "ready",
-      "buffer_post_id": null,
-      "buffer_scheduling_type": null,
+      "buffer_status": "scheduled",
+      "buffer_post_id": "6b39159a4ded4d9c91962863",
+      "buffer_scheduling_type": "automatic",
       "rejected_predecessor": {
         "kind": "story",
         "expected_assets": 1,
