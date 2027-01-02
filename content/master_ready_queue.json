@@ -4406,6 +4406,41 @@
       "buffer_status": "scheduled",
       "buffer_post_id": "6b38b3324ded4d9c9167d694",
       "buffer_scheduling_type": "automatic"
+    },
+    {
+      "kind": "story",
+      "expected_assets": 1,
+      "actual_assets": 1,
+      "assets": [],
+      "review_status": "verified",
+      "review_authority": "master_2026_11_28_operational",
+      "user_visual_approval": false,
+      "reviewed_at": "2027-01-02",
+      "review_note": "Neu erzeugt mit Bildgenerator, Referenzen seq-109.1/110.1 sowie korrigierter Originalstil vor Gestaltung einzeln geöffnet. Finales JPEG einzeln visuell geprüft: randfüllendes Foto, große Gold-/Creme-Serifentypografie, Lichtlinie, Sicherheitsränder, korrekte Texte und Telefonnummer, Footer, kein Logo, keine Personen, kein Smart. Quelle Stadt und Fahrdienst abgeglichen. Anbieter Brambor ausdrücklich genannt, eigener Symbolmotiv-Hinweis, keine Platz- oder Leistungszusage durch die Agentur.",
+      "rights": "Eigenes KI-Symbolmotiv ohne Fremdmaterial oder vorgetäuschte dokumentarische Ortsaufnahme.",
+      "caption": "",
+      "is_ai_generated": true,
+      "due_at": "2027-01-06T07:30:00.000Z",
+      "label": "Gesundheitsmesse – kostenloser Fahrdienst Brambor am 9. Januar",
+      "sources": [
+        "https://www.brambor.com/neuigkeiten/gesundheitsmesse-doebeln-kostenloser-shuttle-2027/",
+        "https://doebeln.de/tourismus-kultur-freizeit/veranstaltungen/eventdetail/4288/-/messe-fit-und-gesund-ins-neue-jahr-2027"
+      ],
+      "prepared_media": {
+        "originals": [
+          {
+            "file_name": "06-0830-Gesundheitsmesse-Shuttle.jpg",
+            "library_file_id": "libfile_3e226cf1d4848191bedf5265014cd338",
+            "sha256": "fe47a20592330206f633b3874a116ec65379064b007af1ac6d2af3208cedef31"
+          }
+        ]
+      },
+      "buffer_asset_ids": [
+        "6b38b3ada48f01aa3e270fc5"
+      ],
+      "buffer_status": "ready",
+      "buffer_post_id": null,
+      "buffer_scheduling_type": null
     }
   ]
 }
